@@ -1,6 +1,5 @@
 [gd_scene format=3 uid="uid://cikhbhlpntvl8"]
 
-[ext_resource type="PackedScene" uid="uid://bnomc82bdd0o5" path="res://assets/scenes/dorp_scene.tscn" id="2_3dqbd"]
 [ext_resource type="Script" uid="uid://db3hoo835nija" path="res://assets/scripts/sinterpraat.gd" id="3_g03mq"]
 
 [node name="SarahTesting" type="Control" unique_id=1870176279]
@@ -15,6 +14,3 @@ grow_vertical = 2
 script = ExtResource("3_g03mq")
 vraag = "En wat zou jij graag van de Sint willen krijgen?"
 tekstjes = Array[String](["Ohoho!", "Wie wil dat nou niet?", "Uitstekende keuze!", "Staat genoteerd."])
-
-[node name="DorpScene" parent="." unique_id=1934010388 instance=ExtResource("2_3dqbd")]
-layout_mode = 1

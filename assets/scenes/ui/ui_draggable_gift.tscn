@@ -1,0 +1,7 @@
+[gd_scene format=3 uid="uid://c5ubl67jymwva"]
+
+[ext_resource type="Script" uid="uid://buamn4yt55dex" path="res://assets/scripts/draggable.gd" id="1_s4047"]
+
+[node name="draggable_gift" type="TextureRect" unique_id=615987501]
+stretch_mode = 5
+script = ExtResource("1_s4047")

@@ -5,8 +5,11 @@ var texture_for_drop: TextureRect
 func _ready() -> void:
 	texture_for_drop = $HBoxContainer/TextureRect_DroppedObject
 
-func _can_drop_data(at_position: Vector2, data: Variant) -> bool:
-	return data is Gift_Data
+func _can_drop_data(_at_position: Vector2, data: Variant) -> bool:
+	if (!data.gift_data):
+		return false
+	return true
 	
-func _drop_data(at_position: Vector2, data: Variant) -> void:
-	texture_for_drop.set_texture(data.texture)
+func _drop_data(_at_position: Vector2, data: Variant) -> void:
+	data.texture = null
+	texture_for_drop.set_texture(data.gift_data.texture)
