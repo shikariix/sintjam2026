@@ -3,13 +3,13 @@
 [ext_resource type="Material" uid="uid://ba2n3w1hy18s3" path="res://assets/art/materials/m_main.tres" id="1_2h2oq"]
 [ext_resource type="Texture2D" uid="uid://cjklymso3rnj4" path="res://assets/art/textures/ui_boekknop/T_UI_BoekKnop_Kruisje.png" id="2_cqrx0"]
 [ext_resource type="Material" uid="uid://vfmn7qt57gdy" path="res://assets/art/materials/m_text.tres" id="3_aekbr"]
+[ext_resource type="Texture2D" uid="uid://dun6l6feyl05f" path="res://assets/art/textures/gifts/SP_Gift_Kipje.png" id="3_cqrx0"]
 
 [node name="ShopPopup" type="PanelContainer" unique_id=912720818]
 material = ExtResource("1_2h2oq")
-offset_left = 670.0
-offset_top = 441.0
-offset_right = 790.0
-offset_bottom = 561.0
+custom_maximum_size = Vector2(550, -1)
+offset_right = 390.0
+offset_bottom = 416.0
 theme_type_variation = &"PanelContainer_Medium"
 
 [node name="CloseButtonParent" type="Control" parent="." unique_id=1444895419]
@@ -17,19 +17,23 @@ layout_mode = 2
 
 [node name="CloseButton" type="Button" parent="CloseButtonParent" unique_id=900858292]
 material = ExtResource("1_2h2oq")
-layout_mode = 0
-offset_left = 223.0
-offset_top = -48.0
-offset_right = 301.0
-offset_bottom = 28.0
+layout_mode = 1
+anchors_preset = 1
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -48.0
+offset_top = -42.0
+offset_right = 30.0
+offset_bottom = 34.0
+grow_horizontal = 0
 
-[node name="TextureRect" type="TextureRect" parent="CloseButtonParent" unique_id=314410726]
+[node name="TextureRect" type="TextureRect" parent="CloseButtonParent/CloseButton" unique_id=314410726]
 material = ExtResource("1_2h2oq")
 layout_mode = 0
-offset_left = 225.0
-offset_top = -43.0
-offset_right = 592.0
-offset_bottom = 324.0
+offset_left = 2.0
+offset_top = 5.0
+offset_right = 369.0
+offset_bottom = 372.0
 scale = Vector2(0.2, 0.2)
 mouse_filter = 2
 texture = ExtResource("2_cqrx0")
@@ -46,15 +50,31 @@ layout_mode = 2
 
 [node name="GiftName" type="Label" parent="MarginContainer/VBoxContainer" unique_id=927150942]
 layout_mode = 2
+size_flags_horizontal = 4
 theme_type_variation = &"HeaderLarge"
-text = "Cadeau Naam"
+text = "naam"
+horizontal_alignment = 1
+autowrap_mode = 2
 
 [node name="Details (optional)" type="Label" parent="MarginContainer/VBoxContainer" unique_id=770657330]
 visible = false
 layout_mode = 2
-text = "Verdere info"
+size_flags_horizontal = 4
+text = "Optioneel: verdere info. Dit is als we dat willen toevoegen in de Gift_Data."
+autowrap_mode = 2
+
+[node name="TextureRect" type="TextureRect" parent="MarginContainer/VBoxContainer" unique_id=1677466352]
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+texture = ExtResource("3_cqrx0")
+stretch_mode = 3
 
 [node name="Button" type="Button" parent="MarginContainer/VBoxContainer" unique_id=255665885]
 material = ExtResource("3_aekbr")
+custom_minimum_size = Vector2(250, 0)
+custom_maximum_size = Vector2(250, -1)
 layout_mode = 2
-text = "Halen"
+size_flags_horizontal = 4
+size_flags_vertical = 4
+text = "Halen!"

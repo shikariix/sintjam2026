@@ -27,6 +27,10 @@ visible = false
 [node name="gift_hitboxes_scene_02" parent="CanvasLayer" unique_id=110165594 instance=ExtResource("3_p13ef")]
 
 [node name="ui_shop_popup" parent="CanvasLayer" unique_id=912720818 instance=ExtResource("4_ts1qc")]
+offset_left = 717.0
+offset_top = 293.0
+offset_right = 1107.0
+offset_bottom = 709.0
 
 [node name="visuals_scene_03" parent="CanvasLayer" unique_id=546237335 instance=ExtResource("2_oribv")]
 visible = false
