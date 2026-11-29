@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="Gift_Data" format=3 uid="uid://u5q4fvds04e2"]
+
+[ext_resource type="Script" uid="uid://b1jls3pyt88l2" path="res://assets/resources/gifts/gift_data.gd" id="1_hyfsi"]
+[ext_resource type="Texture2D" uid="uid://da1o63crryppk" path="res://assets/art/textures/gifts/SP_Gift_Kleurboek.png" id="2_hyfsi"]
+
+[resource]
+script = ExtResource("1_hyfsi")
+texture = ExtResource("2_hyfsi")
+present_name = "Kleurboek"
+genieten = 0.2
+populair = 0.2
+actief = 0.7
+metadata/_custom_type_script = "uid://b1jls3pyt88l2"

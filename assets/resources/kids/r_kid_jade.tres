@@ -1,11 +1,13 @@
 [gd_resource type="Resource" script_class="Kid_Data" format=3 uid="uid://vwml33x4jk2v"]
 
+[ext_resource type="Resource" uid="uid://hgprigev33b7" path="res://assets/resources/gifts/Gift_Kroon.tres" id="1_3pxdt"]
 [ext_resource type="Script" uid="uid://ceqyh63xxr7k4" path="res://assets/resources/kids/kid_data.gd" id="1_ibvqg"]
 
 [resource]
 script = ExtResource("1_ibvqg")
 name = "Jade"
 sweetness = 0.759
+perfect_gift = ExtResource("1_3pxdt")
 request = "Hey sinterklaas, wat is het coolste cadeau dat je hebt?"
 hair_style = 9
 hair_color = 6

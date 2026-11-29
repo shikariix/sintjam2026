@@ -3,6 +3,7 @@ extends Resource
 
 @export var name : String
 @export_range(0.0, 1.0) var sweetness : float = .0
+@export var perfect_gift : Gift_Data
 @export_multiline() var request : String = ""
 
 @export_category("visuals")
@@ -16,6 +17,7 @@ extends Resource
 
 func _init( p_name = "", 
 			p_sweetness = .0,
+			p_perfect_gift = null,
 			p_request = "",
 			p_hair_style = HAIRSTYLE.BALD, 
 			p_hair_color = HAIRCOLOR.WHITE, 
@@ -25,6 +27,7 @@ func _init( p_name = "",
 			p_shoes_color = CLOTHESCOLOR.WHITE ):
 	name = p_name
 	sweetness = p_sweetness
+	perfect_gift = p_perfect_gift
 	request = p_request
 	hair_style = p_hair_style
 	hair_color = p_hair_color

@@ -4,30 +4,26 @@
 [ext_resource type="PackedScene" uid="uid://dltnym1xr6reo" path="res://assets/scenes/ui/ui_boek.tscn" id="2_ax352"]
 [ext_resource type="PackedScene" uid="uid://d2kolqb0wws4w" path="res://assets/scenes/visuals/visuals_scene_03.tscn" id="2_oribv"]
 [ext_resource type="PackedScene" uid="uid://dg7x0bgi3006c" path="res://assets/scenes/visuals/visuals_scene_02.tscn" id="2_tpmrs"]
+[ext_resource type="PackedScene" uid="uid://o6tqgbrlt1go" path="res://assets/scenes/gift_hitboxes_scene_02.tscn" id="3_p13ef"]
 [ext_resource type="PackedScene" uid="uid://b21c8c4botns7" path="res://assets/scenes/ui/ui_dorp_droptarget.tscn" id="4_xof8p"]
 [ext_resource type="PackedScene" uid="uid://cwsavokrvlhb3" path="res://assets/scenes/ui/ui_giftbar.tscn" id="5_gaav8"]
-[ext_resource type="Texture2D" uid="uid://bdetdvgyth3mm" path="res://SP_Icon_Temporary.png" id="5_u8b64"]
+[ext_resource type="Texture2D" uid="uid://6y0wk1y3ux3g" path="res://assets/art/textures/gifts/SP_Gift_Legpuzzel.png" id="5_ybc71"]
 [ext_resource type="PackedScene" uid="uid://cr23nrfjehok7" path="res://assets/scenes/ui/ui_boek_openclosebutton.tscn" id="7_gaav8"]
-
-[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_xbecr"]
-bg_color = Color(1, 1, 1, 1)
+[ext_resource type="Texture2D" uid="uid://dpoo0m7xkpgrq" path="res://assets/art/textures/gifts/SP_Gift_Eendje.png" id="7_p13ef"]
+[ext_resource type="Texture2D" uid="uid://e5pd8e0ga05p" path="res://assets/art/textures/gifts/SP_Gift_Ukelele.png" id="8_ts1qc"]
+[ext_resource type="Texture2D" uid="uid://ce73tfk41qv01" path="res://assets/art/textures/gifts/SP_Gift_MP3Speler.png" id="9_0ipee"]
+[ext_resource type="Texture2D" uid="uid://ctm11yickjp87" path="res://assets/art/textures/gifts/SP_Gift_SpeelgoedDino.png" id="10_1uxkm"]
 
 [node name="Joscene_Main" type="Node2D" unique_id=354808398]
 
 [node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=450030484]
 
-[node name="White_BG" type="Panel" parent="CanvasLayer" unique_id=693969971]
-anchors_preset = 15
-anchor_right = 1.0
-anchor_bottom = 1.0
-grow_horizontal = 2
-grow_vertical = 2
-theme_override_styles/panel = SubResource("StyleBoxFlat_xbecr")
-
 [node name="visuals_scene_01" parent="CanvasLayer" unique_id=661635230 instance=ExtResource("1_0cnvd")]
 visible = false
 
 [node name="visuals_scene_02" parent="CanvasLayer" unique_id=1951435640 instance=ExtResource("2_tpmrs")]
+
+[node name="gift_hitboxes_scene_02" parent="CanvasLayer" unique_id=110165594 instance=ExtResource("3_p13ef")]
 
 [node name="visuals_scene_03" parent="CanvasLayer" unique_id=546237335 instance=ExtResource("2_oribv")]
 visible = false
@@ -62,10 +58,40 @@ offset_top = 891.0
 offset_right = 1155.0
 offset_bottom = 891.0
 
-[node name="TextureRect_DroppedObject" parent="CanvasLayer/dorp ui test/ui_dorp_droptarget3/PanelContainer/HBoxContainer" parent_id_path=PackedInt32Array(270205506, 1223498436) index="1" unique_id=126989093]
-texture = ExtResource("5_u8b64")
+[node name="TextureRect_DroppedObject" parent="CanvasLayer/dorp ui test/ui_dorp_droptarget3/PanelContainer/HBoxContainer" parent_id_path=PackedInt32Array(270205506, 205390326) index="1" unique_id=126989093]
+texture = ExtResource("5_ybc71")
 
-[node name="GiftBar" parent="CanvasLayer" unique_id=926712671 instance=ExtResource("5_gaav8")]
+[node name="ui_GiftBar" parent="CanvasLayer/dorp ui test" unique_id=926712671 instance=ExtResource("5_gaav8")]
+visible = false
+layout_mode = 1
+
+[node name="ui_GiftBar_TestContents" parent="CanvasLayer/dorp ui test" unique_id=1417432448 instance=ExtResource("5_gaav8")]
+layout_mode = 1
+offset_left = -896.0
+
+[node name="TextureRect" type="TextureRect" parent="CanvasLayer/dorp ui test/ui_GiftBar_TestContents/HBoxContainer" parent_id_path=PackedInt32Array(1417432448, 1727688235) index="0" unique_id=1256610887]
+layout_mode = 2
+texture = ExtResource("7_p13ef")
+expand_mode = 3
+stretch_mode = 4
+
+[node name="TextureRect2" type="TextureRect" parent="CanvasLayer/dorp ui test/ui_GiftBar_TestContents/HBoxContainer" parent_id_path=PackedInt32Array(1417432448, 1727688235) index="1" unique_id=1306804092]
+layout_mode = 2
+texture = ExtResource("8_ts1qc")
+expand_mode = 3
+stretch_mode = 4
+
+[node name="TextureRect3" type="TextureRect" parent="CanvasLayer/dorp ui test/ui_GiftBar_TestContents/HBoxContainer" parent_id_path=PackedInt32Array(1417432448, 1727688235) index="2" unique_id=1156375392]
+layout_mode = 2
+texture = ExtResource("9_0ipee")
+expand_mode = 3
+stretch_mode = 4
+
+[node name="TextureRect4" type="TextureRect" parent="CanvasLayer/dorp ui test/ui_GiftBar_TestContents/HBoxContainer" parent_id_path=PackedInt32Array(1417432448, 1727688235) index="3" unique_id=1815687220]
+layout_mode = 2
+texture = ExtResource("10_1uxkm")
+expand_mode = 3
+stretch_mode = 4
 
 [node name="ui_boek" parent="CanvasLayer" unique_id=1467709420 instance=ExtResource("2_ax352")]
 visible = false
@@ -73,3 +99,4 @@ visible = false
 [node name="BookButton" parent="CanvasLayer" unique_id=993157952 instance=ExtResource("7_gaav8")]
 
 [editable path="CanvasLayer/dorp ui test/ui_dorp_droptarget3"]
+[editable path="CanvasLayer/dorp ui test/ui_GiftBar_TestContents"]

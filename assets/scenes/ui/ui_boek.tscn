@@ -30,7 +30,7 @@ grow_horizontal = 2
 grow_vertical = 2
 scale = Vector2(0.75, 0.75)
 
-[node name="Transparent_BG" type="Panel" parent="BookVisual" unique_id=999005820]
+[node name="TransparentBackground" type="Panel" parent="BookVisual" unique_id=999005820]
 modulate = Color(1, 1, 1, 0.6862745)
 layout_mode = 1
 anchors_preset = 15

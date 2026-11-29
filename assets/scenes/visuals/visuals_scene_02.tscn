@@ -9,6 +9,7 @@
 [ext_resource type="Texture2D" uid="uid://d4jbi6idn51ob" path="res://assets/art/textures/s02_sintertoys/T_S02_Gift_1_color.png" id="7_1x4gg"]
 [ext_resource type="Texture2D" uid="uid://bv8y12dds0jb8" path="res://assets/art/textures/s02_sintertoys/T_S02_Gift_3_line.png" id="8_5miyd"]
 [ext_resource type="Texture2D" uid="uid://bj2f7eye5gp8d" path="res://assets/art/textures/s02_sintertoys/T_S02_Sint_0_white.png" id="9_2a6xp"]
+[ext_resource type="Texture2D" uid="uid://be5yl32qbi0t7" path="res://assets/art/textures/s02_sintertoys/T_S02_Gift_4_lineextra.png" id="9_ja2ny"]
 [ext_resource type="Texture2D" uid="uid://b62ew1d36qf21" path="res://assets/art/textures/s02_sintertoys/T_S02_Sint_1_color.png" id="10_07u6e"]
 [ext_resource type="Texture2D" uid="uid://178qblfijao5" path="res://assets/art/textures/s02_sintertoys/T_S02_Sint_2_shading.png" id="11_81m84"]
 [ext_resource type="Texture2D" uid="uid://h3e3y2lleil2" path="res://assets/art/textures/s02_sintertoys/T_S02_Sint_3_line.png" id="12_ufrxe"]
@@ -23,6 +24,15 @@ anchor_right = 1.0
 anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
+
+[node name="WhiteBackground" type="Panel" parent="." unique_id=257517757]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
 
 [node name="BG" type="Control" parent="." unique_id=1940436205]
 anchors_preset = 0
@@ -108,12 +118,12 @@ mouse_filter = 2
 texture = ExtResource("8_5miyd")
 
 [node name="lineextra" type="TextureRect" parent="object_visuals" unique_id=780694676]
-visible = false
 material = ExtResource("1_vfxvh")
 layout_mode = 0
 offset_right = 40.0
 offset_bottom = 40.0
 mouse_filter = 2
+texture = ExtResource("9_ja2ny")
 
 [node name="Sint" type="Control" parent="." unique_id=1220744225]
 anchors_preset = 0

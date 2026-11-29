@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="Gift_Data" format=3 uid="uid://becyrrhpix0kk"]
+
+[ext_resource type="Script" uid="uid://b1jls3pyt88l2" path="res://assets/resources/gifts/gift_data.gd" id="1_g7qrh"]
+[ext_resource type="Texture2D" uid="uid://be8m3iml174u7" path="res://assets/art/textures/gifts/SP_Gift_Keyboard.png" id="2_g7qrh"]
+
+[resource]
+script = ExtResource("1_g7qrh")
+texture = ExtResource("2_g7qrh")
+present_name = "Keyboard"
+genieten = 0.6
+populair = 0.4
+actief = 0.9
+metadata/_custom_type_script = "uid://b1jls3pyt88l2"

@@ -1,0 +1,11 @@
+[gd_resource type="Resource" script_class="Gift_Data" format=3 uid="uid://cf6ckbpgxccfa"]
+
+[ext_resource type="Script" uid="uid://b1jls3pyt88l2" path="res://assets/resources/gifts/gift_data.gd" id="1_qrq1t"]
+[ext_resource type="Texture2D" uid="uid://cppai0g2b33ef" path="res://assets/art/textures/gifts/SP_Gift_KnuffelSchaapje.png" id="2_qrq1t"]
+
+[resource]
+script = ExtResource("1_qrq1t")
+texture = ExtResource("2_qrq1t")
+present_name = "Knuffel Schaapje"
+genieten = 1.0
+metadata/_custom_type_script = "uid://b1jls3pyt88l2"

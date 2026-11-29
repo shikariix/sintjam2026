@@ -5,7 +5,6 @@ Design:
 	- ontwerp titelscherm (optioneel)
 
 Artwork:
-	- mokerveel cadeau art
 	- full art: titelscherm (optioneel)
 	- UI art: kind speech bubble
 	- UI art: grote boek componenten
@@ -16,15 +15,11 @@ Artwork:
 
 UI implementatie:
 	- het grote boek (incl score versie)
-	- sintertoys gift hitboxes
 	- sintertoys popup
 
 Tech art:
 	- fadeout / fadein in stijl
 	- kind-op-schoot swap in stijl (optioneel)
-
-Asset implementatie:
-	- gift resources
 
 
 
@@ -47,3 +42,6 @@ Done:
 	- UI art: terug knop icon
 	- UI art: dorp bovenbalk
 	- full art: sintertoys
+	- mokerveel cadeau art
+	- gift resources
+	- sintertoys gift hitboxes

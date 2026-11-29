@@ -1,0 +1,12 @@
+[gd_resource type="Resource" script_class="Gift_Data" format=3 uid="uid://da024p4via7hk"]
+
+[ext_resource type="Script" uid="uid://b1jls3pyt88l2" path="res://assets/resources/gifts/gift_data.gd" id="1_w077u"]
+[ext_resource type="Texture2D" uid="uid://dpoo0m7xkpgrq" path="res://assets/art/textures/gifts/SP_Gift_Eendje.png" id="2_w077u"]
+
+[resource]
+script = ExtResource("1_w077u")
+texture = ExtResource("2_w077u")
+present_name = "Eendje"
+genieten = 0.3
+populair = 0.1
+metadata/_custom_type_script = "uid://b1jls3pyt88l2"

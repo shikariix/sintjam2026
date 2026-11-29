@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="Gift_Data" format=3 uid="uid://bxb2gdceqrd2j"]
+
+[ext_resource type="Script" uid="uid://b1jls3pyt88l2" path="res://assets/resources/gifts/gift_data.gd" id="1_0mtft"]
+[ext_resource type="Texture2D" uid="uid://ctm11yickjp87" path="res://assets/art/textures/gifts/SP_Gift_SpeelgoedDino.png" id="2_0mtft"]
+
+[resource]
+script = ExtResource("1_0mtft")
+texture = ExtResource("2_0mtft")
+present_name = "Speelgoed Dino"
+genieten = 0.7
+populair = 0.5
+actief = 0.1
+metadata/_custom_type_script = "uid://b1jls3pyt88l2"

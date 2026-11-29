@@ -59,6 +59,15 @@ size_flags_horizontal = 4
 size_flags_vertical = 4
 texture = ExtResource("9_j4rv2")
 
+[node name="WhiteBackground" type="Panel" parent="." unique_id=844961076]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+
 [node name="Background" type="Control" parent="." unique_id=1613776630]
 layout_mode = 1
 anchors_preset = 15

@@ -1,0 +1,479 @@
+[gd_scene format=3 uid="uid://o6tqgbrlt1go"]
+
+[ext_resource type="Script" uid="uid://cpcdbrtdsdi0a" path="res://assets/scripts/josientest/gift_button.gd" id="1_eaw8t"]
+[ext_resource type="Resource" uid="uid://dxb00va0wr1go" path="res://assets/resources/gifts/Gift_Karaokeset.tres" id="2_jhu4a"]
+[ext_resource type="Resource" uid="uid://df12ldb24fw1e" path="res://assets/resources/gifts/Gift_Kruidnoten.tres" id="3_hxxo8"]
+[ext_resource type="Resource" uid="uid://bxb2gdceqrd2j" path="res://assets/resources/gifts/Gift_SpeelgoedDino.tres" id="4_8nwh5"]
+[ext_resource type="Resource" uid="uid://cf6ckbpgxccfa" path="res://assets/resources/gifts/Gift_KnuffelSchaapje.tres" id="5_ada0d"]
+[ext_resource type="Resource" uid="uid://cnft3e5sn40qf" path="res://assets/resources/gifts/Gift_Boot.tres" id="6_mr1vc"]
+[ext_resource type="Resource" uid="uid://b46xtxyikvtg7" path="res://assets/resources/gifts/Gift_Balletschoentjes.tres" id="7_pdhga"]
+[ext_resource type="Resource" uid="uid://dqom86limtwao" path="res://assets/resources/gifts/Gift_RaceAuto.tres" id="8_x7v3d"]
+[ext_resource type="Resource" uid="uid://bjpksp11a8sf8" path="res://assets/resources/gifts/Gift_Roe.tres" id="9_jham5"]
+[ext_resource type="Resource" uid="uid://bq1gpislle2ac" path="res://assets/resources/gifts/Gift_TelefoonMetBeentjes.tres" id="10_btf4w"]
+[ext_resource type="Resource" uid="uid://013ssw2bqxf3" path="res://assets/resources/gifts/Gift_Bouwblokken.tres" id="11_ugvy7"]
+[ext_resource type="Resource" uid="uid://becyrrhpix0kk" path="res://assets/resources/gifts/Gift_Keyboard.tres" id="12_pd1rw"]
+[ext_resource type="Resource" uid="uid://da024p4via7hk" path="res://assets/resources/gifts/Gift_Eendje.tres" id="13_rpwa0"]
+[ext_resource type="Resource" uid="uid://d34ku60akjw86" path="res://assets/resources/gifts/Gift_Legpuzzel.tres" id="14_iaxh7"]
+[ext_resource type="Resource" uid="uid://foq486defmr4" path="res://assets/resources/gifts/Gift_Ukelele.tres" id="15_be7m0"]
+[ext_resource type="Resource" uid="uid://db07knygmnqkw" path="res://assets/resources/gifts/Gift_SuperheldFiguur.tres" id="16_aqb1w"]
+[ext_resource type="Resource" uid="uid://ds47e22fe4rq5" path="res://assets/resources/gifts/Gift_Kipje.tres" id="17_5430s"]
+[ext_resource type="Resource" uid="uid://mn75ar5ff2sy" path="res://assets/resources/gifts/Gift_Kleurpotloden.tres" id="18_5atoe"]
+[ext_resource type="Resource" uid="uid://cojsdlu1ksa8a" path="res://assets/resources/gifts/Gift_Kattenspeeltje.tres" id="19_kyion"]
+[ext_resource type="Resource" uid="uid://cfc8188g35vvb" path="res://assets/resources/gifts/Gift_Chocoladeletter.tres" id="20_r1blh"]
+[ext_resource type="Resource" uid="uid://bg3e07fec2q26" path="res://assets/resources/gifts/Gift_Skateboard.tres" id="21_e24na"]
+[ext_resource type="Resource" uid="uid://cbcwanbtn1b23" path="res://assets/resources/gifts/Gift_SinterGotchi.tres" id="22_vku7u"]
+[ext_resource type="Resource" uid="uid://c5aspu8c8op7y" path="res://assets/resources/gifts/Gift_MP3Speler.tres" id="23_c420r"]
+[ext_resource type="Resource" uid="uid://c2ifb1slsi25j" path="res://assets/resources/gifts/Gift_Paardenfilm.tres" id="24_v4h8g"]
+[ext_resource type="Resource" uid="uid://b1rooktrp3j6a" path="res://assets/resources/gifts/Gift_Videogame.tres" id="25_pyxu1"]
+[ext_resource type="Resource" uid="uid://dvjmm8t1u7nql" path="res://assets/resources/gifts/Gift_WarmeMuts.tres" id="26_w3o57"]
+[ext_resource type="Resource" uid="uid://dhb2hjun62prx" path="res://assets/resources/gifts/Gift_SpeelgoedHond.tres" id="27_aidbw"]
+[ext_resource type="Resource" uid="uid://dpk30hbgo7tqq" path="res://assets/resources/gifts/Gift_TradingCards.tres" id="28_mjegf"]
+[ext_resource type="Resource" uid="uid://dfbnmrxd8l0pw" path="res://assets/resources/gifts/Gift_Poppen.tres" id="29_f6ue0"]
+[ext_resource type="Resource" uid="uid://cr38unyy4xdjj" path="res://assets/resources/gifts/Gift_Kerstsokken.tres" id="30_7do87"]
+[ext_resource type="Resource" uid="uid://de55b7x2dxlgs" path="res://assets/resources/gifts/Gift_Koptelefoon.tres" id="31_v14i3"]
+[ext_resource type="Resource" uid="uid://u5q4fvds04e2" path="res://assets/resources/gifts/Gift_Kleurboek.tres" id="32_pty0v"]
+[ext_resource type="Resource" uid="uid://chndsk1d8kawy" path="res://assets/resources/gifts/Gift_Koekjes.tres" id="33_0ba20"]
+[ext_resource type="Resource" uid="uid://1xbv8bwuqebo" path="res://assets/resources/gifts/Gift_Leesboek.tres" id="34_ax7vo"]
+[ext_resource type="Resource" uid="uid://dw5mi0kvxj5qh" path="res://assets/resources/gifts/Gift_Puzzelboek.tres" id="35_g6751"]
+[ext_resource type="Resource" uid="uid://g86iuly6nayk" path="res://assets/resources/gifts/Gift_TaartenKookboek.tres" id="36_48u85"]
+[ext_resource type="Resource" uid="uid://hgprigev33b7" path="res://assets/resources/gifts/Gift_Kroon.tres" id="37_x31tk"]
+[ext_resource type="Resource" uid="uid://bq88wkyw324to" path="res://assets/resources/gifts/Gift_Diabolo.tres" id="38_08jmu"]
+[ext_resource type="Resource" uid="uid://iyfxswfb5xfl" path="res://assets/resources/gifts/Gift_PopsterPoster.tres" id="39_fql4j"]
+[ext_resource type="Resource" uid="uid://bsxy11p233oh2" path="res://assets/resources/gifts/Gift_Voetbal.tres" id="40_fhe5s"]
+
+[node name="gift_hitboxes_scene_02" type="Control" unique_id=110165594]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Karaokeset" type="Button" parent="." unique_id=2016693850]
+modulate = Color(1, 1, 1, 0.003921569)
+layout_mode = 0
+offset_left = 114.0
+offset_top = 263.0
+offset_right = 336.0
+offset_bottom = 411.0
+theme_type_variation = &"Button_Gift"
+script = ExtResource("1_eaw8t")
+gift = ExtResource("2_jhu4a")
+
+[node name="Kruidnoten" type="Button" parent="." unique_id=1567710506]
+modulate = Color(1, 1, 1, 0.003921569)
+layout_mode = 0
+offset_left = 338.0
+offset_top = 279.0
+offset_right = 468.0
+offset_bottom = 388.0
+theme_type_variation = &"Button_Gift"
+script = ExtResource("1_eaw8t")
+gift = ExtResource("3_hxxo8")
+
+[node name="SpeelgoedDino" type="Button" parent="." unique_id=39430198]
+modulate = Color(1, 1, 1, 0.003921569)
+layout_mode = 0
+offset_left = 508.0
+offset_top = 264.0
+offset_right = 637.0
+offset_bottom = 392.0
+theme_type_variation = &"Button_Gift"
+script = ExtResource("1_eaw8t")
+gift = ExtResource("4_8nwh5")
+
+[node name="KnuffelSchaapje" type="Button" parent="." unique_id=1411997958]
+modulate = Color(1, 1, 1, 0.003921569)
+layout_mode = 0
+offset_left = 215.0
+offset_top = 414.0
+offset_right = 366.0
+offset_bottom = 565.0
+theme_type_variation = &"Button_Gift"
+script = ExtResource("1_eaw8t")
+gift = ExtResource("5_ada0d")
+
+[node name="Boot" type="Button" parent="." unique_id=1892851073]
+modulate = Color(1, 1, 1, 0.003921569)
+layout_mode = 0
+offset_left = 358.0
+offset_top = 394.0
+offset_right = 523.0
+offset_bottom = 533.0
+theme_type_variation = &"Button_Gift"
+script = ExtResource("1_eaw8t")
+gift = ExtResource("6_mr1vc")
+
+[node name="Balletschoentjes" type="Button" parent="." unique_id=346092077]
+modulate = Color(1, 1, 1, 0.003921569)
+layout_mode = 0
+offset_left = 512.0
+offset_top = 425.0
+offset_right = 666.0
+offset_bottom = 528.0
+theme_type_variation = &"Button_Gift"
+script = ExtResource("1_eaw8t")
+gift = ExtResource("7_pdhga")
+
+[node name="RaceAuto" type="Button" parent="." unique_id=1077897657]
+modulate = Color(1, 1, 1, 0.003921569)
+layout_mode = 0
+offset_left = 380.0
+offset_top = 545.0
+offset_right = 702.0
+offset_bottom = 717.0
+theme_type_variation = &"Button_Gift"
+script = ExtResource("1_eaw8t")
+gift = ExtResource("8_x7v3d")
+
+[node name="Roe" type="Button" parent="." unique_id=779107778]
+modulate = Color(1, 1, 1, 0.003921569)
+layout_mode = 0
+offset_left = 837.0
+offset_top = 45.0
+offset_right = 1029.0
+offset_bottom = 108.0
+theme_type_variation = &"Button_Gift"
+script = ExtResource("1_eaw8t")
+gift = ExtResource("9_jham5")
+
+[node name="TelefoonMetBeentjes" type="Button" parent="." unique_id=1258611177]
+modulate = Color(1, 1, 1, 0.003921569)
+layout_mode = 0
+offset_left = 828.0
+offset_top = 116.0
+offset_right = 949.0
+offset_bottom = 256.0
+theme_type_variation = &"Button_Gift"
+script = ExtResource("1_eaw8t")
+gift = ExtResource("10_btf4w")
+
+[node name="Bouwblokken" type="Button" parent="." unique_id=576509158]
+modulate = Color(1, 1, 1, 0.003921569)
+layout_mode = 0
+offset_left = 946.0
+offset_top = 104.0
+offset_right = 1083.0
+offset_bottom = 207.0
+theme_type_variation = &"Button_Gift"
+script = ExtResource("1_eaw8t")
+gift = ExtResource("11_ugvy7")
+
+[node name="Keyboard" type="Button" parent="." unique_id=1749982856]
+modulate = Color(1, 1, 1, 0.003921569)
+layout_mode = 0
+offset_left = 822.0
+offset_top = 244.0
+offset_right = 1072.0
+offset_bottom = 318.0
+theme_type_variation = &"Button_Gift"
+script = ExtResource("1_eaw8t")
+gift = ExtResource("12_pd1rw")
+
+[node name="Eendje" type="Button" parent="." unique_id=1416746913]
+modulate = Color(1, 1, 1, 0.003921569)
+layout_mode = 0
+offset_left = 823.0
+offset_top = 354.0
+offset_right = 915.0
+offset_bottom = 457.0
+theme_type_variation = &"Button_Gift"
+script = ExtResource("1_eaw8t")
+gift = ExtResource("13_rpwa0")
+
+[node name="Legpuzzel" type="Button" parent="." unique_id=1482212783]
+modulate = Color(1, 1, 1, 0.003921569)
+layout_mode = 0
+offset_left = 918.0
+offset_top = 338.0
+offset_right = 1083.0
+offset_bottom = 446.0
+theme_type_variation = &"Button_Gift"
+script = ExtResource("1_eaw8t")
+gift = ExtResource("14_iaxh7")
+
+[node name="Ukelele" type="Button" parent="." unique_id=1128600888]
+modulate = Color(1, 1, 1, 0.003921569)
+layout_mode = 0
+offset_left = 830.0
+offset_top = 535.0
+offset_right = 1030.0
+offset_bottom = 631.0
+theme_type_variation = &"Button_Gift"
+script = ExtResource("1_eaw8t")
+gift = ExtResource("15_be7m0")
+
+[node name="SuperheldFiguur" type="Button" parent="." unique_id=746400342]
+modulate = Color(1, 1, 1, 0.003921569)
+layout_mode = 0
+offset_left = 1039.0
+offset_top = 550.0
+offset_right = 1162.0
+offset_bottom = 659.0
+theme_type_variation = &"Button_Gift"
+script = ExtResource("1_eaw8t")
+gift = ExtResource("16_aqb1w")
+
+[node name="Kipje" type="Button" parent="." unique_id=917699529]
+modulate = Color(1, 1, 1, 0.003921569)
+layout_mode = 0
+offset_left = 854.0
+offset_top = 631.0
+offset_right = 944.0
+offset_bottom = 731.0
+theme_type_variation = &"Button_Gift"
+script = ExtResource("1_eaw8t")
+gift = ExtResource("17_5430s")
+
+[node name="Kleurpotloden" type="Button" parent="." unique_id=1463203125]
+modulate = Color(1, 1, 1, 0.003921569)
+layout_mode = 0
+offset_left = 946.0
+offset_top = 660.0
+offset_right = 1036.0
+offset_bottom = 760.0
+theme_type_variation = &"Button_Gift"
+script = ExtResource("1_eaw8t")
+gift = ExtResource("18_5atoe")
+
+[node name="Kattenspeeltje" type="Button" parent="." unique_id=2111433498]
+modulate = Color(1, 1, 1, 0.003921569)
+layout_mode = 0
+offset_left = 1031.0
+offset_top = 705.0
+offset_right = 1178.0
+offset_bottom = 797.0
+theme_type_variation = &"Button_Gift"
+script = ExtResource("1_eaw8t")
+gift = ExtResource("19_kyion")
+
+[node name="Chocoladeletter" type="Button" parent="." unique_id=1076268997]
+modulate = Color(1, 1, 1, 0.003921569)
+layout_mode = 0
+offset_left = 838.0
+offset_top = 750.0
+offset_right = 962.0
+offset_bottom = 858.0
+theme_type_variation = &"Button_Gift"
+script = ExtResource("1_eaw8t")
+gift = ExtResource("20_r1blh")
+
+[node name="Skateboard" type="Button" parent="." unique_id=1132208960]
+modulate = Color(1, 1, 1, 0.003921569)
+layout_mode = 0
+offset_left = 968.0
+offset_top = 809.0
+offset_right = 1181.0
+offset_bottom = 926.0
+theme_type_variation = &"Button_Gift"
+script = ExtResource("1_eaw8t")
+gift = ExtResource("21_e24na")
+
+[node name="SinterGotchi" type="Button" parent="." unique_id=1845540246]
+modulate = Color(1, 1, 1, 0.003921569)
+layout_mode = 0
+offset_left = 1196.0
+offset_top = 573.0
+offset_right = 1272.0
+offset_bottom = 690.0
+theme_type_variation = &"Button_Gift"
+script = ExtResource("1_eaw8t")
+gift = ExtResource("22_vku7u")
+
+[node name="MP3Speler" type="Button" parent="." unique_id=1334393876]
+modulate = Color(1, 1, 1, 0.003921569)
+layout_mode = 0
+offset_left = 1287.0
+offset_top = 585.0
+offset_right = 1363.0
+offset_bottom = 702.0
+theme_type_variation = &"Button_Gift"
+script = ExtResource("1_eaw8t")
+gift = ExtResource("23_c420r")
+
+[node name="Paardenfilm" type="Button" parent="." unique_id=802856975]
+modulate = Color(1, 1, 1, 0.003921569)
+layout_mode = 0
+offset_left = 1207.0
+offset_top = 718.0
+offset_right = 1283.0
+offset_bottom = 835.0
+theme_type_variation = &"Button_Gift"
+script = ExtResource("1_eaw8t")
+gift = ExtResource("24_v4h8g")
+
+[node name="Videogame" type="Button" parent="." unique_id=1543185700]
+modulate = Color(1, 1, 1, 0.003921569)
+layout_mode = 0
+offset_left = 1302.0
+offset_top = 714.0
+offset_right = 1378.0
+offset_bottom = 831.0
+theme_type_variation = &"Button_Gift"
+script = ExtResource("1_eaw8t")
+gift = ExtResource("25_pyxu1")
+
+[node name="WarmeMuts" type="Button" parent="." unique_id=301836742]
+modulate = Color(1, 1, 1, 0.003921569)
+layout_mode = 0
+offset_left = 1227.0
+offset_top = 838.0
+offset_right = 1362.0
+offset_bottom = 974.0
+theme_type_variation = &"Button_Gift"
+script = ExtResource("1_eaw8t")
+gift = ExtResource("26_w3o57")
+
+[node name="SpeelgoedHond" type="Button" parent="." unique_id=567965934]
+modulate = Color(1, 1, 1, 0.003921569)
+layout_mode = 0
+offset_left = 1170.0
+offset_top = 323.0
+offset_right = 1330.0
+offset_bottom = 459.0
+theme_type_variation = &"Button_Gift"
+script = ExtResource("1_eaw8t")
+gift = ExtResource("27_aidbw")
+
+[node name="TradingCards" type="Button" parent="." unique_id=503895162]
+modulate = Color(1, 1, 1, 0.003921569)
+layout_mode = 0
+offset_left = 1348.0
+offset_top = 325.0
+offset_right = 1457.0
+offset_bottom = 461.0
+theme_type_variation = &"Button_Gift"
+script = ExtResource("1_eaw8t")
+gift = ExtResource("28_mjegf")
+
+[node name="Poppen" type="Button" parent="." unique_id=1691507749]
+modulate = Color(1, 1, 1, 0.003921569)
+layout_mode = 0
+offset_left = 1472.0
+offset_top = 336.0
+offset_right = 1630.0
+offset_bottom = 472.0
+theme_type_variation = &"Button_Gift"
+script = ExtResource("1_eaw8t")
+gift = ExtResource("29_f6ue0")
+
+[node name="Kerstsokken" type="Button" parent="." unique_id=2061390571]
+modulate = Color(1, 1, 1, 0.003921569)
+layout_mode = 0
+offset_left = 1161.0
+offset_top = 466.0
+offset_right = 1300.0
+offset_bottom = 551.0
+theme_type_variation = &"Button_Gift"
+script = ExtResource("1_eaw8t")
+gift = ExtResource("30_7do87")
+
+[node name="Koptelefoon" type="Button" parent="." unique_id=1613290435]
+modulate = Color(1, 1, 1, 0.003921569)
+layout_mode = 0
+offset_left = 1317.0
+offset_top = 481.0
+offset_right = 1456.0
+offset_bottom = 566.0
+theme_type_variation = &"Button_Gift"
+script = ExtResource("1_eaw8t")
+gift = ExtResource("31_v14i3")
+
+[node name="Kleurboek" type="Button" parent="." unique_id=409232742]
+modulate = Color(1, 1, 1, 0.003921569)
+layout_mode = 0
+offset_left = 1465.0
+offset_top = 493.0
+offset_right = 1627.0
+offset_bottom = 586.0
+theme_type_variation = &"Button_Gift"
+script = ExtResource("1_eaw8t")
+gift = ExtResource("32_pty0v")
+
+[node name="Koekjes" type="Button" parent="." unique_id=650507533]
+modulate = Color(1, 1, 1, 0.003921569)
+layout_mode = 0
+offset_left = 1392.0
+offset_top = 605.0
+offset_right = 1549.0
+offset_bottom = 685.0
+theme_type_variation = &"Button_Gift"
+script = ExtResource("1_eaw8t")
+gift = ExtResource("33_0ba20")
+
+[node name="Leesboek" type="Button" parent="." unique_id=1312468625]
+modulate = Color(1, 1, 1, 0.003921569)
+layout_mode = 0
+offset_left = 1664.0
+offset_top = 336.0
+offset_right = 1742.0
+offset_bottom = 464.0
+theme_type_variation = &"Button_Gift"
+script = ExtResource("1_eaw8t")
+gift = ExtResource("34_ax7vo")
+
+[node name="Puzzelboek" type="Button" parent="." unique_id=994082165]
+modulate = Color(1, 1, 1, 0.003921569)
+layout_mode = 0
+offset_left = 1747.0
+offset_top = 333.0
+offset_right = 1836.0
+offset_bottom = 449.0
+theme_type_variation = &"Button_Gift"
+script = ExtResource("1_eaw8t")
+gift = ExtResource("35_g6751")
+
+[node name="TaartenKookboek" type="Button" parent="." unique_id=407469998]
+modulate = Color(1, 1, 1, 0.003921569)
+layout_mode = 0
+offset_left = 1671.0
+offset_top = 481.0
+offset_right = 1813.0
+offset_bottom = 634.0
+theme_type_variation = &"Button_Gift"
+script = ExtResource("1_eaw8t")
+gift = ExtResource("36_48u85")
+
+[node name="Kroon" type="Button" parent="." unique_id=1291380321]
+modulate = Color(1, 1, 1, 0.003921569)
+layout_mode = 0
+offset_left = 1539.0
+offset_top = 718.0
+offset_right = 1630.0
+offset_bottom = 839.0
+theme_type_variation = &"Button_Gift"
+script = ExtResource("1_eaw8t")
+gift = ExtResource("37_x31tk")
+
+[node name="Diabolo" type="Button" parent="." unique_id=2016975490]
+modulate = Color(1, 1, 1, 0.003921569)
+layout_mode = 0
+offset_left = 1631.0
+offset_top = 689.0
+offset_right = 1722.0
+offset_bottom = 810.0
+theme_type_variation = &"Button_Gift"
+script = ExtResource("1_eaw8t")
+gift = ExtResource("38_08jmu")
+
+[node name="PopsterPoster" type="Button" parent="." unique_id=1382979662]
+modulate = Color(1, 1, 1, 0.003921569)
+layout_mode = 0
+offset_left = 1723.0
+offset_top = 676.0
+offset_right = 1833.0
+offset_bottom = 850.0
+theme_type_variation = &"Button_Gift"
+script = ExtResource("1_eaw8t")
+gift = ExtResource("39_fql4j")
+
+[node name="Voetbal" type="Button" parent="." unique_id=1192574778]
+modulate = Color(1, 1, 1, 0.003921569)
+layout_mode = 0
+offset_left = 1597.0
+offset_top = 809.0
+offset_right = 1723.0
+offset_bottom = 914.0
+theme_type_variation = &"Button_Gift"
+script = ExtResource("1_eaw8t")
+gift = ExtResource("40_fhe5s")

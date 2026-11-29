@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="Gift_Data" format=3 uid="uid://013ssw2bqxf3"]
+
+[ext_resource type="Script" uid="uid://b1jls3pyt88l2" path="res://assets/resources/gifts/gift_data.gd" id="1_gy3l3"]
+[ext_resource type="Texture2D" uid="uid://b4apjayuaxyqs" path="res://assets/art/textures/gifts/SP_Gift_Bouwblokken.png" id="2_gy3l3"]
+
+[resource]
+script = ExtResource("1_gy3l3")
+texture = ExtResource("2_gy3l3")
+present_name = "Bouwblokken"
+genieten = 0.4
+populair = 0.9
+actief = 0.6
+metadata/_custom_type_script = "uid://b1jls3pyt88l2"

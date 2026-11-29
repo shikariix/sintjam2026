@@ -5,7 +5,7 @@
 [ext_resource type="PackedScene" uid="uid://cwsavokrvlhb3" path="res://assets/scenes/ui/ui_giftbar.tscn" id="3_wxkbm"]
 [ext_resource type="Script" uid="uid://x4gg3ww1veko" path="res://assets/scripts/giftbar.gd" id="4_3plmg"]
 [ext_resource type="Script" uid="uid://buamn4yt55dex" path="res://assets/scripts/draggable.gd" id="4_wxkbm"]
-[ext_resource type="Resource" uid="uid://b1rooktrp3j6a" path="res://assets/resources/gifts/videogame.tres" id="5_3plmg"]
+[ext_resource type="Resource" uid="uid://b1rooktrp3j6a" path="res://assets/resources/gifts/Gift_Videogame.tres" id="5_3plmg"]
 
 [node name="DorpScene" type="Control" unique_id=1934010388]
 layout_mode = 3
