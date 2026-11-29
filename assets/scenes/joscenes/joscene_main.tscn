@@ -5,6 +5,7 @@
 [ext_resource type="PackedScene" uid="uid://d2kolqb0wws4w" path="res://assets/scenes/visuals/visuals_scene_03.tscn" id="2_oribv"]
 [ext_resource type="PackedScene" uid="uid://dg7x0bgi3006c" path="res://assets/scenes/visuals/visuals_scene_02.tscn" id="2_tpmrs"]
 [ext_resource type="PackedScene" uid="uid://o6tqgbrlt1go" path="res://assets/scenes/gift_hitboxes_scene_02.tscn" id="3_p13ef"]
+[ext_resource type="PackedScene" uid="uid://cil2gsjagu57r" path="res://assets/scenes/ui/ui_shop_popup.tscn" id="4_ts1qc"]
 [ext_resource type="PackedScene" uid="uid://b21c8c4botns7" path="res://assets/scenes/ui/ui_dorp_droptarget.tscn" id="4_xof8p"]
 [ext_resource type="PackedScene" uid="uid://cwsavokrvlhb3" path="res://assets/scenes/ui/ui_giftbar.tscn" id="5_gaav8"]
 [ext_resource type="Texture2D" uid="uid://6y0wk1y3ux3g" path="res://assets/art/textures/gifts/SP_Gift_Legpuzzel.png" id="5_ybc71"]
@@ -24,6 +25,8 @@ visible = false
 [node name="visuals_scene_02" parent="CanvasLayer" unique_id=1951435640 instance=ExtResource("2_tpmrs")]
 
 [node name="gift_hitboxes_scene_02" parent="CanvasLayer" unique_id=110165594 instance=ExtResource("3_p13ef")]
+
+[node name="ui_shop_popup" parent="CanvasLayer" unique_id=912720818 instance=ExtResource("4_ts1qc")]
 
 [node name="visuals_scene_03" parent="CanvasLayer" unique_id=546237335 instance=ExtResource("2_oribv")]
 visible = false

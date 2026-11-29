@@ -1,0 +1,9 @@
+[gd_resource type="ShaderMaterial" format=3 uid="uid://vfmn7qt57gdy"]
+
+[ext_resource type="Shader" uid="uid://cn1u6aw4nttah" path="res://assets/art/shaders/sh_text.gdshader" id="1_2yinv"]
+[ext_resource type="Texture2D" uid="uid://dlkpl115x4nqb" path="res://assets/art/textures/_generic/T_Noise_Perlin_BlurredColour.png" id="2_t0o3p"]
+
+[resource]
+shader = ExtResource("1_2yinv")
+shader_parameter/noise_tex = ExtResource("2_t0o3p")
+shader_parameter/wiggle_intensity = 0.2
