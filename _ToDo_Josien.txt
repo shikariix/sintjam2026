@@ -1,23 +1,23 @@
 
 Design:
 	- ontwerp kind speech bubble
-	- ontwerp titelscherm (optioneel)
+	- ontwerp titelscherm
 
 Artwork:
-	- full art: titelscherm (optioneel)
+	- full art: titelscherm
 	- UI art: kind speech bubble
-	- UI art: grote boek componenten
-		> score sterren oid
-	- kind verschillende niveaus van blijheid (optioneel)
 	- itch thumbnail
+	- itch background (tiling scribbles?)
 
 UI implementatie:
-	- het grote boek (incl score versie)
+	- kind speech bubble
+	- titelscherm
 
 Misc:
 	- audio implementatie
 
-Optionele verbeteringen:
+Voor verbetering vatbaar:
+	- gift panel die correct kleiner wordt wanneer er dingen uitgehaald worden?????
 	- sintertoys popup panels (pixel density en line thickness)
 
 
@@ -48,3 +48,7 @@ Done:
 	- UI art: sintertoys popup componenten
 	- sintertoys popup
 	- fadeout / fadein in stijl
+	- UI art: grote boek componenten
+		> score sterren oid
+	- kind verschillende niveaus van blijheid (optioneel)
+	- implementatie: het grote boek

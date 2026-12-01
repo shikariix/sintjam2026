@@ -4,15 +4,18 @@
 [ext_resource type="Material" uid="uid://deoovtboa6nwc" path="res://assets/art/materials/m_kid_base.tres" id="2_6qxb7"]
 [ext_resource type="Script" uid="uid://w2q2ld2nq8q5" path="res://assets/scripts/josientest/display_kid.gd" id="2_ebapw"]
 [ext_resource type="Texture2D" uid="uid://dg6osvj4tu4c7" path="res://assets/art/textures/ui_boek/T_UI_Boek_Portrait_BG.png" id="3_oc2au"]
-[ext_resource type="Resource" uid="uid://dp7up1miikum8" path="res://assets/resources/kids/r_kid_jimothy.tres" id="3_y0ciw"]
 [ext_resource type="Texture2D" uid="uid://cgtobdyprx56o" path="res://assets/art/textures/ui_boek/T_UI_Boek_Portrait_BG_Stripe.png" id="4_enfvf"]
 [ext_resource type="Texture2D" uid="uid://d2qhir8nshgxc" path="res://assets/art/textures/ui_boek/T_UI_Boek_Portrait_Mask.png" id="4_oc2au"]
 [ext_resource type="Material" uid="uid://ba2n3w1hy18s3" path="res://assets/art/materials/m_main.tres" id="4_yibe6"]
 [ext_resource type="Material" uid="uid://dyi2f1fnmp23w" path="res://assets/art/materials/m_kid_hair.tres" id="5_2jm4u"]
+[ext_resource type="Resource" uid="uid://t4vxeyi7mn5u" path="res://assets/resources/texture_list/kid_happiness_textures.tres" id="5_8fa6a"]
 [ext_resource type="Texture2D" uid="uid://dflnk2m5y35c1" path="res://assets/art/textures/ui_boek/T_UI_Boek_Portrait_Outline.png" id="5_hw3jf"]
 [ext_resource type="PackedScene" uid="uid://bwrdi1bucgpdf" path="res://assets/scenes/visuals/visuals_kid.tscn" id="5_yibe6"]
+[ext_resource type="Material" uid="uid://bktt77fckjpy" path="res://assets/art/materials/m_text_nowiggle.tres" id="12_gym6s"]
+[ext_resource type="Texture2D" uid="uid://c78mnhrhcyxy3" path="res://assets/art/textures/ui_boek/T_UI_Boek_Score_Empty.png" id="13_8fa6a"]
+[ext_resource type="Texture2D" uid="uid://be6ejpiotmj4" path="res://assets/art/textures/ui_boek/T_UI_Boek_Score_Gained.png" id="14_ar7cd"]
 
-[node name="Boek_KidContainer" type="PanelContainer" unique_id=698149976 node_paths=PackedStringArray("text_container", "kid_name", "kid_sweetness", "kid_request", "kid_image_left", "kid_image_right", "kid_base_visuals", "kid_hair_visuals")]
+[node name="Boek_KidContainer" type="PanelContainer" unique_id=698149976 node_paths=PackedStringArray("text_container", "kid_name", "kid_sweetness", "kid_request", "kid_enjoyment", "score_stars", "received_gift", "kid_image_left", "kid_image_right", "kid_base_visuals", "kid_hair_visuals", "kid_base_line_visuals")]
 self_modulate = Color(1, 1, 1, 0)
 custom_minimum_size = Vector2(700, 250)
 custom_maximum_size = Vector2(700, 250)
@@ -22,17 +25,21 @@ size_flags_horizontal = 4
 size_flags_vertical = 4
 theme = ExtResource("1_6d7rt")
 script = ExtResource("2_ebapw")
-debug_data = ExtResource("3_y0ciw")
 base_material_src = ExtResource("2_6qxb7")
 hair_material_src = ExtResource("5_2jm4u")
+kid_textures = ExtResource("5_8fa6a")
 text_container = NodePath("HBoxContainer/MarginContainer/VBoxContainer")
 kid_name = NodePath("HBoxContainer/MarginContainer/VBoxContainer/Name")
 kid_sweetness = NodePath("HBoxContainer/MarginContainer/VBoxContainer/Sweetness")
 kid_request = NodePath("HBoxContainer/MarginContainer/VBoxContainer/RequestedGift")
+kid_enjoyment = NodePath("HBoxContainer/MarginContainer/VBoxContainer/Enjoyment")
+score_stars = NodePath("HBoxContainer/MarginContainer/VBoxContainer/TextureProgressBar")
+received_gift = [NodePath("HBoxContainer/KidImage_Left/Gift"), NodePath("HBoxContainer/KidImage_Right/Gift")]
 kid_image_left = NodePath("HBoxContainer/KidImage_Left")
 kid_image_right = NodePath("HBoxContainer/KidImage_Right")
 kid_base_visuals = [NodePath("HBoxContainer/KidImage_Left/BG"), NodePath("HBoxContainer/KidImage_Left/Stripey"), NodePath("HBoxContainer/KidImage_Left/KidMask/Kid/Base/Color"), NodePath("HBoxContainer/KidImage_Left/KidMask/Kid/Base/Shading"), NodePath("HBoxContainer/KidImage_Left/KidMask/Kid/Base/Line"), NodePath("HBoxContainer/KidImage_Right/BG"), NodePath("HBoxContainer/KidImage_Right/Stripey"), NodePath("HBoxContainer/KidImage_Right/KidMask/Kid/Base/Color"), NodePath("HBoxContainer/KidImage_Right/KidMask/Kid/Base/Shading"), NodePath("HBoxContainer/KidImage_Right/KidMask/Kid/Base/Line")]
 kid_hair_visuals = [NodePath("HBoxContainer/KidImage_Left/KidMask/Kid/Hair/Color"), NodePath("HBoxContainer/KidImage_Left/KidMask/Kid/Hair/Shading"), NodePath("HBoxContainer/KidImage_Left/KidMask/Kid/Hair/Line"), NodePath("HBoxContainer/KidImage_Left/KidMask/Kid/Hair/LineExtra"), NodePath("HBoxContainer/KidImage_Right/KidMask/Kid/Hair/Color"), NodePath("HBoxContainer/KidImage_Right/KidMask/Kid/Hair/Shading"), NodePath("HBoxContainer/KidImage_Right/KidMask/Kid/Hair/Line"), NodePath("HBoxContainer/KidImage_Right/KidMask/Kid/Hair/LineExtra")]
+kid_base_line_visuals = [NodePath("HBoxContainer/KidImage_Left/KidMask/Kid/Base/Line"), NodePath("HBoxContainer/KidImage_Right/KidMask/Kid/Base/Line")]
 
 [node name="HBoxContainer" type="HBoxContainer" parent="." unique_id=856867857]
 layout_mode = 2
@@ -115,6 +122,17 @@ grow_horizontal = 2
 grow_vertical = 2
 texture = ExtResource("5_hw3jf")
 
+[node name="Gift" type="TextureRect" parent="HBoxContainer/KidImage_Left" unique_id=1115653656]
+material = ExtResource("4_yibe6")
+custom_minimum_size = Vector2(150, 150)
+custom_maximum_size = Vector2(150, 150)
+layout_mode = 0
+offset_left = -12.0
+offset_top = 167.0
+offset_right = 138.0
+offset_bottom = 317.0
+scale = Vector2(0.6, 0.6)
+
 [node name="MarginContainer" type="MarginContainer" parent="HBoxContainer" unique_id=1710772938]
 custom_maximum_size = Vector2(-1, 450)
 layout_mode = 2
@@ -124,24 +142,45 @@ size_flags_horizontal = 3
 layout_mode = 2
 
 [node name="Name" type="Label" parent="HBoxContainer/MarginContainer/VBoxContainer" unique_id=730302298]
+material = ExtResource("12_gym6s")
 layout_mode = 2
 theme_type_variation = &"HeaderLarge"
 text = "-Naam-"
 
 [node name="Sweetness" type="Label" parent="HBoxContainer/MarginContainer/VBoxContainer" unique_id=1300014581]
+material = ExtResource("12_gym6s")
 custom_maximum_size = Vector2(470, -1)
 layout_mode = 2
-text = "-Zoet geweest?-"
+text = "-Zoet geweest dit jaar?-"
+
+[node name="Enjoyment" type="Label" parent="HBoxContainer/MarginContainer/VBoxContainer" unique_id=232215799]
+material = ExtResource("12_gym6s")
+custom_maximum_size = Vector2(470, -1)
+layout_mode = 2
+text = "-Blij met gekregen cadeautje?-"
 
 [node name="Spacer" type="Control" parent="HBoxContainer/MarginContainer/VBoxContainer" unique_id=950723220]
 custom_minimum_size = Vector2(0, 15)
 layout_mode = 2
 
 [node name="RequestedGift" type="Label" parent="HBoxContainer/MarginContainer/VBoxContainer" unique_id=1527154135]
+visible = false
+material = ExtResource("12_gym6s")
 custom_maximum_size = Vector2(470, -1)
 layout_mode = 2
-text = "-Gewenst cadeautje?-"
+theme_type_variation = &"Quote"
+text = "-Quote over gewenst cadeautje-"
 autowrap_mode = 2
+
+[node name="TextureProgressBar" type="TextureProgressBar" parent="HBoxContainer/MarginContainer/VBoxContainer" unique_id=1023373807]
+material = ExtResource("4_yibe6")
+layout_mode = 2
+size_flags_horizontal = 0
+size_flags_vertical = 0
+max_value = 5.0
+value = 5.0
+texture_under = ExtResource("13_8fa6a")
+texture_progress = ExtResource("14_ar7cd")
 
 [node name="KidImage_Right" type="Control" parent="HBoxContainer" unique_id=221932553]
 visible = false
@@ -220,3 +259,14 @@ offset_bottom = 20.0
 grow_horizontal = 2
 grow_vertical = 2
 texture = ExtResource("5_hw3jf")
+
+[node name="Gift" type="TextureRect" parent="HBoxContainer/KidImage_Right" unique_id=1721700017]
+material = ExtResource("4_yibe6")
+custom_minimum_size = Vector2(150, 150)
+custom_maximum_size = Vector2(150, 150)
+layout_mode = 0
+offset_left = 174.0
+offset_top = 170.0
+offset_right = 324.0
+offset_bottom = 320.0
+scale = Vector2(0.6, 0.6)

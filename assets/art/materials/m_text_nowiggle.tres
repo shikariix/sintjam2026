@@ -1,0 +1,11 @@
+[gd_resource type="ShaderMaterial" format=3 uid="uid://bktt77fckjpy"]
+
+[ext_resource type="Shader" uid="uid://cn1u6aw4nttah" path="res://assets/art/shaders/sh_text.gdshader" id="1_18tu3"]
+[ext_resource type="Texture2D" uid="uid://fottui5uillu" path="res://assets/art/textures/_generic/T_Noise_Scribbly.png" id="2_nl7nr"]
+[ext_resource type="Texture2D" uid="uid://dlkpl115x4nqb" path="res://assets/art/textures/_generic/T_Noise_Perlin_BlurredColour.png" id="3_wlgk0"]
+
+[resource]
+shader = ExtResource("1_18tu3")
+shader_parameter/noise_tex = ExtResource("3_wlgk0")
+shader_parameter/wiggle_intensity = 0.0
+shader_parameter/fade_tex = ExtResource("2_nl7nr")

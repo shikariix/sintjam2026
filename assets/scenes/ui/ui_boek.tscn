@@ -128,16 +128,13 @@ grow_vertical = 2
 
 [node name="Kid_0" parent="BookContents/Page_Left/VBoxContainer" unique_id=698149976 instance=ExtResource("7_w8sas")]
 layout_mode = 2
-debug_data = null
 
 [node name="Kid_1" parent="BookContents/Page_Left/VBoxContainer" unique_id=1579862511 instance=ExtResource("7_w8sas")]
 layout_mode = 2
-debug_data = null
 image_side = 1
 
 [node name="Kid_3" parent="BookContents/Page_Left/VBoxContainer" unique_id=2146784097 instance=ExtResource("7_w8sas")]
 layout_mode = 2
-debug_data = null
 
 [node name="Page_Right" type="Control" parent="BookContents" unique_id=693476497]
 anchors_preset = 0
@@ -156,14 +153,11 @@ grow_vertical = 2
 
 [node name="Kid_0" parent="BookContents/Page_Right/VBoxContainer" unique_id=1709494190 instance=ExtResource("7_w8sas")]
 layout_mode = 2
-debug_data = null
 image_side = 1
 
 [node name="Kid_1" parent="BookContents/Page_Right/VBoxContainer" unique_id=2133770599 instance=ExtResource("7_w8sas")]
 layout_mode = 2
-debug_data = null
 
 [node name="Kid_3" parent="BookContents/Page_Right/VBoxContainer" unique_id=1559832420 instance=ExtResource("7_w8sas")]
 layout_mode = 2
-debug_data = null
 image_side = 1
