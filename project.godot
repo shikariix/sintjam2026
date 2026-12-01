@@ -11,9 +11,13 @@ config_version=5
 [application]
 
 config/name="SintJam2026"
-run/main_scene="uid://bwx331fposoce"
+run/main_scene="uid://ru5hw5euadi6"
 config/features=PackedStringArray("4.7", "GL Compatibility")
 config/icon="uid://bdetdvgyth3mm"
+
+[autoload]
+
+SinterGlobal="*uid://dudv0ow64dyly"
 
 [display]
 

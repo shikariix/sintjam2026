@@ -8,7 +8,7 @@
 [ext_resource type="Texture2D" uid="uid://d2qhir8nshgxc" path="res://assets/art/textures/ui_boek/T_UI_Boek_Portrait_Mask.png" id="4_oc2au"]
 [ext_resource type="Material" uid="uid://ba2n3w1hy18s3" path="res://assets/art/materials/m_main.tres" id="4_yibe6"]
 [ext_resource type="Material" uid="uid://dyi2f1fnmp23w" path="res://assets/art/materials/m_kid_hair.tres" id="5_2jm4u"]
-[ext_resource type="Resource" uid="uid://t4vxeyi7mn5u" path="res://assets/resources/texture_list/kid_happiness_textures.tres" id="5_8fa6a"]
+[ext_resource type="Resource" uid="uid://t4vxeyi7mn5u" path="res://assets/resources/lists/kid_happiness_textures.tres" id="5_8fa6a"]
 [ext_resource type="Texture2D" uid="uid://dflnk2m5y35c1" path="res://assets/art/textures/ui_boek/T_UI_Boek_Portrait_Outline.png" id="5_hw3jf"]
 [ext_resource type="PackedScene" uid="uid://bwrdi1bucgpdf" path="res://assets/scenes/visuals/visuals_kid.tscn" id="5_yibe6"]
 [ext_resource type="Material" uid="uid://bktt77fckjpy" path="res://assets/art/materials/m_text_nowiggle.tres" id="12_gym6s"]

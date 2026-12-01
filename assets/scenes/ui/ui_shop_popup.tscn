@@ -1,7 +1,7 @@
 [gd_scene format=3 uid="uid://cil2gsjagu57r"]
 
 [ext_resource type="Material" uid="uid://ba2n3w1hy18s3" path="res://assets/art/materials/m_main.tres" id="1_2h2oq"]
-[ext_resource type="Texture2D" uid="uid://8awowhintror" path="res://assets/art/textures/_generic/SP_CloseCross.png" id="2_cqrx0"]
+[ext_resource type="PackedScene" uid="uid://dvux4dy2mb8tn" path="res://assets/scenes/ui/ui_closebutton.tscn" id="2_cqrx0"]
 [ext_resource type="Material" uid="uid://vfmn7qt57gdy" path="res://assets/art/materials/m_text.tres" id="3_aekbr"]
 [ext_resource type="Texture2D" uid="uid://dun6l6feyl05f" path="res://assets/art/textures/gifts/SP_Gift_Kipje.png" id="3_cqrx0"]
 
@@ -15,27 +15,12 @@ theme_type_variation = &"PanelContainer_Medium"
 [node name="CloseButtonParent" type="Control" parent="." unique_id=1444895419]
 layout_mode = 2
 
-[node name="CloseButton" type="Button" parent="CloseButtonParent" unique_id=900858292]
-material = ExtResource("1_2h2oq")
+[node name="ui_closebutton" parent="CloseButtonParent" unique_id=855016902 instance=ExtResource("2_cqrx0")]
 layout_mode = 1
-anchors_preset = 1
-anchor_left = 1.0
-anchor_right = 1.0
-offset_left = -48.0
+offset_left = -34.0
 offset_top = -42.0
-offset_right = 30.0
+offset_right = 44.0
 offset_bottom = 34.0
-grow_horizontal = 0
-
-[node name="TextureRect" type="TextureRect" parent="CloseButtonParent/CloseButton" unique_id=314410726]
-material = ExtResource("1_2h2oq")
-layout_mode = 0
-offset_left = 2.0
-offset_top = 5.0
-offset_right = 77.0
-offset_bottom = 80.0
-mouse_filter = 2
-texture = ExtResource("2_cqrx0")
 
 [node name="MarginContainer" type="MarginContainer" parent="." unique_id=1098600480]
 layout_mode = 2

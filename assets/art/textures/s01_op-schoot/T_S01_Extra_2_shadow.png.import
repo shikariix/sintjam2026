@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://c6bs7fv5w1te2"
-path="res://.godot/imported/T_Concept_Score.png-8ac0ff4b80c255d1cec8328c953d2350.ctex"
+uid="uid://dn6mwxb6aikr1"
+path="res://.godot/imported/T_S01_Extra_2_shadow.png-ebda08e6c090cd949f2c9667cc46ff63.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/art/textures/concept-art-placeholders/T_Concept_Score.png"
-dest_files=["res://.godot/imported/T_Concept_Score.png-8ac0ff4b80c255d1cec8328c953d2350.ctex"]
+source_file="res://assets/art/textures/s01_op-schoot/T_S01_Extra_2_shadow.png"
+dest_files=["res://.godot/imported/T_S01_Extra_2_shadow.png-ebda08e6c090cd949f2c9667cc46ff63.ctex"]
 
 [params]
 

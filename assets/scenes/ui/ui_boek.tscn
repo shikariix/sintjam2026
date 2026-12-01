@@ -2,14 +2,12 @@
 
 [ext_resource type="Material" uid="uid://ba2n3w1hy18s3" path="res://assets/art/materials/m_main.tres" id="1_kffne"]
 [ext_resource type="Texture2D" uid="uid://c6wxitkrx0yvj" path="res://assets/art/textures/ui_boek/T_UI_Boek_BG_0_white.png" id="2_05fy3"]
+[ext_resource type="Texture2D" uid="uid://cis7uihuikrbs" path="res://assets/art/textures/_generic/T_White_HalfTransparent.png" id="2_tyohd"]
 [ext_resource type="Texture2D" uid="uid://b0h50xycyfn66" path="res://assets/art/textures/ui_boek/T_UI_Boek_BG_1_color.png" id="3_l7170"]
 [ext_resource type="Texture2D" uid="uid://dt1ls7qy2pt5o" path="res://assets/art/textures/ui_boek/T_UI_Boek_BG_2_shadow.png" id="4_5wr60"]
 [ext_resource type="Texture2D" uid="uid://5umw8blcbdvo" path="res://assets/art/textures/ui_boek/T_UI_Boek_BG_3_line.png" id="5_qad2u"]
 [ext_resource type="Texture2D" uid="uid://dkyki8rd4g4d0" path="res://assets/art/textures/ui_boek/T_UI_Boek_BG_4_lineextra.png" id="6_pjpjv"]
 [ext_resource type="PackedScene" uid="uid://d3l0lm3mqpc32" path="res://assets/scenes/ui/ui_boek_kidcontainer.tscn" id="7_w8sas"]
-
-[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_bhunq"]
-bg_color = Color(1, 1, 1, 1)
 
 [node name="UI_Boek" type="Control" unique_id=1467709420]
 layout_mode = 3
@@ -19,15 +17,17 @@ anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
 
-[node name="TransparentBackground" type="Panel" parent="." unique_id=999005820]
-modulate = Color(1, 1, 1, 0.6862745)
+[node name="TransparentBackground" type="TextureRect" parent="." unique_id=804998390]
+modulate = Color(0, 0, 0, 1)
+material = ExtResource("1_kffne")
 layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
 anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
-theme_override_styles/panel = SubResource("StyleBoxFlat_bhunq")
+texture = ExtResource("2_tyohd")
+expand_mode = 1
 
 [node name="BookVisual" type="Control" parent="." unique_id=792050895]
 modulate = Color(1, 1, 0, 1)

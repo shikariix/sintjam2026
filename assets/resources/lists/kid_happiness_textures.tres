@@ -1,6 +1,6 @@
 [gd_resource type="Resource" script_class="Texture_List" format=3 uid="uid://t4vxeyi7mn5u"]
 
-[ext_resource type="Script" uid="uid://84u08ft8ye6l" path="res://assets/resources/texture_list/texture_list.gd" id="1_5p2bm"]
+[ext_resource type="Script" uid="uid://84u08ft8ye6l" path="res://assets/resources/lists/texture_list.gd" id="1_5p2bm"]
 [ext_resource type="Texture2D" uid="uid://tuk5fyq4nyh0" path="res://assets/art/textures/child/base/happiness_variations/T_S01_Kid_Line_Expression_0.png" id="2_bt7lt"]
 [ext_resource type="Texture2D" uid="uid://bsu71f1rbaasl" path="res://assets/art/textures/child/base/happiness_variations/T_S01_Kid_Line_Expression_1.png" id="3_shkrf"]
 [ext_resource type="Texture2D" uid="uid://dlko48e2yuvis" path="res://assets/art/textures/child/base/happiness_variations/T_S01_Kid_Line_Expression_2.png" id="4_2sqcq"]

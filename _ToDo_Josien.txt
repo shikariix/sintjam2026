@@ -1,24 +1,22 @@
 
-Design:
-	- ontwerp kind speech bubble
-	- ontwerp titelscherm
 
 Artwork:
-	- full art: titelscherm
+	- game logo
+	- main menu button ui art
 	- UI art: kind speech bubble
 	- itch thumbnail
 	- itch background (tiling scribbles?)
 
-UI implementatie:
-	- kind speech bubble
-	- titelscherm
-
 Misc:
 	- audio implementatie
+	- verbeterde schootscene tweens (???)
+	- meer kinderen!
 
 Voor verbetering vatbaar:
 	- gift panel die correct kleiner wordt wanneer er dingen uitgehaald worden?????
 	- sintertoys popup panels (pixel density en line thickness)
+	- die ene roze squiggle van de lucht links weg
+	- schaduw op cadeautjes in sintertoys
 
 
 
@@ -52,3 +50,7 @@ Done:
 		> score sterren oid
 	- kind verschillende niveaus van blijheid (optioneel)
 	- implementatie: het grote boek
+	- ontwerp kind speech bubble
+	- ontwerp titelscherm
+	- implementatie: kind speech bubble
+	- implementatie: titelscherm

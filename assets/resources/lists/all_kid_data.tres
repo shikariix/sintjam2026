@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="Kid_List" format=3 uid="uid://bp1dvelncss50"]
+
+[ext_resource type="Script" uid="uid://ceqyh63xxr7k4" path="res://assets/resources/kids/kid_data.gd" id="1_brcn5"]
+[ext_resource type="Script" uid="uid://c80k75smdt7tp" path="res://assets/resources/lists/kid_list.gd" id="2_omgpl"]
+[ext_resource type="Resource" uid="uid://vwml33x4jk2v" path="res://assets/resources/kids/r_kid_jade.tres" id="2_xrcrr"]
+[ext_resource type="Resource" uid="uid://dp7up1miikum8" path="res://assets/resources/kids/r_kid_jimothy.tres" id="3_0527q"]
+[ext_resource type="Resource" uid="uid://dmjs01ttai4nv" path="res://assets/resources/kids/r_kid_oscar.tres" id="4_mp5e4"]
+[ext_resource type="Resource" uid="uid://cxfg8860wbk0o" path="res://assets/resources/kids/r_kid_renske.tres" id="5_m3erv"]
+[ext_resource type="Resource" uid="uid://jt6vw10bn752" path="res://assets/resources/kids/r_kid_suus.tres" id="6_uh3yy"]
+[ext_resource type="Resource" uid="uid://qpxnih22khid" path="res://assets/resources/kids/r_kid_thijs.tres" id="7_x7tr1"]
+
+[resource]
+script = ExtResource("2_omgpl")
+name = "All Kids"
+kids = Array[ExtResource("1_brcn5")]([ExtResource("2_xrcrr"), ExtResource("3_0527q"), ExtResource("4_mp5e4"), ExtResource("5_m3erv"), ExtResource("6_uh3yy"), ExtResource("7_x7tr1")])
+metadata/_custom_type_script = "uid://c80k75smdt7tp"

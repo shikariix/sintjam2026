@@ -1,0 +1,40 @@
+extends Node
+class_name SceneManager
+
+@export var main_menu : Control
+@export var op_schoot : SchootScene
+@export var game : Game
+
+func _ready():
+	if SinterGlobal.scene_manager == null:
+		SinterGlobal.scene_manager = self
+	if SinterGlobal.panel_fade_manager != null:
+		_initialize()
+
+func _initialize():
+	_set_active(main_menu)
+	_set_active(op_schoot)
+	_set_active(game, false)
+
+func _mainmenu_to_opschoot():
+	SinterGlobal.kids_manager._set_random_kids()
+	_set_active(main_menu, false, true)
+	op_schoot._start_schootscene()
+
+func _opschoot_to_game():
+	_set_active(op_schoot, false, true)
+	_set_active(game, true, true)
+	game.all_kids = SinterGlobal.kids
+	game._initialize()
+
+func _set_active(scene : Control, become_active : bool = true, fade : bool = false):
+	if become_active:
+		if fade:
+			SinterGlobal.panel_fade_manager._start_open_panel(scene)
+		else:
+			SinterGlobal.panel_fade_manager._open_panel(scene)
+	else:
+		if fade:
+			SinterGlobal.panel_fade_manager._start_close_panel(scene)
+		else:
+			SinterGlobal.panel_fade_manager._close_panel(scene)

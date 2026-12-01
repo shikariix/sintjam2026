@@ -1,10 +1,10 @@
 [gd_scene format=3 uid="uid://volwgq0ep10r"]
 
+[ext_resource type="Script" uid="uid://5i53t5adrsya" path="res://assets/scripts/schoot_scene.gd" id="1_ymwuk"]
 [ext_resource type="Material" uid="uid://deoovtboa6nwc" path="res://assets/art/materials/m_kid_base.tres" id="2_tfdcd"]
 [ext_resource type="Material" uid="uid://dyi2f1fnmp23w" path="res://assets/art/materials/m_kid_hair.tres" id="3_j0jsv"]
 [ext_resource type="Script" uid="uid://w2q2ld2nq8q5" path="res://assets/scripts/josientest/display_kid.gd" id="7_y8kie"]
 [ext_resource type="Resource" uid="uid://dp7up1miikum8" path="res://assets/resources/kids/r_kid_jimothy.tres" id="8_p0vdf"]
-[ext_resource type="Texture2D" uid="uid://b47jewflpicg3" path="res://assets/art/textures/concept-art-placeholders/T_Concept_Scene01_OpSchoot.png" id="9_j4rv2"]
 [ext_resource type="Material" uid="uid://ba2n3w1hy18s3" path="res://assets/art/materials/m_main.tres" id="10_xtqyo"]
 [ext_resource type="Texture2D" uid="uid://cav5yuen2wa1v" path="res://assets/art/textures/s01_op-schoot/T_S01_BG_0_color.png" id="11_r35un"]
 [ext_resource type="Texture2D" uid="uid://d2s3b32t8tdgh" path="res://assets/art/textures/s01_op-schoot/T_S01_BG_1_line.png" id="12_wxr2b"]
@@ -18,19 +18,31 @@
 [ext_resource type="Texture2D" uid="uid://ckueqvb6lmttw" path="res://assets/art/textures/s01_op-schoot/T_S01_Char_3_line.png" id="20_w3un5"]
 [ext_resource type="Texture2D" uid="uid://2wrnfe2b2i4" path="res://assets/art/textures/s01_op-schoot/T_S01_Char_4_lineextra.png" id="21_uknjk"]
 [ext_resource type="PackedScene" uid="uid://bwrdi1bucgpdf" path="res://assets/scenes/visuals/visuals_kid.tscn" id="22_1hbff"]
+[ext_resource type="Texture2D" uid="uid://k88n3i32n7p6" path="res://assets/art/textures/s01_op-schoot/T_S01_Extra_0_white.png" id="23_1hbff"]
+[ext_resource type="Texture2D" uid="uid://celd6epomwbcx" path="res://assets/art/textures/s01_op-schoot/T_S01_Extra_1_color.png" id="24_ymwuk"]
+[ext_resource type="Texture2D" uid="uid://dn6mwxb6aikr1" path="res://assets/art/textures/s01_op-schoot/T_S01_Extra_2_shadow.png" id="25_tqrr1"]
+[ext_resource type="Texture2D" uid="uid://byotd4rqh528j" path="res://assets/art/textures/s01_op-schoot/T_S01_Extra_3_line.png" id="26_dqk86"]
+[ext_resource type="Texture2D" uid="uid://c8adxaertbhyt" path="res://assets/art/textures/s01_op-schoot/T_S01_Extra_4_lineextra.png" id="27_n7siy"]
 [ext_resource type="Texture2D" uid="uid://ba3fe2x64vacl" path="res://assets/art/textures/s01_op-schoot/T_S01_Hand_0_white.png" id="30_n2758"]
 [ext_resource type="Texture2D" uid="uid://b7yaf5msifafk" path="res://assets/art/textures/s01_op-schoot/T_S01_Hand_1_color.png" id="31_w1j0k"]
 [ext_resource type="Texture2D" uid="uid://cgk2tjj7r05h8" path="res://assets/art/textures/s01_op-schoot/T_S01_Hand_2_shadow.png" id="32_mnb76"]
 [ext_resource type="Texture2D" uid="uid://w87jgk8dpbne" path="res://assets/art/textures/s01_op-schoot/T_S01_Hand_3_line.png" id="33_1x284"]
 [ext_resource type="Texture2D" uid="uid://e6x8k1vorird" path="res://assets/art/textures/s01_op-schoot/T_S01_Hand_4_lineextra.png" id="34_oj28p"]
 
-[node name="Visuals_S01_OpSchoot" type="Control" unique_id=661635230]
+[node name="Visuals_S01_OpSchoot" type="Control" unique_id=661635230 node_paths=PackedStringArray("display_kid", "kid_visual", "children_foreground", "speech_bubble", "spoken_text", "next_button")]
 layout_mode = 3
 anchors_preset = 15
 anchor_right = 1.0
 anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
+script = ExtResource("1_ymwuk")
+display_kid = NodePath("Apply_Kid_Data")
+kid_visual = NodePath("Kid")
+children_foreground = NodePath("ForegroundKids")
+speech_bubble = NodePath("Speechbubble")
+spoken_text = NodePath("Speechbubble/VBoxContainer/Label")
+next_button = NodePath("Speechbubble/Control/Button")
 
 [node name="Apply_Kid_Data" type="Node" parent="." unique_id=1501139519 node_paths=PackedStringArray("kid_base_visuals", "kid_hair_visuals")]
 script = ExtResource("7_y8kie")
@@ -39,25 +51,6 @@ base_material_src = ExtResource("2_tfdcd")
 hair_material_src = ExtResource("3_j0jsv")
 kid_base_visuals = [NodePath("../Kid/Base/Color"), NodePath("../Kid/Base/Shading"), NodePath("../Kid/Base/Line")]
 kid_hair_visuals = [NodePath("../Kid/Hair/Color"), NodePath("../Kid/Hair/Shading"), NodePath("../Kid/Hair/Line"), NodePath("../Kid/Hair/LineExtra")]
-
-[node name="concept art" type="TextureRect" parent="." unique_id=2124070547]
-visible = false
-layout_mode = 1
-anchors_preset = 8
-anchor_left = 0.5
-anchor_top = 0.5
-anchor_right = 0.5
-anchor_bottom = 0.5
-offset_left = -960.0
-offset_top = -540.0
-offset_right = 1600.0
-offset_bottom = 900.0
-grow_horizontal = 2
-grow_vertical = 2
-scale = Vector2(0.75, 0.75)
-size_flags_horizontal = 4
-size_flags_vertical = 4
-texture = ExtResource("9_j4rv2")
 
 [node name="WhiteBackground" type="Panel" parent="." unique_id=844961076]
 layout_mode = 1
@@ -151,7 +144,7 @@ grow_vertical = 2
 mouse_filter = 2
 texture = ExtResource("16_wg5qu")
 
-[node name="Characters" type="Control" parent="." unique_id=909352330]
+[node name="Sint" type="Control" parent="." unique_id=909352330]
 layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
@@ -162,7 +155,7 @@ grow_horizontal = 2
 grow_vertical = 2
 scale = Vector2(0.75, 0.75)
 
-[node name="White" type="TextureRect" parent="Characters" unique_id=284496785]
+[node name="White" type="TextureRect" parent="Sint" unique_id=284496785]
 modulate = Color(0, 1, 1, 1)
 material = ExtResource("10_xtqyo")
 layout_mode = 1
@@ -174,7 +167,7 @@ grow_vertical = 2
 mouse_filter = 2
 texture = ExtResource("17_6jxxr")
 
-[node name="Color" type="TextureRect" parent="Characters" unique_id=1576740998]
+[node name="Color" type="TextureRect" parent="Sint" unique_id=1576740998]
 modulate = Color(0.2901961, 1, 1, 1)
 material = ExtResource("10_xtqyo")
 layout_mode = 1
@@ -186,7 +179,7 @@ grow_vertical = 2
 mouse_filter = 2
 texture = ExtResource("18_sb3u3")
 
-[node name="Shadow" type="TextureRect" parent="Characters" unique_id=1245085562]
+[node name="Shadow" type="TextureRect" parent="Sint" unique_id=1245085562]
 modulate = Color(0.4862745, 1, 1, 1)
 material = ExtResource("10_xtqyo")
 layout_mode = 1
@@ -198,7 +191,7 @@ grow_vertical = 2
 mouse_filter = 2
 texture = ExtResource("19_f2ouh")
 
-[node name="Line" type="TextureRect" parent="Characters" unique_id=895972504]
+[node name="Line" type="TextureRect" parent="Sint" unique_id=895972504]
 modulate = Color(0.69803923, 1, 1, 1)
 material = ExtResource("10_xtqyo")
 layout_mode = 1
@@ -210,7 +203,7 @@ grow_vertical = 2
 mouse_filter = 2
 texture = ExtResource("20_w3un5")
 
-[node name="LineAccidentals" type="TextureRect" parent="Characters" unique_id=1578364394]
+[node name="LineAccidentals" type="TextureRect" parent="Sint" unique_id=1578364394]
 material = ExtResource("10_xtqyo")
 layout_mode = 1
 anchors_preset = 15
@@ -305,3 +298,110 @@ grow_horizontal = 2
 grow_vertical = 2
 mouse_filter = 2
 texture = ExtResource("34_oj28p")
+
+[node name="ForegroundKids" type="Control" parent="." unique_id=2001776203]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_right = 640.0
+offset_bottom = 360.0
+grow_horizontal = 2
+grow_vertical = 2
+scale = Vector2(0.75, 0.75)
+
+[node name="White" type="TextureRect" parent="ForegroundKids" unique_id=1552533973]
+modulate = Color(0, 1, 1, 1)
+material = ExtResource("10_xtqyo")
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+texture = ExtResource("23_1hbff")
+
+[node name="Color" type="TextureRect" parent="ForegroundKids" unique_id=1936187813]
+modulate = Color(0.2901961, 1, 1, 1)
+material = ExtResource("10_xtqyo")
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+texture = ExtResource("24_ymwuk")
+
+[node name="Shadow" type="TextureRect" parent="ForegroundKids" unique_id=192440918]
+modulate = Color(0.4862745, 1, 1, 1)
+material = ExtResource("10_xtqyo")
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+texture = ExtResource("25_tqrr1")
+
+[node name="Line" type="TextureRect" parent="ForegroundKids" unique_id=1542726786]
+modulate = Color(0.69803923, 1, 1, 1)
+material = ExtResource("10_xtqyo")
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+texture = ExtResource("26_dqk86")
+
+[node name="LineAccidentals" type="TextureRect" parent="ForegroundKids" unique_id=422075672]
+material = ExtResource("10_xtqyo")
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+texture = ExtResource("27_n7siy")
+
+[node name="Speechbubble" type="PanelContainer" parent="." unique_id=1246872842]
+custom_maximum_size = Vector2(500, -1)
+layout_mode = 0
+offset_left = 1231.0
+offset_top = 168.0
+offset_right = 1742.0
+offset_bottom = 432.0
+theme_type_variation = &"PanelContainer_Medium"
+
+[node name="VBoxContainer" type="VBoxContainer" parent="Speechbubble" unique_id=118268906]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="Speechbubble/VBoxContainer" unique_id=147945532]
+layout_mode = 2
+text = "Lorem ipsum dolor sit amet yada yada"
+autowrap_mode = 2
+
+[node name="Control" type="Control" parent="Speechbubble" unique_id=638101900]
+layout_mode = 2
+
+[node name="Button" type="Button" parent="Speechbubble/Control" unique_id=1323427448]
+layout_mode = 1
+anchors_preset = 3
+anchor_left = 1.0
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -112.0
+offset_top = -36.0
+offset_right = 94.0
+offset_bottom = 69.0
+grow_horizontal = 0
+grow_vertical = 0
+size_flags_horizontal = 4
+size_flags_vertical = 4
+text = "Aha!"

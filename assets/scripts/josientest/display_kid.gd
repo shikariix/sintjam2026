@@ -46,8 +46,7 @@ func _set_state(state : STATE):
 	if kid_request != null:
 		kid_request.visible = (state == STATE.INFO)
 	if kid_sweetness != null:
-		# THIS SHOULD ACTUALLY BE BASED ON GAMEMODE
-		kid_sweetness.visible = (state == STATE.INFO)
+		kid_sweetness.visible = (state == STATE.INFO or SinterGlobal.gamemode == SinterGlobal.GAMEMODE.COMPLEX)
 	if kid_enjoyment != null:
 		kid_enjoyment.visible = (state == STATE.SCORE)
 	if score_stars != null:
@@ -112,14 +111,12 @@ func _apply_gift_data(data : Gift_Data):
 	for gift_visual in received_gift:
 		gift_visual.texture = data.texture
 	
-	# dummy code for gamemode where score is based on if you match kid enjoyment to kid sweetness
+	# for gamemode where score is based on if you match kid enjoyment to kid sweetness
 	var score = enjoyment
 	var display_score = display_enjoyment
-	var sweetness_gamemode = false
-	if sweetness_gamemode:
+	if SinterGlobal.gamemode == SinterGlobal.GAMEMODE.COMPLEX:
 		score = clamp(1.0 - abs(current_kid.sweetness - enjoyment), 0.0, 1.0)
 		display_score = round(score * 5.0)
-		pass
 	
 	if score_stars != null:
 		score_stars.value = display_score

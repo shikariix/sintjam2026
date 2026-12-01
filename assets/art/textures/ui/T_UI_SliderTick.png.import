@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://b47jewflpicg3"
-path="res://.godot/imported/T_Concept_Scene01_OpSchoot.png-00ea6bc396bc6a831e0fd16bb78d6c21.ctex"
+uid="uid://copv4r3220uid"
+path="res://.godot/imported/T_UI_SliderTick.png-f3c2d7176705e8e67188d752459d54a2.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/art/textures/concept-art-placeholders/T_Concept_Scene01_OpSchoot.png"
-dest_files=["res://.godot/imported/T_Concept_Scene01_OpSchoot.png-00ea6bc396bc6a831e0fd16bb78d6c21.ctex"]
+source_file="res://assets/art/textures/ui/T_UI_SliderTick.png"
+dest_files=["res://.godot/imported/T_UI_SliderTick.png-f3c2d7176705e8e67188d752459d54a2.ctex"]
 
 [params]
 

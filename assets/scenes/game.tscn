@@ -14,21 +14,30 @@
 [ext_resource type="Resource" uid="uid://qpxnih22khid" path="res://assets/resources/kids/r_kid_thijs.tres" id="10_5jdip"]
 [ext_resource type="PackedScene" uid="uid://bnomc82bdd0o5" path="res://assets/scenes/dorp_scene.tscn" id="14_s2rys"]
 
-[node name="Game" type="Node" unique_id=461088466]
+[node name="Game" type="Control" unique_id=876511102]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
 script = ExtResource("1_5aext")
 all_kids = Array[ExtResource("4_pkhv0")]([ExtResource("5_i358u"), ExtResource("6_s2rys"), ExtResource("7_fc420"), ExtResource("8_kc0sw"), ExtResource("9_fqk1v"), ExtResource("10_5jdip")])
 
 [node name="SarahTesting" parent="." unique_id=1870176279 instance=ExtResource("2_dis88")]
+layout_mode = 1
 
 [node name="DorpScene" parent="." unique_id=1934010388 instance=ExtResource("14_s2rys")]
+layout_mode = 1
 
 [node name="GroteBoek" parent="." unique_id=1037165394 instance=ExtResource("1_cb66b")]
+layout_mode = 1
 mouse_filter = 1
 mouse_behavior_recursive = 1
 script = ExtResource("3_j62u1")
 
 [node name="Grote_Boek_Knop" type="Control" parent="." unique_id=1699852376]
-layout_mode = 3
+layout_mode = 1
 anchors_preset = 1
 anchor_left = 1.0
 anchor_right = 1.0

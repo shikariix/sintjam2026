@@ -1,0 +1,494 @@
+[gd_scene format=3 uid="uid://c7aituuqp8umf"]
+
+[ext_resource type="Material" uid="uid://vfmn7qt57gdy" path="res://assets/art/materials/m_text.tres" id="1_j2ibo"]
+[ext_resource type="Material" uid="uid://ba2n3w1hy18s3" path="res://assets/art/materials/m_main.tres" id="2_c7o2b"]
+[ext_resource type="Script" uid="uid://bx1s7ph61ha33" path="res://assets/scripts/josientest/button_openpanel.gd" id="2_mkrhc"]
+[ext_resource type="Texture2D" uid="uid://bdetdvgyth3mm" path="res://SP_Icon_Temporary.png" id="3_dtd2l"]
+[ext_resource type="PackedScene" uid="uid://dvux4dy2mb8tn" path="res://assets/scenes/ui/ui_closebutton.tscn" id="4_c7o2b"]
+[ext_resource type="Script" uid="uid://vavdys38l7bj" path="res://assets/scripts/josientest/button_startgame.gd" id="5_qgvkl"]
+[ext_resource type="Texture2D" uid="uid://bbegdxq4xibus" path="res://assets/art/textures/ui/T_UI_SliderBackground.png" id="5_st0t3"]
+[ext_resource type="Texture2D" uid="uid://3wnu1u6ho2kw" path="res://assets/art/textures/ui/T_Credits.png" id="6_aq6k6"]
+
+[node name="ui_mainmenu" type="Control" unique_id=1989304210]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Title_Placeholder" type="Label" parent="." unique_id=1873261344]
+material = ExtResource("1_j2ibo")
+layout_mode = 0
+offset_left = 103.0
+offset_top = 124.0
+offset_right = 638.0
+offset_bottom = 427.0
+theme_override_colors/font_color = Color(0.95686275, 0.9098039, 0.45882353, 1)
+theme_override_colors/font_outline_color = Color(0.92941177, 0.13725491, 0.26666668, 1)
+theme_override_constants/outline_size = 32
+theme_override_font_sizes/font_size = 150
+text = "Sinter
+Simulator"
+horizontal_alignment = 1
+
+[node name="Title_Placeholder2" type="Label" parent="." unique_id=945132629]
+material = ExtResource("1_j2ibo")
+layout_mode = 0
+offset_left = 218.0
+offset_top = 258.0
+offset_right = 483.0
+offset_bottom = 299.0
+theme_override_colors/font_color = Color(0.95686275, 0.9098039, 0.45882353, 1)
+theme_override_colors/font_outline_color = Color(0.92941177, 0.13725491, 0.26666668, 1)
+theme_override_constants/outline_size = 5
+theme_override_font_sizes/font_size = 30
+text = "(placeholder voor logo)"
+horizontal_alignment = 1
+
+[node name="Title_Placeholder3" type="Label" parent="." unique_id=1524486316]
+material = ExtResource("1_j2ibo")
+layout_mode = 0
+offset_left = 1042.0
+offset_top = 541.0
+offset_right = 1307.0
+offset_bottom = 582.0
+theme_override_colors/font_color = Color(0.95686275, 0.9098039, 0.45882353, 1)
+theme_override_colors/font_outline_color = Color(0.92941177, 0.13725491, 0.26666668, 1)
+theme_override_constants/outline_size = 5
+theme_override_font_sizes/font_size = 30
+text = "(moet randomized)"
+horizontal_alignment = 1
+
+[node name="MenuButtons" type="VBoxContainer" parent="." unique_id=156514156]
+layout_mode = 0
+offset_left = 93.0
+offset_top = 555.0
+offset_right = 485.0
+offset_bottom = 1011.0
+
+[node name="Play" type="Button" parent="MenuButtons" unique_id=1235418399 node_paths=PackedStringArray("panel_to_open")]
+material = ExtResource("1_j2ibo")
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_font_sizes/font_size = 64
+text = "Spelen!"
+script = ExtResource("2_mkrhc")
+panel_to_open = NodePath("../../DifficultySelect")
+
+[node name="Options" type="Button" parent="MenuButtons" unique_id=605999911 node_paths=PackedStringArray("panel_to_open")]
+material = ExtResource("1_j2ibo")
+layout_mode = 2
+theme_override_font_sizes/font_size = 64
+text = "opties"
+script = ExtResource("2_mkrhc")
+panel_to_open = NodePath("../../Options")
+
+[node name="Credits" type="Button" parent="MenuButtons" unique_id=316905781 node_paths=PackedStringArray("panel_to_open")]
+material = ExtResource("1_j2ibo")
+layout_mode = 2
+theme_override_font_sizes/font_size = 64
+text = "credits"
+script = ExtResource("2_mkrhc")
+panel_to_open = NodePath("../../Credits")
+
+[node name="DifficultySelect" type="MarginContainer" parent="." unique_id=905284641]
+visible = false
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 0
+theme_override_constants/margin_left = 100
+theme_override_constants/margin_top = 50
+theme_override_constants/margin_right = 100
+theme_override_constants/margin_bottom = 50
+
+[node name="HBoxContainer" type="HBoxContainer" parent="DifficultySelect" unique_id=1526203025]
+layout_mode = 2
+
+[node name="Easy" type="MarginContainer" parent="DifficultySelect/HBoxContainer" unique_id=1854635987]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/margin_left = -30
+theme_override_constants/margin_right = -30
+
+[node name="Easy" type="PanelContainer" parent="DifficultySelect/HBoxContainer/Easy" unique_id=635828158]
+material = ExtResource("1_j2ibo")
+layout_mode = 2
+size_flags_horizontal = 3
+theme_type_variation = &"PanelContainer_Medium"
+
+[node name="MarginContainer" type="MarginContainer" parent="DifficultySelect/HBoxContainer/Easy/Easy" unique_id=671282660]
+layout_mode = 2
+theme_override_constants/margin_left = 40
+theme_override_constants/margin_top = 40
+theme_override_constants/margin_right = 40
+theme_override_constants/margin_bottom = 40
+
+[node name="VBoxContainer" type="VBoxContainer" parent="DifficultySelect/HBoxContainer/Easy/Easy/MarginContainer" unique_id=1158144842]
+layout_mode = 2
+
+[node name="Name" type="Label" parent="DifficultySelect/HBoxContainer/Easy/Easy/MarginContainer/VBoxContainer" unique_id=2011781471]
+material = ExtResource("1_j2ibo")
+layout_mode = 2
+theme_override_font_sizes/font_size = 64
+text = "Barmhartige Sint"
+horizontal_alignment = 1
+
+[node name="Difficulty" type="Label" parent="DifficultySelect/HBoxContainer/Easy/Easy/MarginContainer/VBoxContainer" unique_id=552819393]
+material = ExtResource("1_j2ibo")
+layout_mode = 2
+theme_override_font_sizes/font_size = 48
+text = "(makkelijk)"
+horizontal_alignment = 1
+
+[node name="TextureRect" type="TextureRect" parent="DifficultySelect/HBoxContainer/Easy/Easy/MarginContainer/VBoxContainer" unique_id=1957326240]
+material = ExtResource("2_c7o2b")
+layout_mode = 2
+texture = ExtResource("3_dtd2l")
+stretch_mode = 5
+
+[node name="Description" type="Label" parent="DifficultySelect/HBoxContainer/Easy/Easy/MarginContainer/VBoxContainer" unique_id=1277213602]
+material = ExtResource("1_j2ibo")
+layout_mode = 2
+theme_override_font_sizes/font_size = 42
+text = "In deze modus haal je de beste score wanneer je kinderen cadeautjes geeft die ze graag willen hebben."
+autowrap_mode = 2
+
+[node name="Spacer" type="Control" parent="DifficultySelect/HBoxContainer/Easy/Easy/MarginContainer/VBoxContainer" unique_id=1723775965]
+layout_mode = 2
+size_flags_vertical = 3
+
+[node name="Button" type="Button" parent="DifficultySelect/HBoxContainer/Easy/Easy/MarginContainer/VBoxContainer" unique_id=1833703532]
+material = ExtResource("1_j2ibo")
+custom_minimum_size = Vector2(400, 0)
+custom_maximum_size = Vector2(400, -1)
+layout_mode = 2
+size_flags_horizontal = 4
+theme_override_font_sizes/font_size = 64
+text = "Spelen"
+script = ExtResource("5_qgvkl")
+
+[node name="Hard" type="MarginContainer" parent="DifficultySelect/HBoxContainer" unique_id=1194597037]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/margin_left = -30
+theme_override_constants/margin_right = -30
+
+[node name="Hard" type="PanelContainer" parent="DifficultySelect/HBoxContainer/Hard" unique_id=810551487]
+material = ExtResource("1_j2ibo")
+layout_mode = 2
+size_flags_horizontal = 3
+theme_type_variation = &"PanelContainer_Medium"
+
+[node name="MarginContainer" type="MarginContainer" parent="DifficultySelect/HBoxContainer/Hard/Hard" unique_id=1664565327]
+layout_mode = 2
+theme_override_constants/margin_left = 40
+theme_override_constants/margin_top = 40
+theme_override_constants/margin_right = 40
+theme_override_constants/margin_bottom = 40
+
+[node name="VBoxContainer" type="VBoxContainer" parent="DifficultySelect/HBoxContainer/Hard/Hard/MarginContainer" unique_id=420776973]
+layout_mode = 2
+
+[node name="Name" type="Label" parent="DifficultySelect/HBoxContainer/Hard/Hard/MarginContainer/VBoxContainer" unique_id=193009884]
+material = ExtResource("1_j2ibo")
+layout_mode = 2
+theme_override_font_sizes/font_size = 64
+text = "Strenge Sint"
+horizontal_alignment = 1
+
+[node name="Difficulty" type="Label" parent="DifficultySelect/HBoxContainer/Hard/Hard/MarginContainer/VBoxContainer" unique_id=639123544]
+material = ExtResource("1_j2ibo")
+layout_mode = 2
+theme_override_font_sizes/font_size = 48
+text = "(moeilijk)"
+horizontal_alignment = 1
+
+[node name="TextureRect" type="TextureRect" parent="DifficultySelect/HBoxContainer/Hard/Hard/MarginContainer/VBoxContainer" unique_id=378580152]
+material = ExtResource("2_c7o2b")
+layout_mode = 2
+texture = ExtResource("3_dtd2l")
+stretch_mode = 5
+
+[node name="Description" type="Label" parent="DifficultySelect/HBoxContainer/Hard/Hard/MarginContainer/VBoxContainer" unique_id=855480666]
+material = ExtResource("1_j2ibo")
+layout_mode = 2
+theme_override_font_sizes/font_size = 42
+text = "In deze modus krijg je strafpunten als kinderen die stout waren heel blij zijn met hun cadeautje."
+autowrap_mode = 2
+
+[node name="Spacer" type="Control" parent="DifficultySelect/HBoxContainer/Hard/Hard/MarginContainer/VBoxContainer" unique_id=1001263221]
+layout_mode = 2
+size_flags_vertical = 3
+
+[node name="Button" type="Button" parent="DifficultySelect/HBoxContainer/Hard/Hard/MarginContainer/VBoxContainer" unique_id=2131921028]
+material = ExtResource("1_j2ibo")
+custom_minimum_size = Vector2(400, 0)
+custom_maximum_size = Vector2(400, -1)
+layout_mode = 2
+size_flags_horizontal = 4
+theme_override_font_sizes/font_size = 64
+text = "Spelen"
+script = ExtResource("5_qgvkl")
+gamemode = 1
+
+[node name="Options" type="Control" parent="." unique_id=534286494]
+visible = false
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Options" type="PanelContainer" parent="Options" unique_id=1880335955]
+material = ExtResource("2_c7o2b")
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -680.0
+offset_top = -410.0
+offset_right = 680.0
+offset_bottom = 410.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_type_variation = &"PanelContainer_Medium"
+
+[node name="Control" type="Control" parent="Options/Options" unique_id=273202063]
+custom_minimum_size = Vector2(1200, 700)
+layout_mode = 2
+
+[node name="TextureRect" type="TextureRect" parent="Options/Options/Control" unique_id=1738203280]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -76.0
+offset_top = -135.0
+offset_right = 531.41504
+offset_bottom = -71.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("5_st0t3")
+
+[node name="TextureRect2" type="TextureRect" parent="Options/Options/Control" unique_id=1640086099]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -72.0
+offset_top = -2.0
+offset_right = 535.41504
+offset_bottom = 62.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("5_st0t3")
+
+[node name="MarginContainer" type="MarginContainer" parent="Options/Options/Control" unique_id=1410428725]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/margin_left = 30
+theme_override_constants/margin_top = 30
+theme_override_constants/margin_right = 70
+theme_override_constants/margin_bottom = 30
+
+[node name="VBoxContainer" type="VBoxContainer" parent="Options/Options/Control/MarginContainer" unique_id=202628637]
+layout_mode = 2
+
+[node name="Opties" type="Label" parent="Options/Options/Control/MarginContainer/VBoxContainer" unique_id=2047472497]
+custom_minimum_size = Vector2(0, 150)
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 1
+theme_override_font_sizes/font_size = 100
+text = "Opties"
+
+[node name="GridContainer" type="GridContainer" parent="Options/Options/Control/MarginContainer/VBoxContainer" unique_id=737688441]
+layout_mode = 2
+columns = 2
+
+[node name="Volume" type="Label" parent="Options/Options/Control/MarginContainer/VBoxContainer/GridContainer" unique_id=887984684]
+custom_minimum_size = Vector2(0, 130)
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_stretch_ratio = 0.5
+theme_override_font_sizes/font_size = 64
+text = "Muziek volume"
+vertical_alignment = 1
+
+[node name="VolumeSlider" type="HSlider" parent="Options/Options/Control/MarginContainer/VBoxContainer/GridContainer" unique_id=585123906]
+custom_minimum_size = Vector2(600, 0)
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 4
+size_flags_stretch_ratio = 2.0
+max_value = 1.0
+step = 0.0
+value = 1.0
+tick_count = 5
+ticks_on_borders = true
+ticks_position = 3
+
+[node name="Wobble" type="Label" parent="Options/Options/Control/MarginContainer/VBoxContainer/GridContainer" unique_id=295935771]
+custom_minimum_size = Vector2(0, 130)
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_stretch_ratio = 0.5
+theme_override_font_sizes/font_size = 64
+text = "Visuele wiebel"
+vertical_alignment = 1
+
+[node name="WobbleSlider" type="HSlider" parent="Options/Options/Control/MarginContainer/VBoxContainer/GridContainer" unique_id=1149107357]
+custom_minimum_size = Vector2(600, 0)
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 4
+size_flags_stretch_ratio = 2.0
+max_value = 1.0
+step = 0.0
+value = 0.5
+tick_count = 5
+ticks_on_borders = true
+ticks_position = 3
+
+[node name="ui_closebutton" parent="Options/Options/Control" unique_id=855016902 node_paths=PackedStringArray("panel_to_close") instance=ExtResource("4_c7o2b")]
+layout_mode = 1
+offset_left = -36.0
+offset_top = -47.0
+offset_right = 42.0
+offset_bottom = 29.0
+panel_to_close = NodePath("../../..")
+
+[node name="Credits" type="Control" parent="." unique_id=1426082675]
+visible = false
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Credits" type="PanelContainer" parent="Credits" unique_id=1333611484]
+material = ExtResource("2_c7o2b")
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -680.0
+offset_top = -410.0
+offset_right = 680.0
+offset_bottom = 410.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_type_variation = &"PanelContainer_Medium"
+
+[node name="Control" type="Control" parent="Credits/Credits" unique_id=743189766]
+custom_minimum_size = Vector2(1200, 700)
+layout_mode = 2
+
+[node name="TeamPicture" type="TextureRect" parent="Credits/Credits/Control" unique_id=1675509878]
+material = ExtResource("2_c7o2b")
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -420.0
+offset_top = -349.0
+offset_right = 540.0
+offset_bottom = 364.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("6_aq6k6")
+
+[node name="Label" type="Label" parent="Credits/Credits/Control" unique_id=179005115]
+material = ExtResource("1_j2ibo")
+layout_mode = 0
+offset_left = 213.0
+offset_top = 72.0
+offset_right = 458.0
+offset_bottom = 177.0
+text = "art
+asset implementatie
+game design"
+horizontal_alignment = 2
+
+[node name="Label2" type="Label" parent="Credits/Credits/Control" unique_id=812308492]
+material = ExtResource("1_j2ibo")
+layout_mode = 0
+offset_left = 11.0
+offset_top = 417.0
+offset_right = 161.0
+offset_bottom = 486.0
+text = "code
+game design"
+horizontal_alignment = 1
+
+[node name="Label3" type="Label" parent="Credits/Credits/Control" unique_id=2087265367]
+material = ExtResource("1_j2ibo")
+layout_mode = 0
+offset_left = 1026.0
+offset_top = 197.0
+offset_right = 1108.0
+offset_bottom = 230.0
+text = "muziek"
+horizontal_alignment = 1
+
+[node name="Label4" type="Label" parent="Credits/Credits/Control" unique_id=238994222]
+material = ExtResource("1_j2ibo")
+layout_mode = 0
+offset_left = 996.0
+offset_top = 143.0
+offset_right = 1098.0
+offset_bottom = 192.0
+theme_type_variation = &"HeaderLarge"
+text = "sofie:"
+horizontal_alignment = 1
+
+[node name="Label5" type="Label" parent="Credits/Credits/Control" unique_id=1985910924]
+material = ExtResource("1_j2ibo")
+layout_mode = 0
+offset_left = 368.0
+offset_top = 11.0
+offset_right = 492.0
+offset_bottom = 60.0
+theme_type_variation = &"HeaderLarge"
+text = "josien:"
+horizontal_alignment = 1
+
+[node name="Label6" type="Label" parent="Credits/Credits/Control" unique_id=1486502011]
+material = ExtResource("1_j2ibo")
+layout_mode = 0
+offset_left = 40.0
+offset_top = 354.0
+offset_right = 164.0
+offset_bottom = 403.0
+theme_type_variation = &"HeaderLarge"
+text = "sarah:"
+horizontal_alignment = 1
+
+[node name="ui_closebutton" parent="Credits/Credits/Control" unique_id=1626070117 node_paths=PackedStringArray("panel_to_close") instance=ExtResource("4_c7o2b")]
+layout_mode = 1
+offset_left = -36.0
+offset_top = -47.0
+offset_right = 42.0
+offset_bottom = 29.0
+panel_to_close = NodePath("../../..")

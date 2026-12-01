@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://8awowhintror"
-path="res://.godot/imported/SP_CloseCross.png-db7e362b38766f66961e4969c547c56a.ctex"
+uid="uid://bbegdxq4xibus"
+path="res://.godot/imported/T_UI_SliderBackground.png-b90c289ab25b5e11be9c1add22f42cd8.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/art/textures/_generic/SP_CloseCross.png"
-dest_files=["res://.godot/imported/SP_CloseCross.png-db7e362b38766f66961e4969c547c56a.ctex"]
+source_file="res://assets/art/textures/ui/T_UI_SliderBackground.png"
+dest_files=["res://.godot/imported/T_UI_SliderBackground.png-b90c289ab25b5e11be9c1add22f42cd8.ctex"]
 
 [params]
 

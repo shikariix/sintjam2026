@@ -1,4 +1,5 @@
-extends Node
+extends Control
+class_name Game
 
 #game script keeps track of current game state
 
@@ -11,7 +12,7 @@ var purchased_gifts: Array[Gift_Data]
 var shop_scene: Control
 
 # Called when the node enters the scene tree for the first time.
-func _ready() -> void:
+func _initialize() -> void:
 	grote_boek.init_kids_in_book(all_kids)
 	start_dorp_scene()
 

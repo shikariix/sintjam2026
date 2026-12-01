@@ -51,6 +51,6 @@ void fragment() {
 	//COLOR.a *= vertex_color.a * max(max(is_skin, is_eyes), vertex_color.b);
 	
 	vec2 screen_uv = SCREEN_UV * vec2(8.0, 4.5);
-	float fade = (3.0 - texture(fade_tex, screen_uv).r - vertex_color.r - vertex_color.b) * .3;
+	float fade = (2.0 - texture(fade_tex, screen_uv).r - vertex_color.r) * .5;
 	COLOR.a *= step(fade, vertex_color.a);
 }

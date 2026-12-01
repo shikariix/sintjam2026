@@ -35,10 +35,10 @@ grow_horizontal = 2
 grow_vertical = 2
 
 [node name="visuals_scene_01" parent="CanvasLayer/Test" unique_id=661635230 instance=ExtResource("1_0cnvd")]
-visible = false
 layout_mode = 1
 
 [node name="visuals_scene_02" parent="CanvasLayer/Test" unique_id=1951435640 instance=ExtResource("2_tpmrs")]
+visible = false
 layout_mode = 1
 
 [node name="gift_hitboxes_scene_02" parent="CanvasLayer/Test" unique_id=110165594 instance=ExtResource("3_p13ef")]
@@ -46,6 +46,7 @@ visible = false
 layout_mode = 1
 
 [node name="ui_shop_popup" parent="CanvasLayer/Test" unique_id=912720818 instance=ExtResource("4_ts1qc")]
+visible = false
 layout_mode = 0
 offset_left = 717.0
 offset_top = 293.0
@@ -122,7 +123,6 @@ expand_mode = 3
 stretch_mode = 4
 
 [node name="ui_boek" parent="CanvasLayer/Test" unique_id=1467709420 instance=ExtResource("2_ax352")]
-visible = false
 layout_mode = 1
 
 [node name="BookButton" parent="CanvasLayer/Test" unique_id=993157952 instance=ExtResource("7_gaav8")]

@@ -1,0 +1,69 @@
+[gd_scene format=3 uid="uid://ru5hw5euadi6"]
+
+[ext_resource type="Script" uid="uid://cb23k1ewkrwfd" path="res://assets/scripts/panelfademanager.gd" id="1_3a8vj"]
+[ext_resource type="Script" uid="uid://d1bvjoth44nxp" path="res://assets/scripts/scenemanager.gd" id="1_uyujg"]
+[ext_resource type="PackedScene" uid="uid://c7aituuqp8umf" path="res://assets/scenes/ui/ui_mainmenu.tscn" id="2_3cty4"]
+[ext_resource type="PackedScene" uid="uid://volwgq0ep10r" path="res://assets/scenes/visuals/visuals_scene_01.tscn" id="2_xd0gl"]
+[ext_resource type="Script" uid="uid://bwvqa33fjxu0h" path="res://assets/scripts/kidsmanager.gd" id="3_sjxnr"]
+[ext_resource type="Resource" uid="uid://bp1dvelncss50" path="res://assets/resources/lists/all_kid_data.tres" id="4_ctedi"]
+[ext_resource type="PackedScene" uid="uid://bwx331fposoce" path="res://assets/scenes/game.tscn" id="4_v7oj8"]
+[ext_resource type="Script" uid="uid://svuwnrf1gy5o" path="res://assets/scripts/visualsmanager.gd" id="5_qjcqc"]
+[ext_resource type="Material" uid="uid://deoovtboa6nwc" path="res://assets/art/materials/m_kid_base.tres" id="6_durth"]
+[ext_resource type="Material" uid="uid://dyi2f1fnmp23w" path="res://assets/art/materials/m_kid_hair.tres" id="7_ig8jw"]
+[ext_resource type="Material" uid="uid://ba2n3w1hy18s3" path="res://assets/art/materials/m_main.tres" id="8_dhhtd"]
+[ext_resource type="Material" uid="uid://vfmn7qt57gdy" path="res://assets/art/materials/m_text.tres" id="9_f1dbw"]
+
+[node name="SinterMain" type="Control" unique_id=867711586]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Managers" type="Node" parent="." unique_id=357979622]
+
+[node name="AudioManager" type="Node" parent="Managers" unique_id=1280097176]
+
+[node name="SceneManager" type="Node" parent="Managers" unique_id=1767266137 node_paths=PackedStringArray("main_menu", "op_schoot", "game")]
+script = ExtResource("1_uyujg")
+main_menu = NodePath("../../Scenes/ui_mainmenu")
+op_schoot = NodePath("../../Scenes/Visuals_S01_OpSchoot")
+game = NodePath("../../Scenes/Game")
+
+[node name="PanelFadeManager" type="Node" parent="Managers" unique_id=1403309231]
+script = ExtResource("1_3a8vj")
+
+[node name="KidsManager" type="Node" parent="Managers" unique_id=1234062086]
+script = ExtResource("3_sjxnr")
+kids_list = ExtResource("4_ctedi")
+
+[node name="VisualsManager" type="Node" parent="Managers" unique_id=1088500990 node_paths=PackedStringArray("wobble_slider")]
+script = ExtResource("5_qjcqc")
+wobble_slider = NodePath("../../Scenes/ui_mainmenu/Options/Options/Control/MarginContainer/VBoxContainer/GridContainer/WobbleSlider")
+wobbly_materials = Array[Material]([ExtResource("6_durth"), ExtResource("7_ig8jw"), ExtResource("8_dhhtd"), ExtResource("9_f1dbw")])
+
+[node name="BackgroundAlwaysWhite" type="Panel" parent="." unique_id=1878270752]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Scenes" type="Control" parent="." unique_id=818999510]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Visuals_S01_OpSchoot" parent="Scenes" unique_id=661635230 instance=ExtResource("2_xd0gl")]
+layout_mode = 1
+
+[node name="ui_mainmenu" parent="Scenes" unique_id=1989304210 instance=ExtResource("2_3cty4")]
+layout_mode = 1
+
+[node name="Game" parent="Scenes" unique_id=461088466 instance=ExtResource("4_v7oj8")]
+layout_mode = 1
