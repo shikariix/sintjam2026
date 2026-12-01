@@ -3,11 +3,13 @@
 [ext_resource type="Shader" uid="uid://2lv28w0oesi3" path="res://assets/art/shaders/sh_kid_attribute.gdshader" id="1_1774y"]
 [ext_resource type="Texture2D" uid="uid://dlkpl115x4nqb" path="res://assets/art/textures/_generic/T_Noise_Perlin_BlurredColour.png" id="2_fdrmx"]
 [ext_resource type="Texture2D" uid="uid://brav2kufbjyn2" path="res://assets/art/textures/child/hair/T_Palette_Kid_Hair.png" id="2_hn4uw"]
+[ext_resource type="Texture2D" uid="uid://fottui5uillu" path="res://assets/art/textures/_generic/T_Noise_Scribbly.png" id="3_wdhor"]
 
 [resource]
 shader = ExtResource("1_1774y")
 shader_parameter/noise_tex = ExtResource("2_fdrmx")
 shader_parameter/wiggle_intensity = 0.2
+shader_parameter/fade_tex = ExtResource("3_wdhor")
 shader_parameter/cells = Vector2(4, 4)
 shader_parameter/current_cell = Vector2(0, 3)
 shader_parameter/attribute_color_tex = ExtResource("2_hn4uw")

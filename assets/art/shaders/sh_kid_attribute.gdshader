@@ -3,6 +3,7 @@ render_mode unshaded;
 
 uniform sampler2D noise_tex : repeat_enable;
 uniform float wiggle_intensity = .5;
+uniform sampler2D fade_tex : repeat_enable;
 
 uniform vec2 cells = vec2(4, 4);
 uniform vec2 current_cell = vec2(0, 0);
@@ -28,7 +29,9 @@ void fragment() {
 	vec4 color = texture(TEXTURE, uv);
 	
 	color.rgb = texture(attribute_color_tex, vec2(-vertex_color.r, attribute_color)).rgb;
-	
 	COLOR = color;
-	COLOR.a *= vertex_color.a;
+	
+	vec2 screen_uv = SCREEN_UV * vec2(8.0, 4.5);
+	float fade = (3.0 - texture(fade_tex, screen_uv).r - vertex_color.r - vertex_color.b) * .3;
+	COLOR.a *= step(fade, vertex_color.a);
 }

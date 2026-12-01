@@ -1,7 +1,7 @@
 [gd_scene format=3 uid="uid://cil2gsjagu57r"]
 
 [ext_resource type="Material" uid="uid://ba2n3w1hy18s3" path="res://assets/art/materials/m_main.tres" id="1_2h2oq"]
-[ext_resource type="Texture2D" uid="uid://cjklymso3rnj4" path="res://assets/art/textures/ui_boekknop/T_UI_BoekKnop_Kruisje.png" id="2_cqrx0"]
+[ext_resource type="Texture2D" uid="uid://8awowhintror" path="res://assets/art/textures/_generic/SP_CloseCross.png" id="2_cqrx0"]
 [ext_resource type="Material" uid="uid://vfmn7qt57gdy" path="res://assets/art/materials/m_text.tres" id="3_aekbr"]
 [ext_resource type="Texture2D" uid="uid://dun6l6feyl05f" path="res://assets/art/textures/gifts/SP_Gift_Kipje.png" id="3_cqrx0"]
 
@@ -32,9 +32,8 @@ material = ExtResource("1_2h2oq")
 layout_mode = 0
 offset_left = 2.0
 offset_top = 5.0
-offset_right = 369.0
-offset_bottom = 372.0
-scale = Vector2(0.2, 0.2)
+offset_right = 77.0
+offset_bottom = 80.0
 mouse_filter = 2
 texture = ExtResource("2_cqrx0")
 
@@ -49,21 +48,24 @@ theme_override_constants/margin_bottom = 10
 layout_mode = 2
 
 [node name="GiftName" type="Label" parent="MarginContainer/VBoxContainer" unique_id=927150942]
+material = ExtResource("3_aekbr")
 layout_mode = 2
 size_flags_horizontal = 4
 theme_type_variation = &"HeaderLarge"
-text = "naam"
+text = "cadeaunaam"
 horizontal_alignment = 1
 autowrap_mode = 2
 
 [node name="Details (optional)" type="Label" parent="MarginContainer/VBoxContainer" unique_id=770657330]
 visible = false
+material = ExtResource("3_aekbr")
 layout_mode = 2
 size_flags_horizontal = 4
 text = "Optioneel: verdere info. Dit is als we dat willen toevoegen in de Gift_Data."
 autowrap_mode = 2
 
 [node name="TextureRect" type="TextureRect" parent="MarginContainer/VBoxContainer" unique_id=1677466352]
+material = ExtResource("1_2h2oq")
 layout_mode = 2
 size_flags_horizontal = 4
 size_flags_vertical = 4

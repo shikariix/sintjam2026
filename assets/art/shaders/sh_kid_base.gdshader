@@ -3,6 +3,7 @@ render_mode unshaded;
 
 uniform sampler2D noise_tex : repeat_enable;
 uniform float wiggle_intensity = .5;
+uniform sampler2D fade_tex : repeat_enable;
 
 uniform sampler2D skin_color_tex : repeat_enable;
 uniform vec2 skin_color = vec2(0, 0);
@@ -47,5 +48,9 @@ void fragment() {
 	color.rgb = mix(color.rgb, skin, is_skin);
 	
 	COLOR = color;
-	COLOR.a *= vertex_color.a * max(max(is_skin, is_eyes), vertex_color.b);
+	//COLOR.a *= vertex_color.a * max(max(is_skin, is_eyes), vertex_color.b);
+	
+	vec2 screen_uv = SCREEN_UV * vec2(8.0, 4.5);
+	float fade = (3.0 - texture(fade_tex, screen_uv).r - vertex_color.r - vertex_color.b) * .3;
+	COLOR.a *= step(fade, vertex_color.a);
 }

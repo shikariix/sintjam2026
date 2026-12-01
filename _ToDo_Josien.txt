@@ -1,7 +1,6 @@
 
 Design:
 	- ontwerp kind speech bubble
-	- ontwerp sintertoys popup UI
 	- ontwerp titelscherm (optioneel)
 
 Artwork:
@@ -9,17 +8,17 @@ Artwork:
 	- UI art: kind speech bubble
 	- UI art: grote boek componenten
 		> score sterren oid
-	- UI art: sintertoys popup componenten
 	- kind verschillende niveaus van blijheid (optioneel)
 	- itch thumbnail
 
 UI implementatie:
 	- het grote boek (incl score versie)
-	- sintertoys popup
 
-Tech art:
-	- fadeout / fadein in stijl
-	- kind-op-schoot swap in stijl (optioneel)
+Misc:
+	- audio implementatie
+
+Optionele verbeteringen:
+	- sintertoys popup panels (pixel density en line thickness)
 
 
 
@@ -45,3 +44,7 @@ Done:
 	- mokerveel cadeau art
 	- gift resources
 	- sintertoys gift hitboxes
+	- ontwerp sintertoys popup UI
+	- UI art: sintertoys popup componenten
+	- sintertoys popup
+	- fadeout / fadein in stijl

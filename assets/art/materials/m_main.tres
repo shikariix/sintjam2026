@@ -2,8 +2,10 @@
 
 [ext_resource type="Shader" uid="uid://8rwj02v41pxt" path="res://assets/art/shaders/sh_main.gdshader" id="1_imulw"]
 [ext_resource type="Texture2D" uid="uid://dlkpl115x4nqb" path="res://assets/art/textures/_generic/T_Noise_Perlin_BlurredColour.png" id="2_aaa8t"]
+[ext_resource type="Texture2D" uid="uid://fottui5uillu" path="res://assets/art/textures/_generic/T_Noise_Scribbly.png" id="2_wlchw"]
 
 [resource]
 shader = ExtResource("1_imulw")
 shader_parameter/noise_tex = ExtResource("2_aaa8t")
 shader_parameter/wiggle_intensity = 0.2
+shader_parameter/fade_tex = ExtResource("2_wlchw")
