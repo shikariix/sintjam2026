@@ -2,6 +2,7 @@
 
 [ext_resource type="Script" uid="uid://drojwte0m6sni" path="res://assets/scripts/boek_ui.gd" id="2_3qpfh"]
 [ext_resource type="PackedScene" uid="uid://dltnym1xr6reo" path="res://assets/scenes/ui/ui_boek.tscn" id="2_5lu8f"]
+[ext_resource type="PackedScene" uid="uid://cr23nrfjehok7" path="res://assets/scenes/ui/ui_boek_openclosebutton.tscn" id="3_5lu8f"]
 
 [node name="GroteBoek" type="Control" unique_id=1037165394]
 layout_mode = 3
@@ -15,3 +16,15 @@ grow_vertical = 2
 visible = false
 layout_mode = 1
 script = ExtResource("2_3qpfh")
+
+[node name="boek_openclosebutton" parent="." unique_id=993157952 instance=ExtResource("3_5lu8f")]
+layout_mode = 1
+
+[connection signal="pressed" from="boek_openclosebutton/Boek" to="boek_openclosebutton/Boek" method="hide"]
+[connection signal="pressed" from="boek_openclosebutton/Boek" to="boek_openclosebutton/Kruisje" method="show"]
+[connection signal="pressed" from="boek_openclosebutton/Boek" to="UI_Boek" method="toggle_grote_boek" binds= [true]]
+[connection signal="pressed" from="boek_openclosebutton/Kruisje" to="boek_openclosebutton/Boek" method="show"]
+[connection signal="pressed" from="boek_openclosebutton/Kruisje" to="boek_openclosebutton/Kruisje" method="hide"]
+[connection signal="pressed" from="boek_openclosebutton/Kruisje" to="UI_Boek" method="toggle_grote_boek" binds= [false]]
+
+[editable path="boek_openclosebutton"]
