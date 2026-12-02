@@ -35,7 +35,7 @@ func _mainmenu_to_opschoot():
 
 func _opschoot_to_sintertoys():
 	_set_active(op_schoot, false, true)
-	_set_active(sintertoys, true, true)
+	_set_active(sintertoys, true, true, SinterGlobal.panel_fade_manager.fade_time * 1.1)
 	
 	#ff lelijk maar dit is ook waar het grote boek actief wordt
 	_set_active(grote_boek, true)

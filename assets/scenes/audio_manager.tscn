@@ -1,0 +1,28 @@
+[gd_scene format=3 uid="uid://ldjpaefxdpgq"]
+
+[ext_resource type="Script" uid="uid://dq1wt724sg7y4" path="res://assets/scripts/audio_manager.gd" id="1_arthx"]
+[ext_resource type="AudioStream" uid="uid://pqiqmn11cxhd" path="res://assets/art/Audio/SFX/Au_OS_Sint_Uahah.wav" id="2_hxn8s"]
+[ext_resource type="AudioStream" uid="uid://bqsvfsjcnepts" path="res://assets/art/Audio/Music/Au_OKomeres_Intro.wav" id="2_j0gag"]
+[ext_resource type="AudioStream" uid="uid://c08ihwvse6fj4" path="res://assets/art/Audio/SFX/SnappyButton4.wav" id="2_vlrfc"]
+[ext_resource type="AudioStream" uid="uid://d1vnkp5vmit4g" path="res://assets/art/Audio/SFX/Au_OS_Sint_Hohohoh.wav" id="3_vlrfc"]
+[ext_resource type="AudioStream" uid="uid://dwiw0jhd3dknt" path="res://assets/art/Audio/SFX/Au_OS_Sint_Mhmahah.wav" id="4_j0gag"]
+[ext_resource type="AudioStream" uid="uid://p3oc4ltbhtgi" path="res://assets/art/Audio/SFX/Au_OS_Sint_Aaaahmhhmmm.wav" id="5_0513a"]
+[ext_resource type="AudioStream" uid="uid://dsrsr5go5icwt" path="res://assets/art/Audio/SFX/Au_OS_Sint_Muahah.wav" id="6_bp04k"]
+[ext_resource type="AudioStream" uid="uid://b4swrmdjfqa8j" path="res://assets/art/Audio/SFX/Au_OS_Sint_Ohohoho.wav" id="7_sqp0g"]
+[ext_resource type="AudioStream" uid="uid://cee1s4frefpg4" path="res://assets/art/Audio/Music/Au_OKomeres_Loop.mp3" id="10_0513a"]
+
+[node name="AudioManager" type="Node" unique_id=1899171788 node_paths=PackedStringArray("music_player", "oneshot_player")]
+script = ExtResource("1_arthx")
+music_player = NodePath("Music")
+oneshot_player = NodePath("Oneshot")
+music_intro = ExtResource("2_j0gag")
+button_sound = ExtResource("2_vlrfc")
+sinterpraat_sound = Array[AudioStream]([ExtResource("2_hxn8s"), ExtResource("3_vlrfc"), ExtResource("4_j0gag"), ExtResource("5_0513a"), ExtResource("6_bp04k"), ExtResource("7_sqp0g")])
+
+[node name="Music" type="AudioStreamPlayer" parent="." unique_id=1920022832]
+stream = ExtResource("10_0513a")
+bus = &"Music"
+parameters/looping = true
+
+[node name="Oneshot" type="AudioStreamPlayer" parent="." unique_id=870982783]
+bus = &"SFX"

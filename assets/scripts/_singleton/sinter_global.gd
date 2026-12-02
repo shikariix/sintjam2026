@@ -12,7 +12,7 @@ var scene_manager : SceneManager
 var panel_fade_manager : PanelFadeManager
 var kids_manager : KidsManager
 var gift_manager : GiftManager
-#var audio_manager : AudioManager
+var audio_manager : AudioManager
 
 # enums
 enum GAMEMODE { SIMPLE, COMPLEX }

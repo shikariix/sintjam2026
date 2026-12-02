@@ -1,6 +1,7 @@
 [gd_scene format=3 uid="uid://ru5hw5euadi6"]
 
 [ext_resource type="Script" uid="uid://cb23k1ewkrwfd" path="res://assets/scripts/panelfademanager.gd" id="1_3a8vj"]
+[ext_resource type="PackedScene" uid="uid://ldjpaefxdpgq" path="res://assets/scenes/audio_manager.tscn" id="1_36tiy"]
 [ext_resource type="Script" uid="uid://d1bvjoth44nxp" path="res://assets/scripts/scenemanager.gd" id="1_uyujg"]
 [ext_resource type="PackedScene" uid="uid://c7aituuqp8umf" path="res://assets/scenes/ui/ui_mainmenu.tscn" id="2_3cty4"]
 [ext_resource type="PackedScene" uid="uid://volwgq0ep10r" path="res://assets/scenes/visuals/visuals_scene_01.tscn" id="2_xd0gl"]
@@ -27,7 +28,7 @@ grow_vertical = 2
 
 [node name="Managers" type="Node" parent="." unique_id=357979622]
 
-[node name="AudioManager" type="Node" parent="Managers" unique_id=1280097176]
+[node name="AudioManager" parent="Managers" unique_id=1899171788 instance=ExtResource("1_36tiy")]
 
 [node name="SceneManager" type="Node" parent="Managers" unique_id=1767266137 node_paths=PackedStringArray("main_menu", "op_schoot", "sintertoys", "dorp", "grote_boek")]
 script = ExtResource("1_uyujg")
@@ -79,7 +80,6 @@ kid = NodePath("../Visuals_S01_OpSchoot/Apply_Kid_Data")
 layout_mode = 1
 
 [node name="Sintertoys_Scene" parent="Scenes" unique_id=1075578540 instance=ExtResource("16_us35x")]
-visible = true
 layout_mode = 1
 
 [node name="GroteBoek" parent="Scenes" unique_id=1037165394 instance=ExtResource("15_36tiy")]

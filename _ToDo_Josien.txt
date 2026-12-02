@@ -7,9 +7,6 @@ Artwork:
 	- itch thumbnail
 	- itch background (tiling scribbles?)
 
-Misc:
-	- audio implementatie
-
 Voor verbetering vatbaar:
 	- gift panel die correct kleiner wordt wanneer er dingen uitgehaald worden?????
 	- sintertoys popup panels (pixel density en line thickness)
@@ -57,3 +54,4 @@ Done:
 	- game logo
 	- robuustere panelmanager en schootscene tween handling
 	- meer kinderen!
+	- audio implementatie

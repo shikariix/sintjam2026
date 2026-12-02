@@ -76,6 +76,8 @@ func _reveal_button():
 	SinterGlobal.panel_fade_manager._start_open_panel(next_button)
 
 func _button_pressed():
+	if SinterGlobal.audio_manager != null:
+		SinterGlobal.audio_manager._play_sinterpraat(current_index)
 	if current_index < 5:
 		_fade_to_kid(current_index + 1)
 		spoken_text.visible_characters = 0
