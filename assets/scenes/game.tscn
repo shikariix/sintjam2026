@@ -1,17 +1,10 @@
 [gd_scene format=3 uid="uid://bwx331fposoce"]
 
-[ext_resource type="Script" uid="uid://cy4lnoycf6dav" path="res://assets/scenes/game.gd" id="1_5aext"]
+[ext_resource type="Script" uid="uid://cy4lnoycf6dav" path="res://assets/scripts/game.gd" id="1_5aext"]
 [ext_resource type="PackedScene" uid="uid://cgs8vqlifkcjh" path="res://assets/scenes/grote_boek.tscn" id="1_cb66b"]
-[ext_resource type="PackedScene" uid="uid://cikhbhlpntvl8" path="res://assets/scenes/sarah_testing.tscn" id="2_dis88"]
+[ext_resource type="PackedScene" uid="uid://b4wk4cuykuqhy" path="res://assets/scenes/sintertoys_scene.tscn" id="3_5aext"]
 [ext_resource type="Script" uid="uid://b57o17dn4tx3v" path="res://assets/scripts/grote_boek.gd" id="3_j62u1"]
 [ext_resource type="Texture2D" uid="uid://dw17beeor1ntd" path="res://assets/art/textures/ui_boekknop/T_UI_BoekKnop_Boek.png" id="4_5aext"]
-[ext_resource type="Script" uid="uid://ceqyh63xxr7k4" path="res://assets/resources/kids/kid_data.gd" id="4_pkhv0"]
-[ext_resource type="Resource" uid="uid://vwml33x4jk2v" path="res://assets/resources/kids/r_kid_jade.tres" id="5_i358u"]
-[ext_resource type="Resource" uid="uid://dp7up1miikum8" path="res://assets/resources/kids/r_kid_jimothy.tres" id="6_s2rys"]
-[ext_resource type="Resource" uid="uid://dmjs01ttai4nv" path="res://assets/resources/kids/r_kid_oscar.tres" id="7_fc420"]
-[ext_resource type="Resource" uid="uid://cxfg8860wbk0o" path="res://assets/resources/kids/r_kid_renske.tres" id="8_kc0sw"]
-[ext_resource type="Resource" uid="uid://jt6vw10bn752" path="res://assets/resources/kids/r_kid_suus.tres" id="9_fqk1v"]
-[ext_resource type="Resource" uid="uid://qpxnih22khid" path="res://assets/resources/kids/r_kid_thijs.tres" id="10_5jdip"]
 [ext_resource type="PackedScene" uid="uid://bnomc82bdd0o5" path="res://assets/scenes/dorp_scene.tscn" id="14_s2rys"]
 
 [node name="Game" type="Control" unique_id=876511102]
@@ -22,12 +15,12 @@ anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
 script = ExtResource("1_5aext")
-all_kids = Array[ExtResource("4_pkhv0")]([ExtResource("5_i358u"), ExtResource("6_s2rys"), ExtResource("7_fc420"), ExtResource("8_kc0sw"), ExtResource("9_fqk1v"), ExtResource("10_5jdip")])
-
-[node name="SarahTesting" parent="." unique_id=1870176279 instance=ExtResource("2_dis88")]
-layout_mode = 1
 
 [node name="DorpScene" parent="." unique_id=1934010388 instance=ExtResource("14_s2rys")]
+layout_mode = 1
+
+[node name="Sintertoys_Scene" parent="." unique_id=1075578540 instance=ExtResource("3_5aext")]
+visible = true
 layout_mode = 1
 
 [node name="GroteBoek" parent="." unique_id=1037165394 instance=ExtResource("1_cb66b")]

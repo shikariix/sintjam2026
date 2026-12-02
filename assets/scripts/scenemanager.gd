@@ -3,7 +3,9 @@ class_name SceneManager
 
 @export var main_menu : KidRandomizer
 @export var op_schoot : SchootScene
-@export var game : Game
+@export var sintertoys : SintertoysScene
+@export var dorp : DorpScene
+@export var grote_boek : GroteBoek
 
 func _ready():
 	if SinterGlobal.scene_manager == null:
@@ -14,7 +16,9 @@ func _ready():
 func _initialize():
 	_set_active(main_menu)
 	_set_active(op_schoot)
-	_set_active(game, false)
+	_set_active(sintertoys, false)
+	_set_active(dorp, false)
+	_set_active(grote_boek, false)
 	main_menu.can_randomize = true
 
 func _mainmenu_to_opschoot():
@@ -23,11 +27,24 @@ func _mainmenu_to_opschoot():
 	op_schoot._start_schootscene()
 	main_menu.can_randomize = false
 
-func _opschoot_to_game():
+#func _opschoot_to_game():
+#	_set_active(op_schoot, false, true)
+#	_set_active(game, true, true, SinterGlobal.panel_fade_manager.fade_time * 1.1)
+#	game.all_kids = SinterGlobal.kids
+#	game._initialize()
+
+func _opschoot_to_sintertoys():
 	_set_active(op_schoot, false, true)
-	_set_active(game, true, true, SinterGlobal.panel_fade_manager.fade_time * 1.1)
-	game.all_kids = SinterGlobal.kids
-	game._initialize()
+	_set_active(sintertoys, true, true)
+	
+	#ff lelijk maar dit is ook waar het grote boek actief wordt
+	_set_active(grote_boek, true)
+	grote_boek._initialize()
+
+func _sintertoys_to_dorp():
+	_set_active(sintertoys, false, true)
+	_set_active(dorp, true, true)
+	dorp._initialize()
 
 func _set_active(scene : Control, become_active : bool = true, fade : bool = false, predelay : float = 0.0):
 	if become_active:

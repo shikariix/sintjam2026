@@ -6,12 +6,16 @@
 [ext_resource type="PackedScene" uid="uid://volwgq0ep10r" path="res://assets/scenes/visuals/visuals_scene_01.tscn" id="2_xd0gl"]
 [ext_resource type="Script" uid="uid://bwvqa33fjxu0h" path="res://assets/scripts/kids_stuff/kidsmanager.gd" id="3_sjxnr"]
 [ext_resource type="Resource" uid="uid://bp1dvelncss50" path="res://assets/resources/lists/all_kid_data.tres" id="4_ctedi"]
-[ext_resource type="PackedScene" uid="uid://bwx331fposoce" path="res://assets/scenes/game.tscn" id="4_v7oj8"]
 [ext_resource type="Script" uid="uid://svuwnrf1gy5o" path="res://assets/scripts/visualsmanager.gd" id="5_qjcqc"]
 [ext_resource type="Material" uid="uid://deoovtboa6nwc" path="res://assets/art/materials/m_kid_base.tres" id="6_durth"]
 [ext_resource type="Material" uid="uid://dyi2f1fnmp23w" path="res://assets/art/materials/m_kid_hair.tres" id="7_ig8jw"]
 [ext_resource type="Material" uid="uid://ba2n3w1hy18s3" path="res://assets/art/materials/m_main.tres" id="8_dhhtd"]
 [ext_resource type="Material" uid="uid://vfmn7qt57gdy" path="res://assets/art/materials/m_text.tres" id="9_f1dbw"]
+[ext_resource type="Script" uid="uid://dw5wucebdius6" path="res://assets/scripts/giftmanager.gd" id="10_durth"]
+[ext_resource type="PackedScene" uid="uid://bnomc82bdd0o5" path="res://assets/scenes/dorp_scene.tscn" id="14_f1dbw"]
+[ext_resource type="PackedScene" uid="uid://cgs8vqlifkcjh" path="res://assets/scenes/grote_boek.tscn" id="15_36tiy"]
+[ext_resource type="Script" uid="uid://b57o17dn4tx3v" path="res://assets/scripts/grote_boek.gd" id="16_36tiy"]
+[ext_resource type="PackedScene" uid="uid://b4wk4cuykuqhy" path="res://assets/scenes/sintertoys_scene.tscn" id="16_us35x"]
 
 [node name="SinterMain" type="Control" unique_id=867711586]
 layout_mode = 3
@@ -25,11 +29,13 @@ grow_vertical = 2
 
 [node name="AudioManager" type="Node" parent="Managers" unique_id=1280097176]
 
-[node name="SceneManager" type="Node" parent="Managers" unique_id=1767266137 node_paths=PackedStringArray("main_menu", "op_schoot", "game")]
+[node name="SceneManager" type="Node" parent="Managers" unique_id=1767266137 node_paths=PackedStringArray("main_menu", "op_schoot", "sintertoys", "dorp", "grote_boek")]
 script = ExtResource("1_uyujg")
 main_menu = NodePath("../../Scenes/ui_mainmenu")
 op_schoot = NodePath("../../Scenes/Visuals_S01_OpSchoot")
-game = NodePath("../../Scenes/Game")
+sintertoys = NodePath("../../Scenes/Sintertoys_Scene")
+dorp = NodePath("../../Scenes/DorpScene")
+grote_boek = NodePath("../../Scenes/GroteBoek")
 
 [node name="PanelFadeManager" type="Node" parent="Managers" unique_id=1403309231]
 script = ExtResource("1_3a8vj")
@@ -42,6 +48,9 @@ kids_list = ExtResource("4_ctedi")
 script = ExtResource("5_qjcqc")
 wobble_slider = NodePath("../../Scenes/ui_mainmenu/Options/Options/Control/MarginContainer/VBoxContainer/GridContainer/WobbleSlider")
 wobbly_materials = Array[Material]([ExtResource("6_durth"), ExtResource("7_ig8jw"), ExtResource("8_dhhtd"), ExtResource("9_f1dbw")])
+
+[node name="GiftManager" type="Node" parent="Managers" unique_id=1920437052]
+script = ExtResource("10_durth")
 
 [node name="BackgroundAlwaysWhite" type="Panel" parent="." unique_id=1878270752]
 layout_mode = 1
@@ -66,6 +75,13 @@ layout_mode = 1
 layout_mode = 1
 kid = NodePath("../Visuals_S01_OpSchoot/Apply_Kid_Data")
 
-[node name="Game" parent="Scenes" unique_id=461088466 instance=ExtResource("4_v7oj8")]
-visible = false
+[node name="DorpScene" parent="Scenes" unique_id=1934010388 instance=ExtResource("14_f1dbw")]
 layout_mode = 1
+
+[node name="Sintertoys_Scene" parent="Scenes" unique_id=1075578540 instance=ExtResource("16_us35x")]
+visible = true
+layout_mode = 1
+
+[node name="GroteBoek" parent="Scenes" unique_id=1037165394 instance=ExtResource("15_36tiy")]
+layout_mode = 1
+script = ExtResource("16_36tiy")

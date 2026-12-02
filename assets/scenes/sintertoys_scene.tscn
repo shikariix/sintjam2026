@@ -1,0 +1,29 @@
+[gd_scene format=3 uid="uid://b4wk4cuykuqhy"]
+
+[ext_resource type="Script" uid="uid://cvhf1ywypltsp" path="res://assets/scripts/sintertoys_scene.gd" id="1_2j47i"]
+[ext_resource type="PackedScene" uid="uid://dg7x0bgi3006c" path="res://assets/scenes/visuals/visuals_scene_02.tscn" id="2_7b6fc"]
+[ext_resource type="PackedScene" uid="uid://o6tqgbrlt1go" path="res://assets/scenes/gift_hitboxes_scene_02.tscn" id="3_ldi4l"]
+[ext_resource type="PackedScene" uid="uid://cil2gsjagu57r" path="res://assets/scenes/ui/ui_shop_popup.tscn" id="4_si8wg"]
+
+[node name="Sintertoys_Scene" type="Control" unique_id=1075578540]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_2j47i")
+
+[node name="visuals_scene_02" parent="." unique_id=1951435640 instance=ExtResource("2_7b6fc")]
+layout_mode = 1
+
+[node name="gift_hitboxes_scene_02" parent="." unique_id=110165594 instance=ExtResource("3_ldi4l")]
+layout_mode = 1
+
+[node name="ShopPopup" parent="." unique_id=912720818 instance=ExtResource("4_si8wg")]
+layout_mode = 0
+
+[connection signal="pressed" from="ShopPopup/MarginContainer/VBoxContainer/Button" to="ShopPopup" method="_buy_button_pressed"]
+[connection signal="pressed" from="ShopPopup/MarginContainer/VBoxContainer/Button" to="ShopPopup/CloseButtonParent/ui_closebutton" method="_button_pressed"]
+
+[editable path="ShopPopup"]

@@ -82,4 +82,4 @@ func _button_pressed():
 		SinterGlobal.panel_fade_manager._start_close_panel(next_button)
 		next_button.visible = false
 	else:
-		SinterGlobal.scene_manager._opschoot_to_game()
+		SinterGlobal.scene_manager._opschoot_to_sintertoys()
