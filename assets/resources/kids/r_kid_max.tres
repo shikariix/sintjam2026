@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="Kid_Data" format=3 uid="uid://ctob18xlxt174"]
+
+[ext_resource type="Resource" uid="uid://b46xtxyikvtg7" path="res://assets/resources/gifts/Gift_Balletschoentjes.tres" id="1_4u84d"]
+[ext_resource type="Script" uid="uid://ceqyh63xxr7k4" path="res://assets/resources/kids/kid_data.gd" id="2_0jj07"]
+
+[resource]
+script = ExtResource("2_0jj07")
+name = "Max"
+sweetness = 0.59
+perfect_gift = ExtResource("1_4u84d")
+request = "Hoi Sinterklaas! Ik wil later een ballerina worden!"
+hair_style = 11
+hair_color = 6
+skin_color = 3
+shirt_color = 8
+pants_color = 4
+shoes_color = 7
+metadata/_custom_type_script = "uid://ceqyh63xxr7k4"

@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="Kid_Data" format=3 uid="uid://c8mx5vwa8cal"]
+
+[ext_resource type="Resource" uid="uid://dw5mi0kvxj5qh" path="res://assets/resources/gifts/Gift_Puzzelboek.tres" id="1_hphw4"]
+[ext_resource type="Script" uid="uid://ceqyh63xxr7k4" path="res://assets/resources/kids/kid_data.gd" id="2_xneum"]
+
+[resource]
+script = ExtResource("2_xneum")
+name = "Maya"
+sweetness = 0.66
+perfect_gift = ExtResource("1_hphw4")
+request = "Lorem ipsum dolor sit amet. Verstaat u dit? U bent immers al zo oud..."
+hair_style = 2
+hair_color = 2
+skin_color = 6
+pants_color = 6
+shoes_color = 10
+metadata/_custom_type_script = "uid://ceqyh63xxr7k4"

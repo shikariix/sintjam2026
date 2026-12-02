@@ -1,13 +1,16 @@
 [gd_scene format=3 uid="uid://c7aituuqp8umf"]
 
 [ext_resource type="Material" uid="uid://vfmn7qt57gdy" path="res://assets/art/materials/m_text.tres" id="1_j2ibo"]
+[ext_resource type="Script" uid="uid://bq027n6abrpe1" path="res://assets/scripts/kids_stuff/kid_randomizer.gd" id="1_qsvu5"]
 [ext_resource type="Material" uid="uid://ba2n3w1hy18s3" path="res://assets/art/materials/m_main.tres" id="2_c7o2b"]
 [ext_resource type="Script" uid="uid://bx1s7ph61ha33" path="res://assets/scripts/josientest/button_openpanel.gd" id="2_mkrhc"]
 [ext_resource type="Texture2D" uid="uid://bdetdvgyth3mm" path="res://SP_Icon_Temporary.png" id="3_dtd2l"]
+[ext_resource type="Texture2D" uid="uid://8y4pk28uva6f" path="res://assets/art/textures/s00_mainmenu/T_S00_Logo_0_White.png" id="3_en812"]
 [ext_resource type="PackedScene" uid="uid://dvux4dy2mb8tn" path="res://assets/scenes/ui/ui_closebutton.tscn" id="4_c7o2b"]
+[ext_resource type="Texture2D" uid="uid://q30a6u8huk8b" path="res://assets/art/textures/s00_mainmenu/T_S00_Logo_3_Line.png" id="4_j1fnm"]
 [ext_resource type="Script" uid="uid://vavdys38l7bj" path="res://assets/scripts/josientest/button_startgame.gd" id="5_qgvkl"]
 [ext_resource type="Texture2D" uid="uid://bbegdxq4xibus" path="res://assets/art/textures/ui/T_UI_SliderBackground.png" id="5_st0t3"]
-[ext_resource type="Texture2D" uid="uid://3wnu1u6ho2kw" path="res://assets/art/textures/ui/T_Credits.png" id="6_aq6k6"]
+[ext_resource type="Texture2D" uid="uid://3wnu1u6ho2kw" path="res://assets/art/textures/s00_mainmenu/T_Credits.png" id="6_aq6k6"]
 
 [node name="ui_mainmenu" type="Control" unique_id=1989304210]
 layout_mode = 3
@@ -16,49 +19,31 @@ anchor_right = 1.0
 anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
+script = ExtResource("1_qsvu5")
+timeout = 1.5
 
-[node name="Title_Placeholder" type="Label" parent="." unique_id=1873261344]
-material = ExtResource("1_j2ibo")
-layout_mode = 0
-offset_left = 103.0
-offset_top = 124.0
-offset_right = 638.0
-offset_bottom = 427.0
-theme_override_colors/font_color = Color(0.95686275, 0.9098039, 0.45882353, 1)
-theme_override_colors/font_outline_color = Color(0.92941177, 0.13725491, 0.26666668, 1)
-theme_override_constants/outline_size = 32
-theme_override_font_sizes/font_size = 150
-text = "Sinter
-Simulator"
-horizontal_alignment = 1
+[node name="Title" type="Control" parent="." unique_id=345410335]
+layout_mode = 1
+anchors_preset = 0
+offset_right = 2560.0
+offset_bottom = 1440.0
+scale = Vector2(0.75, 0.75)
 
-[node name="Title_Placeholder2" type="Label" parent="." unique_id=945132629]
-material = ExtResource("1_j2ibo")
+[node name="White" type="TextureRect" parent="Title" unique_id=644604436]
+modulate = Color(0, 1, 1, 1)
+material = ExtResource("2_c7o2b")
 layout_mode = 0
-offset_left = 218.0
-offset_top = 258.0
-offset_right = 483.0
-offset_bottom = 299.0
-theme_override_colors/font_color = Color(0.95686275, 0.9098039, 0.45882353, 1)
-theme_override_colors/font_outline_color = Color(0.92941177, 0.13725491, 0.26666668, 1)
-theme_override_constants/outline_size = 5
-theme_override_font_sizes/font_size = 30
-text = "(placeholder voor logo)"
-horizontal_alignment = 1
+offset_right = 40.0
+offset_bottom = 40.0
+texture = ExtResource("3_en812")
 
-[node name="Title_Placeholder3" type="Label" parent="." unique_id=1524486316]
-material = ExtResource("1_j2ibo")
+[node name="Line" type="TextureRect" parent="Title" unique_id=1313791881]
+modulate = Color(0.40392157, 1, 1, 1)
+material = ExtResource("2_c7o2b")
 layout_mode = 0
-offset_left = 1042.0
-offset_top = 541.0
-offset_right = 1307.0
-offset_bottom = 582.0
-theme_override_colors/font_color = Color(0.95686275, 0.9098039, 0.45882353, 1)
-theme_override_colors/font_outline_color = Color(0.92941177, 0.13725491, 0.26666668, 1)
-theme_override_constants/outline_size = 5
-theme_override_font_sizes/font_size = 30
-text = "(moet randomized)"
-horizontal_alignment = 1
+offset_right = 40.0
+offset_bottom = 40.0
+texture = ExtResource("4_j1fnm")
 
 [node name="MenuButtons" type="VBoxContainer" parent="." unique_id=156514156]
 layout_mode = 0

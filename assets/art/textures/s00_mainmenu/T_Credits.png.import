@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://3wnu1u6ho2kw"
-path="res://.godot/imported/T_Credits.png-9a8d43ac604f5a46431da37773ed488c.ctex"
+path="res://.godot/imported/T_Credits.png-8ff8b4a79dee65f25f6da51303c97863.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/art/textures/ui/T_Credits.png"
-dest_files=["res://.godot/imported/T_Credits.png-9a8d43ac604f5a46431da37773ed488c.ctex"]
+source_file="res://assets/art/textures/s00_mainmenu/T_Credits.png"
+dest_files=["res://.godot/imported/T_Credits.png-8ff8b4a79dee65f25f6da51303c97863.ctex"]
 
 [params]
 

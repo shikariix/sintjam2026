@@ -1,7 +1,7 @@
 extends Node
 class_name SceneManager
 
-@export var main_menu : Control
+@export var main_menu : KidRandomizer
 @export var op_schoot : SchootScene
 @export var game : Game
 
@@ -15,26 +15,28 @@ func _initialize():
 	_set_active(main_menu)
 	_set_active(op_schoot)
 	_set_active(game, false)
+	main_menu.can_randomize = true
 
 func _mainmenu_to_opschoot():
 	SinterGlobal.kids_manager._set_random_kids()
 	_set_active(main_menu, false, true)
 	op_schoot._start_schootscene()
+	main_menu.can_randomize = false
 
 func _opschoot_to_game():
 	_set_active(op_schoot, false, true)
-	_set_active(game, true, true)
+	_set_active(game, true, true, SinterGlobal.panel_fade_manager.fade_time * 1.1)
 	game.all_kids = SinterGlobal.kids
 	game._initialize()
 
-func _set_active(scene : Control, become_active : bool = true, fade : bool = false):
+func _set_active(scene : Control, become_active : bool = true, fade : bool = false, predelay : float = 0.0):
 	if become_active:
 		if fade:
-			SinterGlobal.panel_fade_manager._start_open_panel(scene)
+			SinterGlobal.panel_fade_manager._start_open_panel(scene, predelay)
 		else:
 			SinterGlobal.panel_fade_manager._open_panel(scene)
 	else:
 		if fade:
-			SinterGlobal.panel_fade_manager._start_close_panel(scene)
+			SinterGlobal.panel_fade_manager._start_close_panel(scene, predelay)
 		else:
 			SinterGlobal.panel_fade_manager._close_panel(scene)

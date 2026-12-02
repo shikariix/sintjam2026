@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="Kid_Data" format=3 uid="uid://d04kdb7iqsx0t"]
+
+[ext_resource type="Resource" uid="uid://1xbv8bwuqebo" path="res://assets/resources/gifts/Gift_Leesboek.tres" id="1_ult0y"]
+[ext_resource type="Script" uid="uid://ceqyh63xxr7k4" path="res://assets/resources/kids/kid_data.gd" id="2_sqeuh"]
+
+[resource]
+script = ExtResource("2_sqeuh")
+name = "Quinn"
+sweetness = 0.36
+perfect_gift = ExtResource("1_ult0y")
+request = "Ik houd veel van verhalen."
+hair_style = 6
+hair_color = 6
+shirt_color = 10
+pants_color = 8
+shoes_color = 10
+metadata/_custom_type_script = "uid://ceqyh63xxr7k4"

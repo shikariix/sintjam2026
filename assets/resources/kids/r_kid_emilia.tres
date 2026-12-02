@@ -1,0 +1,15 @@
+[gd_resource type="Resource" script_class="Kid_Data" format=3 uid="uid://hb0vn6cu68af"]
+
+[ext_resource type="Resource" uid="uid://de55b7x2dxlgs" path="res://assets/resources/gifts/Gift_Koptelefoon.tres" id="1_m5x3k"]
+[ext_resource type="Script" uid="uid://ceqyh63xxr7k4" path="res://assets/resources/kids/kid_data.gd" id="2_0lj57"]
+
+[resource]
+script = ExtResource("2_0lj57")
+name = "Emilia"
+sweetness = 1.0
+perfect_gift = ExtResource("1_m5x3k")
+request = "Mijn koptelefoon is laatst gebroken... ik zou wel een nieuwe willen..."
+hair_style = 4
+pants_color = 1
+shoes_color = 4
+metadata/_custom_type_script = "uid://ceqyh63xxr7k4"

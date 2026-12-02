@@ -3,8 +3,7 @@
 [ext_resource type="Script" uid="uid://5i53t5adrsya" path="res://assets/scripts/schoot_scene.gd" id="1_ymwuk"]
 [ext_resource type="Material" uid="uid://deoovtboa6nwc" path="res://assets/art/materials/m_kid_base.tres" id="2_tfdcd"]
 [ext_resource type="Material" uid="uid://dyi2f1fnmp23w" path="res://assets/art/materials/m_kid_hair.tres" id="3_j0jsv"]
-[ext_resource type="Script" uid="uid://w2q2ld2nq8q5" path="res://assets/scripts/josientest/display_kid.gd" id="7_y8kie"]
-[ext_resource type="Resource" uid="uid://dp7up1miikum8" path="res://assets/resources/kids/r_kid_jimothy.tres" id="8_p0vdf"]
+[ext_resource type="Script" uid="uid://w2q2ld2nq8q5" path="res://assets/scripts/kids_stuff/display_kid.gd" id="7_y8kie"]
 [ext_resource type="Material" uid="uid://ba2n3w1hy18s3" path="res://assets/art/materials/m_main.tres" id="10_xtqyo"]
 [ext_resource type="Texture2D" uid="uid://cav5yuen2wa1v" path="res://assets/art/textures/s01_op-schoot/T_S01_BG_0_color.png" id="11_r35un"]
 [ext_resource type="Texture2D" uid="uid://d2s3b32t8tdgh" path="res://assets/art/textures/s01_op-schoot/T_S01_BG_1_line.png" id="12_wxr2b"]
@@ -46,7 +45,6 @@ next_button = NodePath("Speechbubble/Control/Button")
 
 [node name="Apply_Kid_Data" type="Node" parent="." unique_id=1501139519 node_paths=PackedStringArray("kid_base_visuals", "kid_hair_visuals")]
 script = ExtResource("7_y8kie")
-debug_data = ExtResource("8_p0vdf")
 base_material_src = ExtResource("2_tfdcd")
 hair_material_src = ExtResource("3_j0jsv")
 kid_base_visuals = [NodePath("../Kid/Base/Color"), NodePath("../Kid/Base/Shading"), NodePath("../Kid/Base/Line")]

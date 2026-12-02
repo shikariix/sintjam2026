@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="Kid_Data" format=3 uid="uid://cmr2v3bbk7nex"]
+
+[ext_resource type="Resource" uid="uid://becyrrhpix0kk" path="res://assets/resources/gifts/Gift_Keyboard.tres" id="1_ome7n"]
+[ext_resource type="Script" uid="uid://ceqyh63xxr7k4" path="res://assets/resources/kids/kid_data.gd" id="2_q32yn"]
+
+[resource]
+script = ExtResource("2_q32yn")
+name = "Ravi"
+sweetness = 0.674
+perfect_gift = ExtResource("1_ome7n")
+request = "Hoi Sinterklaas, mijn favoriete vak op school is muziek."
+hair_style = 7
+hair_color = 6
+skin_color = 1
+shirt_color = 3
+metadata/_custom_type_script = "uid://ceqyh63xxr7k4"

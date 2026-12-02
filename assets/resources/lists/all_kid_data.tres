@@ -2,15 +2,24 @@
 
 [ext_resource type="Script" uid="uid://ceqyh63xxr7k4" path="res://assets/resources/kids/kid_data.gd" id="1_brcn5"]
 [ext_resource type="Script" uid="uid://c80k75smdt7tp" path="res://assets/resources/lists/kid_list.gd" id="2_omgpl"]
+[ext_resource type="Resource" uid="uid://hb0vn6cu68af" path="res://assets/resources/kids/r_kid_emilia.tres" id="2_w58wu"]
 [ext_resource type="Resource" uid="uid://vwml33x4jk2v" path="res://assets/resources/kids/r_kid_jade.tres" id="2_xrcrr"]
 [ext_resource type="Resource" uid="uid://dp7up1miikum8" path="res://assets/resources/kids/r_kid_jimothy.tres" id="3_0527q"]
 [ext_resource type="Resource" uid="uid://dmjs01ttai4nv" path="res://assets/resources/kids/r_kid_oscar.tres" id="4_mp5e4"]
 [ext_resource type="Resource" uid="uid://cxfg8860wbk0o" path="res://assets/resources/kids/r_kid_renske.tres" id="5_m3erv"]
+[ext_resource type="Resource" uid="uid://dw6jp7n5upcia" path="res://assets/resources/kids/r_kid_liv.tres" id="5_u210k"]
+[ext_resource type="Resource" uid="uid://bdt032rwclec" path="res://assets/resources/kids/r_kid_lucas.tres" id="6_kdnh7"]
 [ext_resource type="Resource" uid="uid://jt6vw10bn752" path="res://assets/resources/kids/r_kid_suus.tres" id="6_uh3yy"]
+[ext_resource type="Resource" uid="uid://ctob18xlxt174" path="res://assets/resources/kids/r_kid_max.tres" id="7_skerr"]
 [ext_resource type="Resource" uid="uid://qpxnih22khid" path="res://assets/resources/kids/r_kid_thijs.tres" id="7_x7tr1"]
+[ext_resource type="Resource" uid="uid://c8mx5vwa8cal" path="res://assets/resources/kids/r_kid_maya.tres" id="8_iq22v"]
+[ext_resource type="Resource" uid="uid://cxrcapg8o2cht" path="res://assets/resources/kids/r_kid_nora.tres" id="9_jwiar"]
+[ext_resource type="Resource" uid="uid://d04kdb7iqsx0t" path="res://assets/resources/kids/r_kid_quinn.tres" id="11_wp7ml"]
+[ext_resource type="Resource" uid="uid://cmr2v3bbk7nex" path="res://assets/resources/kids/r_kid_ravi.tres" id="12_egdf7"]
+[ext_resource type="Resource" uid="uid://cg3d4ismf28gn" path="res://assets/resources/kids/r_kid_ryan.tres" id="14_qvxbe"]
 
 [resource]
 script = ExtResource("2_omgpl")
 name = "All Kids"
-kids = Array[ExtResource("1_brcn5")]([ExtResource("2_xrcrr"), ExtResource("3_0527q"), ExtResource("4_mp5e4"), ExtResource("5_m3erv"), ExtResource("6_uh3yy"), ExtResource("7_x7tr1")])
+kids = Array[ExtResource("1_brcn5")]([ExtResource("2_w58wu"), ExtResource("2_xrcrr"), ExtResource("3_0527q"), ExtResource("5_u210k"), ExtResource("6_kdnh7"), ExtResource("7_skerr"), ExtResource("8_iq22v"), ExtResource("9_jwiar"), ExtResource("4_mp5e4"), ExtResource("11_wp7ml"), ExtResource("12_egdf7"), ExtResource("5_m3erv"), ExtResource("14_qvxbe"), ExtResource("6_uh3yy"), ExtResource("7_x7tr1")])
 metadata/_custom_type_script = "uid://c80k75smdt7tp"

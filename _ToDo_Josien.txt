@@ -1,16 +1,14 @@
 
 
 Artwork:
-	- game logo
 	- main menu button ui art
+	- main menu difficulty art
 	- UI art: kind speech bubble
 	- itch thumbnail
 	- itch background (tiling scribbles?)
 
 Misc:
 	- audio implementatie
-	- verbeterde schootscene tweens (???)
-	- meer kinderen!
 
 Voor verbetering vatbaar:
 	- gift panel die correct kleiner wordt wanneer er dingen uitgehaald worden?????
@@ -54,3 +52,8 @@ Done:
 	- ontwerp titelscherm
 	- implementatie: kind speech bubble
 	- implementatie: titelscherm
+	- test build op itch
+	- random kinderen in titelscherm
+	- game logo
+	- robuustere panelmanager en schootscene tween handling
+	- meer kinderen!

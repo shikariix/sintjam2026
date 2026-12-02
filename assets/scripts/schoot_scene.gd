@@ -9,6 +9,9 @@ class_name SchootScene
 @export var next_button : Button
 
 var current_index
+var scene_tween : Tween
+var kid_tween : Tween
+var text_tween : Tween
 
 const sint_blurbs = ["Aha!", "Ohoho!", "Hmhm!", "Ah aha!", "Heuheu!", "Oho!"]
 
@@ -20,24 +23,29 @@ func _ready():
 	spoken_text.visible_characters = 0
 
 func _start_schootscene(delay_time : float = .8):
-	var tween : Tween = get_tree().create_tween()
-	tween.tween_callback(_fade_to_kid)
-	tween.tween_interval(delay_time)
-	tween.tween_callback(_show_children)
-	tween.tween_interval(delay_time)
-	tween.tween_callback(_show_speechbubble)
-	tween.tween_interval(delay_time)
-	tween.tween_callback(_reveal_text)
+	SinterGlobal.panel_fade_manager._close_panel(kid_visual)
+	if scene_tween != null:
+		scene_tween.kill()
+	scene_tween = get_tree().create_tween()
+	scene_tween.tween_callback(_fade_to_kid)
+	scene_tween.tween_interval(delay_time)
+	scene_tween.tween_callback(_show_children)
+	scene_tween.tween_interval(delay_time)
+	scene_tween.tween_callback(_show_speechbubble)
+	scene_tween.tween_interval(delay_time)
+	scene_tween.tween_callback(_reveal_text)
 
 func _fade_to_kid(index : int = 0):
 	current_index = index
-	var tween : Tween = get_tree().create_tween()
-	tween.tween_callback(_fadeout_kid)
-	tween.tween_interval(SinterGlobal.panel_fade_manager.fade_time)
-	tween.tween_callback(_set_kid_display)
-	tween.tween_callback(_fadein_kid)
-	tween.tween_interval(SinterGlobal.panel_fade_manager.fade_time)
-	tween.tween_callback(_reveal_text)
+	if kid_tween != null:
+		kid_tween.kill()
+	kid_tween = get_tree().create_tween()
+	kid_tween.tween_callback(_fadeout_kid)
+	kid_tween.tween_interval(SinterGlobal.panel_fade_manager.fade_time + .2)
+	kid_tween.tween_callback(_set_kid_display)
+	kid_tween.tween_callback(_fadein_kid)
+	kid_tween.tween_interval(SinterGlobal.panel_fade_manager.fade_time)
+	kid_tween.tween_callback(_reveal_text)
 
 func _fadeout_kid():
 	SinterGlobal.panel_fade_manager._start_close_panel(kid_visual)
@@ -57,9 +65,11 @@ func _show_speechbubble():
 func _reveal_text():
 	spoken_text.text = SinterGlobal.kids[current_index].request
 	var text_length = SinterGlobal.kids[current_index].request.length()
-	var tween : Tween = get_tree().create_tween()
-	tween.tween_property(spoken_text, "visible_characters", text_length + 10, .05 * text_length)
-	tween.tween_callback(_reveal_button)
+	if text_tween != null:
+		text_tween.kill()
+	text_tween = get_tree().create_tween()
+	text_tween.tween_property(spoken_text, "visible_characters", text_length + 5, .04 * text_length)
+	text_tween.tween_callback(_reveal_button)
 
 func _reveal_button():
 	next_button.text = sint_blurbs[current_index]

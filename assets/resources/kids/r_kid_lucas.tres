@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="Kid_Data" format=3 uid="uid://bdt032rwclec"]
+
+[ext_resource type="Resource" uid="uid://bq1gpislle2ac" path="res://assets/resources/gifts/Gift_TelefoonMetBeentjes.tres" id="1_0m316"]
+[ext_resource type="Script" uid="uid://ceqyh63xxr7k4" path="res://assets/resources/kids/kid_data.gd" id="2_64a4v"]
+
+[resource]
+script = ExtResource("2_64a4v")
+name = "Lucas"
+sweetness = 0.277
+perfect_gift = ExtResource("1_0m316")
+request = "Verras me, sinterklaasje!"
+hair_style = 1
+hair_color = 7
+skin_color = 4
+shirt_color = 7
+pants_color = 1
+metadata/_custom_type_script = "uid://ceqyh63xxr7k4"

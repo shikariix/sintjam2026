@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="Kid_Data" format=3 uid="uid://cxrcapg8o2cht"]
+
+[ext_resource type="Resource" uid="uid://bxb2gdceqrd2j" path="res://assets/resources/gifts/Gift_SpeelgoedDino.tres" id="1_ib0mr"]
+[ext_resource type="Script" uid="uid://ceqyh63xxr7k4" path="res://assets/resources/kids/kid_data.gd" id="2_d1k2p"]
+
+[resource]
+script = ExtResource("2_d1k2p")
+name = "Nora"
+sweetness = 0.823
+perfect_gift = ExtResource("1_ib0mr")
+request = "Sinterklaas Sinterklaas, ik houd zo ontzettend van dino's... ik wil alles wat met dino's te maken heeft!"
+hair_style = 14
+hair_color = 4
+skin_color = 3
+shirt_color = 4
+pants_color = 4
+shoes_color = 7
+metadata/_custom_type_script = "uid://ceqyh63xxr7k4"

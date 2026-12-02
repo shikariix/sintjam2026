@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="Kid_Data" format=3 uid="uid://dw6jp7n5upcia"]
+
+[ext_resource type="Resource" uid="uid://cbcwanbtn1b23" path="res://assets/resources/gifts/Gift_SinterGotchi.tres" id="1_j5a6f"]
+[ext_resource type="Script" uid="uid://ceqyh63xxr7k4" path="res://assets/resources/kids/kid_data.gd" id="2_tgmrj"]
+
+[resource]
+script = ExtResource("2_tgmrj")
+name = "Liv"
+sweetness = 1.0
+perfect_gift = ExtResource("1_j5a6f")
+request = "Ik wil ook zo'n SinterGotchi! Die zijn zo leuk!"
+hair_color = 6
+skin_color = 5
+shirt_color = 6
+shoes_color = 9
+metadata/_custom_type_script = "uid://ceqyh63xxr7k4"

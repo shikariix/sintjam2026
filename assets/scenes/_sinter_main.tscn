@@ -4,7 +4,7 @@
 [ext_resource type="Script" uid="uid://d1bvjoth44nxp" path="res://assets/scripts/scenemanager.gd" id="1_uyujg"]
 [ext_resource type="PackedScene" uid="uid://c7aituuqp8umf" path="res://assets/scenes/ui/ui_mainmenu.tscn" id="2_3cty4"]
 [ext_resource type="PackedScene" uid="uid://volwgq0ep10r" path="res://assets/scenes/visuals/visuals_scene_01.tscn" id="2_xd0gl"]
-[ext_resource type="Script" uid="uid://bwvqa33fjxu0h" path="res://assets/scripts/kidsmanager.gd" id="3_sjxnr"]
+[ext_resource type="Script" uid="uid://bwvqa33fjxu0h" path="res://assets/scripts/kids_stuff/kidsmanager.gd" id="3_sjxnr"]
 [ext_resource type="Resource" uid="uid://bp1dvelncss50" path="res://assets/resources/lists/all_kid_data.tres" id="4_ctedi"]
 [ext_resource type="PackedScene" uid="uid://bwx331fposoce" path="res://assets/scenes/game.tscn" id="4_v7oj8"]
 [ext_resource type="Script" uid="uid://svuwnrf1gy5o" path="res://assets/scripts/visualsmanager.gd" id="5_qjcqc"]
@@ -62,8 +62,10 @@ grow_vertical = 2
 [node name="Visuals_S01_OpSchoot" parent="Scenes" unique_id=661635230 instance=ExtResource("2_xd0gl")]
 layout_mode = 1
 
-[node name="ui_mainmenu" parent="Scenes" unique_id=1989304210 instance=ExtResource("2_3cty4")]
+[node name="ui_mainmenu" parent="Scenes" unique_id=1989304210 node_paths=PackedStringArray("kid") instance=ExtResource("2_3cty4")]
 layout_mode = 1
+kid = NodePath("../Visuals_S01_OpSchoot/Apply_Kid_Data")
 
 [node name="Game" parent="Scenes" unique_id=461088466 instance=ExtResource("4_v7oj8")]
+visible = false
 layout_mode = 1

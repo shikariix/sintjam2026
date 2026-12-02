@@ -2,7 +2,7 @@
 
 [ext_resource type="Theme" uid="uid://bwulbbd1tuwit" path="res://assets/art/themes/theme_book.tres" id="1_6d7rt"]
 [ext_resource type="Material" uid="uid://deoovtboa6nwc" path="res://assets/art/materials/m_kid_base.tres" id="2_6qxb7"]
-[ext_resource type="Script" uid="uid://w2q2ld2nq8q5" path="res://assets/scripts/josientest/display_kid.gd" id="2_ebapw"]
+[ext_resource type="Script" uid="uid://w2q2ld2nq8q5" path="res://assets/scripts/kids_stuff/display_kid.gd" id="2_ebapw"]
 [ext_resource type="Texture2D" uid="uid://dg6osvj4tu4c7" path="res://assets/art/textures/ui_boek/T_UI_Boek_Portrait_BG.png" id="3_oc2au"]
 [ext_resource type="Texture2D" uid="uid://cgtobdyprx56o" path="res://assets/art/textures/ui_boek/T_UI_Boek_Portrait_BG_Stripe.png" id="4_enfvf"]
 [ext_resource type="Texture2D" uid="uid://d2qhir8nshgxc" path="res://assets/art/textures/ui_boek/T_UI_Boek_Portrait_Mask.png" id="4_oc2au"]
