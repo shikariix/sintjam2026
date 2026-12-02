@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://ldjpaefxdpgq"]
 
-[ext_resource type="Script" uid="uid://dq1wt724sg7y4" path="res://assets/scripts/audio_manager.gd" id="1_arthx"]
+[ext_resource type="Script" uid="uid://dq1wt724sg7y4" path="res://assets/scripts/audiomanager.gd" id="1_arthx"]
 [ext_resource type="AudioStream" uid="uid://pqiqmn11cxhd" path="res://assets/art/Audio/SFX/Au_OS_Sint_Uahah.wav" id="2_hxn8s"]
 [ext_resource type="AudioStream" uid="uid://bqsvfsjcnepts" path="res://assets/art/Audio/Music/Au_OKomeres_Intro.wav" id="2_j0gag"]
 [ext_resource type="AudioStream" uid="uid://c08ihwvse6fj4" path="res://assets/art/Audio/SFX/SnappyButton4.wav" id="2_vlrfc"]

@@ -28,7 +28,9 @@ grow_vertical = 2
 
 [node name="Managers" type="Node" parent="." unique_id=357979622]
 
-[node name="AudioManager" parent="Managers" unique_id=1899171788 instance=ExtResource("1_36tiy")]
+[node name="AudioManager" parent="Managers" unique_id=1899171788 node_paths=PackedStringArray("music_slider", "sfx_slider") instance=ExtResource("1_36tiy")]
+music_slider = NodePath("../../Scenes/ui_mainmenu/Options/Options/Control/MarginContainer/VBoxContainer/GridContainer/MuziekSlider")
+sfx_slider = NodePath("../../Scenes/ui_mainmenu/Options/Options/Control/MarginContainer/VBoxContainer/GridContainer/GeluidSlider")
 
 [node name="SceneManager" type="Node" parent="Managers" unique_id=1767266137 node_paths=PackedStringArray("main_menu", "op_schoot", "sintertoys", "dorp", "grote_boek")]
 script = ExtResource("1_uyujg")
