@@ -6,7 +6,7 @@
 [resource]
 script = ExtResource("1_8ecx5")
 texture = ExtResource("2_8ecx5")
-present_name = "Videogame"
+present_name = "Ukelele"
 genieten = 0.5
 populair = 0.1
 actief = 1.0
