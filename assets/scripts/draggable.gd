@@ -6,6 +6,7 @@ extends TextureRect
 ##dropping makes it disappear and connects it to information on map point
 
 var gift_data: Gift_Data
+var id: int
 
 func _get_drag_data(_at_position: Vector2) -> Variant:
 	if (!gift_data):

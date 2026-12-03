@@ -22,4 +22,5 @@ func update_position(pos: Vector2):
 
 func _buy_button_pressed():
 	SinterGlobal.gift_manager.add_purchased_gift(this_gift)
+	SinterGlobal.scene_manager.grote_boek.giftbar.add_gift_to_display(this_gift)
 	SinterGlobal.panel_fade_manager._start_close_panel(self)

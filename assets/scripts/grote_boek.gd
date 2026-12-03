@@ -1,10 +1,10 @@
 class_name GroteBoek
 extends Control
 
-var book_UI: Boek_UI
+@onready var book_UI: Boek_UI = $UI_Boek
+@onready var giftbar: Giftbar = $GiftBar
 
 func _initialize() -> void:
-	book_UI = $UI_Boek
 	init_kids_in_book(SinterGlobal.kids)
 
 func toggle_book(new_state: bool) -> void:

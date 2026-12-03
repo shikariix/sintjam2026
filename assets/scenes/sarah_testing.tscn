@@ -1,6 +1,8 @@
 [gd_scene format=3 uid="uid://cikhbhlpntvl8"]
 
-[ext_resource type="Script" uid="uid://db3hoo835nija" path="res://assets/scripts/sinterpraat.gd" id="3_g03mq"]
+[ext_resource type="PackedScene" uid="uid://b4wk4cuykuqhy" path="res://assets/scenes/sintertoys_scene.tscn" id="1_3dqbd"]
+[ext_resource type="PackedScene" uid="uid://bnomc82bdd0o5" path="res://assets/scenes/dorp_scene.tscn" id="1_g03mq"]
+[ext_resource type="PackedScene" uid="uid://cgs8vqlifkcjh" path="res://assets/scenes/grote_boek.tscn" id="2_g03mq"]
 
 [node name="SarahTesting" type="Control" unique_id=1870176279]
 layout_mode = 3
@@ -10,7 +12,12 @@ anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
 
-[node name="TestSinterklaas" type="Sprite2D" parent="." unique_id=1390171169]
-script = ExtResource("3_g03mq")
-vraag = "En wat zou jij graag van de Sint willen krijgen?"
-tekstjes = Array[String](["Ohoho!", "Wie wil dat nou niet?", "Uitstekende keuze!", "Staat genoteerd."])
+[node name="DorpScene" parent="." unique_id=1934010388 instance=ExtResource("1_g03mq")]
+visible = false
+layout_mode = 1
+
+[node name="Sintertoys_Scene" parent="." unique_id=1075578540 instance=ExtResource("1_3dqbd")]
+layout_mode = 1
+
+[node name="GroteBoek" parent="." unique_id=1037165394 instance=ExtResource("2_g03mq")]
+layout_mode = 1

@@ -2,6 +2,7 @@
 
 [ext_resource type="Script" uid="uid://drojwte0m6sni" path="res://assets/scripts/boek_ui.gd" id="2_3qpfh"]
 [ext_resource type="PackedScene" uid="uid://dltnym1xr6reo" path="res://assets/scenes/ui/ui_boek.tscn" id="2_5lu8f"]
+[ext_resource type="PackedScene" uid="uid://cwsavokrvlhb3" path="res://assets/scenes/ui/ui_giftbar.tscn" id="3_3qpfh"]
 [ext_resource type="PackedScene" uid="uid://cr23nrfjehok7" path="res://assets/scenes/ui/ui_boek_openclosebutton.tscn" id="3_5lu8f"]
 
 [node name="GroteBoek" type="Control" unique_id=1037165394]
@@ -11,14 +12,33 @@ anchor_right = 1.0
 anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
+mouse_filter = 2
+
+[node name="GiftBar" parent="." unique_id=926712671 instance=ExtResource("3_3qpfh")]
+layout_mode = 1
+anchors_preset = 0
+anchor_left = 0.0
+anchor_right = 0.0
+offset_left = 0.0
+offset_top = 0.0
+offset_right = 80.0
+offset_bottom = 210.0
+grow_horizontal = 1
 
 [node name="UI_Boek" parent="." unique_id=1467709420 instance=ExtResource("2_5lu8f")]
 visible = false
 layout_mode = 1
+mouse_filter = 1
 script = ExtResource("2_3qpfh")
 
 [node name="boek_openclosebutton" parent="." unique_id=993157952 instance=ExtResource("3_5lu8f")]
 layout_mode = 1
+
+[node name="Boek" parent="boek_openclosebutton" index="1" unique_id=2023519329]
+mouse_default_cursor_shape = 2
+
+[node name="Kruisje" parent="boek_openclosebutton" index="2" unique_id=1376618358]
+mouse_default_cursor_shape = 2
 
 [connection signal="pressed" from="boek_openclosebutton/Boek" to="boek_openclosebutton/Boek" method="hide"]
 [connection signal="pressed" from="boek_openclosebutton/Boek" to="boek_openclosebutton/Kruisje" method="show"]

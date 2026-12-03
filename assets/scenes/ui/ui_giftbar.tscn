@@ -1,7 +1,8 @@
 [gd_scene format=3 uid="uid://cwsavokrvlhb3"]
 
+[ext_resource type="Script" uid="uid://x4gg3ww1veko" path="res://assets/scripts/giftbar.gd" id="1_re1by"]
+
 [node name="GiftBar" type="PanelContainer" unique_id=926712671]
-custom_minimum_size = Vector2(1080, 0)
 anchors_preset = 1
 anchor_left = 1.0
 anchor_right = 1.0
@@ -13,6 +14,7 @@ grow_horizontal = 0
 pivot_offset_ratio = Vector2(1, 0.5)
 size_flags_horizontal = 8
 theme_type_variation = &"PanelContainer_Wide"
+script = ExtResource("1_re1by")
 
 [node name="HBoxContainer" type="HBoxContainer" parent="." unique_id=1727688235]
 custom_minimum_size = Vector2(0, 150)

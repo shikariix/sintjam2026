@@ -3,15 +3,6 @@
 [ext_resource type="PackedScene" uid="uid://d2kolqb0wws4w" path="res://assets/scenes/visuals/visuals_scene_03.tscn" id="1_baod3"]
 [ext_resource type="Script" uid="uid://2gskn1buikg6" path="res://assets/scripts/dorp_scene.gd" id="1_fyeos"]
 [ext_resource type="PackedScene" uid="uid://b21c8c4botns7" path="res://assets/scenes/ui/ui_dorp_droptarget.tscn" id="2_jvh87"]
-[ext_resource type="PackedScene" uid="uid://cwsavokrvlhb3" path="res://assets/scenes/ui/ui_giftbar.tscn" id="3_wxkbm"]
-[ext_resource type="Script" uid="uid://x4gg3ww1veko" path="res://assets/scripts/giftbar.gd" id="4_3plmg"]
-[ext_resource type="Script" uid="uid://b1jls3pyt88l2" path="res://assets/resources/gifts/gift_data.gd" id="5_5v22p"]
-[ext_resource type="Resource" uid="uid://013ssw2bqxf3" path="res://assets/resources/gifts/Gift_Bouwblokken.tres" id="6_1rj3h"]
-[ext_resource type="Resource" uid="uid://cr38unyy4xdjj" path="res://assets/resources/gifts/Gift_Kerstsokken.tres" id="7_5bmmo"]
-[ext_resource type="Resource" uid="uid://de55b7x2dxlgs" path="res://assets/resources/gifts/Gift_Koptelefoon.tres" id="8_wj0wx"]
-[ext_resource type="Resource" uid="uid://df12ldb24fw1e" path="res://assets/resources/gifts/Gift_Kruidnoten.tres" id="9_wj0wx"]
-[ext_resource type="Resource" uid="uid://bxb2gdceqrd2j" path="res://assets/resources/gifts/Gift_SpeelgoedDino.tres" id="10_fyeos"]
-[ext_resource type="Resource" uid="uid://bsxy11p233oh2" path="res://assets/resources/gifts/Gift_Voetbal.tres" id="11_58rhx"]
 
 [node name="DorpScene" type="Control" unique_id=1934010388]
 layout_mode = 3
@@ -71,16 +62,3 @@ offset_left = 167.0
 offset_top = 557.0
 offset_right = 167.0
 offset_bottom = 557.0
-
-[node name="GiftBar" parent="." unique_id=926712671 instance=ExtResource("3_wxkbm")]
-layout_mode = 1
-anchors_preset = 5
-anchor_left = 0.5
-anchor_right = 0.5
-offset_left = -40.0
-offset_top = 0.0
-offset_right = 40.0
-offset_bottom = 210.0
-grow_horizontal = 2
-script = ExtResource("4_3plmg")
-debug_data = Array[ExtResource("5_5v22p")]([ExtResource("6_1rj3h"), ExtResource("7_5bmmo"), ExtResource("8_wj0wx"), ExtResource("9_wj0wx"), ExtResource("10_fyeos"), ExtResource("11_58rhx")])
