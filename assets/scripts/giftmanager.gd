@@ -9,6 +9,11 @@ func _ready():
 		SinterGlobal.gift_manager = self
 
 func add_purchased_gift(new_gift: Gift_Data) -> void:
-	if (purchased_gifts.size() < max_gifts): 
-		purchased_gifts.append(new_gift)
+	purchased_gifts.append(new_gift)
 	
+	#immediately after adding gift, check if we've reached the max amount
+	if (!can_add_gift()):
+		SinterGlobal.scene_manager._sintertoys_to_dorp()
+
+func can_add_gift() -> bool:
+	return purchased_gifts.size() < max_gifts

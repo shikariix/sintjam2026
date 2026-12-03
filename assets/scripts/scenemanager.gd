@@ -43,7 +43,7 @@ func _opschoot_to_sintertoys():
 
 func _sintertoys_to_dorp():
 	_set_active(sintertoys, false, true)
-	_set_active(dorp, true, true)
+	_set_active(dorp, true, true, SinterGlobal.panel_fade_manager.fade_time * 1.1)
 	dorp._initialize()
 
 func _set_active(scene : Control, become_active : bool = true, fade : bool = false, predelay : float = 0.0):
