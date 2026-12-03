@@ -8,6 +8,7 @@
 [ext_resource type="Texture2D" uid="uid://biafjbr82iv30" path="res://assets/art/textures/s03_dorp/T_UI_PakjesBalk_scaled.png" id="2_rittm"]
 [ext_resource type="Texture2D" uid="uid://copv4r3220uid" path="res://assets/art/textures/ui/T_UI_SliderTick.png" id="3_ufqrn"]
 [ext_resource type="Texture2D" uid="uid://bbegdxq4xibus" path="res://assets/art/textures/ui/T_UI_SliderBackground.png" id="4_l5wgm"]
+[ext_resource type="Texture2D" uid="uid://b34xu8y5cmy8i" path="res://assets/art/textures/ui/T_UI_Panel_Large.png" id="5_ufqrn"]
 
 [sub_resource type="StyleBoxTexture" id="StyleBoxTexture_riqys"]
 texture = ExtResource("4_l5wgm")
@@ -15,6 +16,13 @@ axis_stretch_horizontal = 1
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_bhunq"]
 bg_color = Color(1, 1, 1, 1)
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_my24w"]
+texture = ExtResource("5_ufqrn")
+texture_margin_left = 60.0
+texture_margin_top = 60.0
+texture_margin_right = 60.0
+texture_margin_bottom = 60.0
 
 [sub_resource type="StyleBoxTexture" id="StyleBoxTexture_bhunq"]
 texture = ExtResource("1_llqdo")
@@ -64,6 +72,8 @@ HSlider/styles/slider = SubResource("StyleBoxTexture_riqys")
 HeaderLarge/font_sizes/font_size = 48
 Label/colors/font_color = Color(0, 0, 0, 1)
 Panel/styles/panel = SubResource("StyleBoxFlat_bhunq")
+PanelContainer_Large/base_type = &"PanelContainer"
+PanelContainer_Large/styles/panel = SubResource("StyleBoxTexture_my24w")
 PanelContainer_Medium/base_type = &"PanelContainer"
 PanelContainer_Medium/styles/panel = SubResource("StyleBoxTexture_bhunq")
 PanelContainer_SmallSquare/base_type = &"PanelContainer"

@@ -4,13 +4,14 @@
 [ext_resource type="Script" uid="uid://bq027n6abrpe1" path="res://assets/scripts/kids_stuff/kid_randomizer.gd" id="1_qsvu5"]
 [ext_resource type="Material" uid="uid://ba2n3w1hy18s3" path="res://assets/art/materials/m_main.tres" id="2_c7o2b"]
 [ext_resource type="Script" uid="uid://bx1s7ph61ha33" path="res://assets/scripts/josientest/button_openpanel.gd" id="2_mkrhc"]
-[ext_resource type="Texture2D" uid="uid://bdetdvgyth3mm" path="res://SP_Icon_Temporary.png" id="3_dtd2l"]
 [ext_resource type="Texture2D" uid="uid://8y4pk28uva6f" path="res://assets/art/textures/s00_mainmenu/T_S00_Logo_0_White.png" id="3_en812"]
 [ext_resource type="PackedScene" uid="uid://dvux4dy2mb8tn" path="res://assets/scenes/ui/ui_closebutton.tscn" id="4_c7o2b"]
 [ext_resource type="Texture2D" uid="uid://q30a6u8huk8b" path="res://assets/art/textures/s00_mainmenu/T_S00_Logo_3_Line.png" id="4_j1fnm"]
 [ext_resource type="Script" uid="uid://vavdys38l7bj" path="res://assets/scripts/josientest/button_startgame.gd" id="5_qgvkl"]
 [ext_resource type="Texture2D" uid="uid://bbegdxq4xibus" path="res://assets/art/textures/ui/T_UI_SliderBackground.png" id="5_st0t3"]
 [ext_resource type="Texture2D" uid="uid://3wnu1u6ho2kw" path="res://assets/art/textures/s00_mainmenu/T_Credits.png" id="6_aq6k6"]
+[ext_resource type="Texture2D" uid="uid://dehsdrdpb74x6" path="res://assets/art/textures/s00_mainmenu/T_S00_Difficulty_Easy.png" id="7_j1fnm"]
+[ext_resource type="Texture2D" uid="uid://7rhktjwg7r5c" path="res://assets/art/textures/s00_mainmenu/T_S00_Difficulty_Hard.png" id="9_tkhhy"]
 
 [node name="ui_mainmenu" type="Control" unique_id=1989304210]
 layout_mode = 3
@@ -95,23 +96,27 @@ theme_override_constants/margin_bottom = 50
 layout_mode = 2
 
 [node name="Easy" type="MarginContainer" parent="DifficultySelect/HBoxContainer" unique_id=1854635987]
+custom_minimum_size = Vector2(900, 0)
 layout_mode = 2
 size_flags_horizontal = 3
-theme_override_constants/margin_left = -30
-theme_override_constants/margin_right = -30
+theme_override_constants/margin_left = 0
+theme_override_constants/margin_top = 20
+theme_override_constants/margin_right = -50
+theme_override_constants/margin_bottom = 20
 
 [node name="Easy" type="PanelContainer" parent="DifficultySelect/HBoxContainer/Easy" unique_id=635828158]
 material = ExtResource("1_j2ibo")
+custom_maximum_size = Vector2(900, -1)
 layout_mode = 2
 size_flags_horizontal = 3
-theme_type_variation = &"PanelContainer_Medium"
+theme_type_variation = &"PanelContainer_Large"
 
 [node name="MarginContainer" type="MarginContainer" parent="DifficultySelect/HBoxContainer/Easy/Easy" unique_id=671282660]
 layout_mode = 2
 theme_override_constants/margin_left = 40
 theme_override_constants/margin_top = 40
 theme_override_constants/margin_right = 40
-theme_override_constants/margin_bottom = 40
+theme_override_constants/margin_bottom = 20
 
 [node name="VBoxContainer" type="VBoxContainer" parent="DifficultySelect/HBoxContainer/Easy/Easy/MarginContainer" unique_id=1158144842]
 layout_mode = 2
@@ -127,13 +132,14 @@ horizontal_alignment = 1
 material = ExtResource("1_j2ibo")
 layout_mode = 2
 theme_override_font_sizes/font_size = 48
-text = "(makkelijk)"
+text = "-makkelijk-"
 horizontal_alignment = 1
 
 [node name="TextureRect" type="TextureRect" parent="DifficultySelect/HBoxContainer/Easy/Easy/MarginContainer/VBoxContainer" unique_id=1957326240]
 material = ExtResource("2_c7o2b")
+custom_maximum_size = Vector2(-1, 370)
 layout_mode = 2
-texture = ExtResource("3_dtd2l")
+texture = ExtResource("7_j1fnm")
 stretch_mode = 5
 
 [node name="Description" type="Label" parent="DifficultySelect/HBoxContainer/Easy/Easy/MarginContainer/VBoxContainer" unique_id=1277213602]
@@ -158,23 +164,27 @@ text = "Spelen"
 script = ExtResource("5_qgvkl")
 
 [node name="Hard" type="MarginContainer" parent="DifficultySelect/HBoxContainer" unique_id=1194597037]
+custom_minimum_size = Vector2(900, 0)
 layout_mode = 2
 size_flags_horizontal = 3
-theme_override_constants/margin_left = -30
-theme_override_constants/margin_right = -30
+theme_override_constants/margin_left = 0
+theme_override_constants/margin_top = 20
+theme_override_constants/margin_right = -50
+theme_override_constants/margin_bottom = 20
 
 [node name="Hard" type="PanelContainer" parent="DifficultySelect/HBoxContainer/Hard" unique_id=810551487]
 material = ExtResource("1_j2ibo")
+custom_maximum_size = Vector2(900, -1)
 layout_mode = 2
 size_flags_horizontal = 3
-theme_type_variation = &"PanelContainer_Medium"
+theme_type_variation = &"PanelContainer_Large"
 
 [node name="MarginContainer" type="MarginContainer" parent="DifficultySelect/HBoxContainer/Hard/Hard" unique_id=1664565327]
 layout_mode = 2
 theme_override_constants/margin_left = 40
 theme_override_constants/margin_top = 40
 theme_override_constants/margin_right = 40
-theme_override_constants/margin_bottom = 40
+theme_override_constants/margin_bottom = 20
 
 [node name="VBoxContainer" type="VBoxContainer" parent="DifficultySelect/HBoxContainer/Hard/Hard/MarginContainer" unique_id=420776973]
 layout_mode = 2
@@ -190,13 +200,14 @@ horizontal_alignment = 1
 material = ExtResource("1_j2ibo")
 layout_mode = 2
 theme_override_font_sizes/font_size = 48
-text = "(moeilijk)"
+text = "-moeilijk-"
 horizontal_alignment = 1
 
 [node name="TextureRect" type="TextureRect" parent="DifficultySelect/HBoxContainer/Hard/Hard/MarginContainer/VBoxContainer" unique_id=378580152]
 material = ExtResource("2_c7o2b")
+custom_maximum_size = Vector2(-1, 370)
 layout_mode = 2
-texture = ExtResource("3_dtd2l")
+texture = ExtResource("9_tkhhy")
 stretch_mode = 5
 
 [node name="Description" type="Label" parent="DifficultySelect/HBoxContainer/Hard/Hard/MarginContainer/VBoxContainer" unique_id=855480666]
@@ -221,6 +232,11 @@ text = "Spelen"
 script = ExtResource("5_qgvkl")
 gamemode = 1
 
+[node name="ui_closebutton" parent="DifficultySelect" unique_id=855016902 node_paths=PackedStringArray("panel_to_close") instance=ExtResource("4_c7o2b")]
+custom_maximum_size = Vector2(78, 78)
+layout_mode = 2
+panel_to_close = NodePath("..")
+
 [node name="Options" type="Control" parent="." unique_id=534286494]
 visible = false
 layout_mode = 1
@@ -244,7 +260,7 @@ offset_right = 680.0
 offset_bottom = 410.0
 grow_horizontal = 2
 grow_vertical = 2
-theme_type_variation = &"PanelContainer_Medium"
+theme_type_variation = &"PanelContainer_Large"
 
 [node name="Control" type="Control" parent="Options/Options" unique_id=273202063]
 custom_minimum_size = Vector2(1200, 700)
@@ -257,9 +273,9 @@ anchor_left = 0.5
 anchor_top = 0.5
 anchor_right = 0.5
 anchor_bottom = 0.5
-offset_left = -76.0
+offset_left = -53.0
 offset_top = -135.0
-offset_right = 531.41504
+offset_right = 554.41504
 offset_bottom = -71.0
 grow_horizontal = 2
 grow_vertical = 2
@@ -272,10 +288,25 @@ anchor_left = 0.5
 anchor_top = 0.5
 anchor_right = 0.5
 anchor_bottom = 0.5
-offset_left = -72.0
+offset_left = -49.0
 offset_top = -2.0
-offset_right = 535.41504
+offset_right = 558.41504
 offset_bottom = 62.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("5_st0t3")
+
+[node name="TextureRect3" type="TextureRect" parent="Options/Options/Control" unique_id=1997183071]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -49.0
+offset_top = 133.0
+offset_right = 558.41504
+offset_bottom = 197.0
 grow_horizontal = 2
 grow_vertical = 2
 texture = ExtResource("5_st0t3")
@@ -373,7 +404,7 @@ tick_count = 5
 ticks_on_borders = true
 ticks_position = 3
 
-[node name="ui_closebutton" parent="Options/Options/Control" unique_id=855016902 node_paths=PackedStringArray("panel_to_close") instance=ExtResource("4_c7o2b")]
+[node name="ui_closebutton" parent="Options/Options/Control" unique_id=1594555760 node_paths=PackedStringArray("panel_to_close") instance=ExtResource("4_c7o2b")]
 layout_mode = 1
 offset_left = -36.0
 offset_top = -47.0
@@ -404,7 +435,7 @@ offset_right = 680.0
 offset_bottom = 410.0
 grow_horizontal = 2
 grow_vertical = 2
-theme_type_variation = &"PanelContainer_Medium"
+theme_type_variation = &"PanelContainer_Large"
 
 [node name="Control" type="Control" parent="Credits/Credits" unique_id=743189766]
 custom_minimum_size = Vector2(1200, 700)
