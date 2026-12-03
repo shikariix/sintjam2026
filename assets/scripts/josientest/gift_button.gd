@@ -7,5 +7,5 @@ func _ready():
 
 func _button_pressed():
 	if gift != null:
-		SinterGlobal.gift_manager.add_purchased_gift(gift)
-		pass #shop_popup.display_gift(gift)
+		SinterGlobal.scene_manager.sintertoys._open_popup(gift)
+		pass

@@ -38,7 +38,7 @@ func _opschoot_to_sintertoys():
 	_set_active(sintertoys, true, true, SinterGlobal.panel_fade_manager.fade_time * 1.1)
 	
 	#ff lelijk maar dit is ook waar het grote boek actief wordt
-	_set_active(grote_boek, true)
+	grote_boek.visible = true
 	grote_boek._initialize()
 
 func _sintertoys_to_dorp():
