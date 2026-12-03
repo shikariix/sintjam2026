@@ -1,12 +1,13 @@
 
+Assorted Shenanigans If I Wanna:
+	- cadeautjes tuimelen in het mandje
+	- knopje geluidjes
+
 Artwork:
 	- optioneel: main menu button ui art
 	- optioneel: game icon voor windows exe
 	- optioneel: sintertoys popup panels (pixel density en line thickness)
-	- schaduw op cadeautjes in sintertoys full art
-
-Voor verbetering vatbaar:
-	- gift panel die correct kleiner wordt wanneer er dingen uitgehaald worden?????
+	- optioneel: schaduw op cadeautjes in sintertoys full art
 
 
 
