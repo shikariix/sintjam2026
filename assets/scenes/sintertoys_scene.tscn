@@ -23,16 +23,6 @@ layout_mode = 1
 [node name="ShopPopup" parent="." unique_id=912720818 instance=ExtResource("4_si8wg")]
 layout_mode = 0
 anchors_preset = 0
-anchor_left = 0.0
-anchor_top = 0.0
-anchor_right = 0.0
-anchor_bottom = 0.0
-offset_left = 0.0
-offset_top = 0.0
-offset_right = 390.0
-offset_bottom = 416.0
-grow_horizontal = 1
-grow_vertical = 1
 
 [connection signal="pressed" from="ShopPopup/MarginContainer/VBoxContainer/Button" to="ShopPopup" method="_buy_button_pressed"]
 [connection signal="pressed" from="ShopPopup/MarginContainer/VBoxContainer/Button" to="ShopPopup/CloseButtonParent/ui_closebutton" method="_button_pressed"]

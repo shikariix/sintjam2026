@@ -7,5 +7,6 @@ func _ready():
 
 func _button_pressed():
 	if gift != null:
-		SinterGlobal.scene_manager.sintertoys._open_popup(gift, position)
-		pass
+		var goal_position = get_global_mouse_position()
+		SinterGlobal.gift_manager.animation_start_pos = goal_position + Vector2(-50, -50)
+		SinterGlobal.scene_manager.sintertoys._open_popup(gift, goal_position)

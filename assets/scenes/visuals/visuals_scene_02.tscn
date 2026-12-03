@@ -15,7 +15,13 @@
 [ext_resource type="Texture2D" uid="uid://h3e3y2lleil2" path="res://assets/art/textures/s02_sintertoys/T_S02_Sint_3_line.png" id="12_ufrxe"]
 [ext_resource type="Texture2D" uid="uid://mdjm86txsmh6" path="res://assets/art/textures/s02_sintertoys/T_S02_Sint_4_lineextra.png" id="13_ds78k"]
 [ext_resource type="Texture2D" uid="uid://c5i1v85yqv3d0" path="res://assets/art/textures/s02_sintertoys/T_S02_kar_1_line.png" id="14_mva4l"]
+[ext_resource type="Texture2D" uid="uid://bdetdvgyth3mm" path="res://SP_Icon_Temporary.png" id="15_5okkd"]
 [ext_resource type="Texture2D" uid="uid://u2jdv7tiv5s1" path="res://assets/art/textures/s02_sintertoys/T_S02_kar_2_lineextra.png" id="15_7hmaj"]
+[ext_resource type="Script" uid="uid://bdc6y6d6ptfax" path="res://assets/scripts/josientest/gift_animate.gd" id="16_tgp3w"]
+
+[sub_resource type="Curve" id="Curve_bhunq"]
+_data = [Vector2(0, 0), 0.0, -3.2499993, 0, 0, Vector2(1, 1), 4.2708373, 0.0, 0, 0]
+point_count = 2
 
 [node name="visuals_scene_02" type="Control" unique_id=1951435640]
 layout_mode = 3
@@ -177,6 +183,18 @@ offset_bottom = 40.0
 mouse_filter = 2
 texture = ExtResource("13_ds78k")
 
+[node name="Gift_Animated" type="TextureRect" parent="." unique_id=230262733]
+layout_mode = 0
+offset_left = -302.0
+offset_top = -304.0
+offset_right = -46.0
+offset_bottom = -48.0
+scale = Vector2(0.5, 0.5)
+pivot_offset_ratio = Vector2(0.5, 0.5)
+texture = ExtResource("15_5okkd")
+script = ExtResource("16_tgp3w")
+animation_curve = SubResource("Curve_bhunq")
+
 [node name="Kart" type="Control" parent="." unique_id=383626293]
 anchors_preset = 0
 offset_right = 2560.0
@@ -199,3 +217,10 @@ offset_right = 40.0
 offset_bottom = 40.0
 mouse_filter = 2
 texture = ExtResource("15_7hmaj")
+
+[node name="Control" type="Control" parent="." unique_id=211460240]
+anchors_preset = 0
+offset_left = 474.0
+offset_top = 856.0
+offset_right = 514.0
+offset_bottom = 896.0

@@ -1,6 +1,5 @@
 
 Assorted Shenanigans If I Wanna:
-	- cadeautjes tuimelen in het mandje
 	- knopje geluidjes
 
 Artwork:
@@ -57,3 +56,4 @@ Done:
 	- itch background
 	- itch thumbnail
 	- correctly placed giftbar
+	- cadeautjes tuimelen in het mandje
