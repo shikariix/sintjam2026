@@ -7,10 +7,16 @@
 [ext_resource type="Texture2D" uid="uid://dun6l6feyl05f" path="res://assets/art/textures/gifts/SP_Gift_Kipje.png" id="3_cqrx0"]
 
 [node name="ShopPopup" type="PanelContainer" unique_id=912720818]
+z_index = 2
 material = ExtResource("1_2h2oq")
 custom_maximum_size = Vector2(550, -1)
+anchors_preset = -1
 offset_right = 390.0
 offset_bottom = 416.0
+offset_transform_enabled = true
+offset_transform_position_ratio = Vector2(-0.5, -0.5)
+offset_transform_pivot_ratio = Vector2(0, 0)
+offset_transform_visual_only = false
 theme_type_variation = &"PanelContainer_Medium"
 script = ExtResource("2_aekbr")
 
@@ -67,4 +73,5 @@ custom_maximum_size = Vector2(250, -1)
 layout_mode = 2
 size_flags_horizontal = 4
 size_flags_vertical = 4
+mouse_default_cursor_shape = 2
 text = "Halen!"
