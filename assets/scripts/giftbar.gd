@@ -22,5 +22,4 @@ func display_gifts(gifts: Array[Gift_Data]) -> void:
 func add_gift_to_display(gift: Gift_Data) -> void:
 	var instance = draggable_gift_ui.instantiate() as Draggable
 	instance.set_gift(gift)
-	instance.id = gift_container.get_child_count()
 	gift_container.add_child(instance)

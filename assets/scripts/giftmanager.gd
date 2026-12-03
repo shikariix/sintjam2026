@@ -12,5 +12,3 @@ func add_purchased_gift(new_gift: Gift_Data) -> void:
 	if (purchased_gifts.size() < max_gifts): 
 		purchased_gifts.append(new_gift)
 	
-func remove_purchased_gift(index: int) -> void:
-	purchased_gifts.remove_at(index)
