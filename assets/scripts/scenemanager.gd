@@ -46,6 +46,10 @@ func _sintertoys_to_dorp():
 	_set_active(dorp, true, true, SinterGlobal.panel_fade_manager.fade_time * 1.1)
 	dorp._initialize()
 
+func _grote_boek_einddisplay():
+	grote_boek.toggle_book(true)
+	_set_active(grote_boek, true, true)
+
 func _set_active(scene : Control, become_active : bool = true, fade : bool = false, predelay : float = 0.0):
 	if become_active:
 		if fade:
