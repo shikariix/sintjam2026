@@ -135,7 +135,7 @@ horizontal_alignment = 1
 material = ExtResource("1_j2ibo")
 layout_mode = 2
 theme_override_font_sizes/font_size = 48
-text = "-makkelijk-"
+text = "makkelijk"
 horizontal_alignment = 1
 
 [node name="TextureRect" type="TextureRect" parent="DifficultySelect/HBoxContainer/Easy/Easy/MarginContainer/VBoxContainer" unique_id=1957326240]
@@ -204,7 +204,7 @@ horizontal_alignment = 1
 material = ExtResource("1_j2ibo")
 layout_mode = 2
 theme_override_font_sizes/font_size = 48
-text = "-moeilijk-"
+text = "moeilijk"
 horizontal_alignment = 1
 
 [node name="TextureRect" type="TextureRect" parent="DifficultySelect/HBoxContainer/Hard/Hard/MarginContainer/VBoxContainer" unique_id=378580152]
