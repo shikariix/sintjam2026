@@ -6,6 +6,7 @@
 [ext_resource type="PackedScene" uid="uid://cr23nrfjehok7" path="res://assets/scenes/ui/ui_boek_openclosebutton.tscn" id="3_5lu8f"]
 
 [node name="GroteBoek" type="Control" unique_id=1037165394]
+z_index = 5
 layout_mode = 3
 anchors_preset = 15
 anchor_right = 1.0
