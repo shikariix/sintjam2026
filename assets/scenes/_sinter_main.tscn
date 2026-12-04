@@ -56,6 +56,7 @@ wobbly_materials = Array[Material]([ExtResource("6_durth"), ExtResource("7_ig8jw
 script = ExtResource("10_durth")
 
 [node name="BackgroundAlwaysWhite" type="Panel" parent="." unique_id=1878270752]
+z_index = -10
 layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
@@ -87,3 +88,8 @@ layout_mode = 1
 [node name="GroteBoek" parent="Scenes" unique_id=1037165394 instance=ExtResource("15_36tiy")]
 layout_mode = 1
 script = ExtResource("16_36tiy")
+
+[connection signal="pressed" from="Scenes/GroteBoek/boek_openclosebutton/Opnieuw/Button" to="Managers/SceneManager" method="_restart_game"]
+
+[editable path="Scenes/GroteBoek"]
+[editable path="Scenes/GroteBoek/boek_openclosebutton"]

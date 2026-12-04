@@ -21,6 +21,6 @@ void fragment() {
 	COLOR.rgb = text.rgb * vertex_color.rgb; // essentail for text color (sad haha)
 	
 	vec2 screen_uv = SCREEN_UV * vec2(8.0, 4.5);
-	float fade = (1.0 - texture(fade_tex, screen_uv).r);
+	float fade = (2.0 + (abs(SCREEN_UV - vec2(.5, .5)).r + abs(SCREEN_UV - vec2(.5, .5)).g) * 2.0 - texture(fade_tex, screen_uv).r) * .25;
 	COLOR.a = text.a * step(fade, vertex_color.a);
 }

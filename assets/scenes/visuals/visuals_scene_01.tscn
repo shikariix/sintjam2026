@@ -22,6 +22,8 @@
 [ext_resource type="Texture2D" uid="uid://dn6mwxb6aikr1" path="res://assets/art/textures/s01_op-schoot/T_S01_Extra_2_shadow.png" id="25_tqrr1"]
 [ext_resource type="Texture2D" uid="uid://byotd4rqh528j" path="res://assets/art/textures/s01_op-schoot/T_S01_Extra_3_line.png" id="26_dqk86"]
 [ext_resource type="Texture2D" uid="uid://c8adxaertbhyt" path="res://assets/art/textures/s01_op-schoot/T_S01_Extra_4_lineextra.png" id="27_n7siy"]
+[ext_resource type="Material" uid="uid://vfmn7qt57gdy" path="res://assets/art/materials/m_text.tres" id="28_ymwuk"]
+[ext_resource type="Material" uid="uid://bktt77fckjpy" path="res://assets/art/materials/m_text_nowiggle.tres" id="29_tqrr1"]
 [ext_resource type="Texture2D" uid="uid://ba3fe2x64vacl" path="res://assets/art/textures/s01_op-schoot/T_S01_Hand_0_white.png" id="30_n2758"]
 [ext_resource type="Texture2D" uid="uid://b7yaf5msifafk" path="res://assets/art/textures/s01_op-schoot/T_S01_Hand_1_color.png" id="31_w1j0k"]
 [ext_resource type="Texture2D" uid="uid://cgk2tjj7r05h8" path="res://assets/art/textures/s01_op-schoot/T_S01_Hand_2_shadow.png" id="32_mnb76"]
@@ -368,6 +370,7 @@ mouse_filter = 2
 texture = ExtResource("27_n7siy")
 
 [node name="Speechbubble" type="PanelContainer" parent="." unique_id=1246872842]
+material = ExtResource("28_ymwuk")
 custom_maximum_size = Vector2(500, -1)
 layout_mode = 0
 offset_left = 1231.0
@@ -380,6 +383,7 @@ theme_type_variation = &"PanelContainer_Medium"
 layout_mode = 2
 
 [node name="Label" type="Label" parent="Speechbubble/VBoxContainer" unique_id=147945532]
+material = ExtResource("29_tqrr1")
 layout_mode = 2
 text = "Lorem ipsum dolor sit amet yada yada"
 autowrap_mode = 2
@@ -388,6 +392,7 @@ autowrap_mode = 2
 layout_mode = 2
 
 [node name="Button" type="Button" parent="Speechbubble/Control" unique_id=1323427448]
+material = ExtResource("28_ymwuk")
 layout_mode = 1
 anchors_preset = 3
 anchor_left = 1.0

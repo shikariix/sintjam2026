@@ -23,4 +23,3 @@ func toggle_grote_boek(new_state: bool) -> void:
 func display_kids_info(kids: Array[Kid_Data]) -> void:
 	for i in kid_display_nodes.size():
 		kid_display_nodes[i]._apply_kid_data(kids[i])
-	pass

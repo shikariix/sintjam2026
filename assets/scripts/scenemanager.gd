@@ -27,17 +27,10 @@ func _mainmenu_to_opschoot():
 	op_schoot._start_schootscene()
 	main_menu.can_randomize = false
 
-#func _opschoot_to_game():
-#	_set_active(op_schoot, false, true)
-#	_set_active(game, true, true, SinterGlobal.panel_fade_manager.fade_time * 1.1)
-#	game.all_kids = SinterGlobal.kids
-#	game._initialize()
-
 func _opschoot_to_sintertoys():
 	_set_active(op_schoot, false, true)
 	_set_active(sintertoys, true, true, SinterGlobal.panel_fade_manager.fade_time * 1.1)
 	
-	#ff lelijk maar dit is ook waar het grote boek actief wordt
 	grote_boek.visible = true
 	grote_boek._initialize()
 
@@ -49,6 +42,16 @@ func _sintertoys_to_dorp():
 func _grote_boek_einddisplay():
 	grote_boek.toggle_book(true)
 	_set_active(grote_boek, true, true)
+
+func _restart_game():
+	grote_boek.toggle_book(false)
+	_set_active(grote_boek, false, true)
+	_set_active(dorp, false, true)
+	_set_active(main_menu, true, true, SinterGlobal.panel_fade_manager.fade_time * 1.1)
+	_set_active(op_schoot, true, true, SinterGlobal.panel_fade_manager.fade_time * 1.1)
+	main_menu.can_randomize = true
+	op_schoot._start_mainmenu()
+	
 
 func _set_active(scene : Control, become_active : bool = true, fade : bool = false, predelay : float = 0.0):
 	if become_active:

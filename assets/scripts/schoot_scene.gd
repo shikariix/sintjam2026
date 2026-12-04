@@ -17,6 +17,9 @@ const sint_blurbs = ["Aha!", "Ohoho!", "Hmhm!", "Ah aha!", "Heuheu!", "Oho!"]
 
 func _ready():
 	next_button.pressed.connect(_button_pressed)
+	_start_mainmenu()
+
+func _start_mainmenu():
 	children_foreground.visible = false
 	speech_bubble.visible = false
 	next_button.visible = false
@@ -78,7 +81,7 @@ func _reveal_button():
 func _button_pressed():
 	if SinterGlobal.audio_manager != null:
 		SinterGlobal.audio_manager._play_sinterpraat(current_index)
-	if current_index < 0: # should be 5
+	if current_index < 5: # should be 5
 		_fade_to_kid(current_index + 1)
 		spoken_text.visible_characters = 0
 		SinterGlobal.panel_fade_manager._start_close_panel(next_button)

@@ -1,14 +1,14 @@
 [gd_resource type="Resource" script_class="Kid_Data" format=3 uid="uid://c8mx5vwa8cal"]
 
-[ext_resource type="Resource" uid="uid://dw5mi0kvxj5qh" path="res://assets/resources/gifts/Gift_Puzzelboek.tres" id="1_hphw4"]
+[ext_resource type="Resource" uid="uid://dhb2hjun62prx" path="res://assets/resources/gifts/Gift_SpeelgoedHond.tres" id="1_hphw4"]
 [ext_resource type="Script" uid="uid://ceqyh63xxr7k4" path="res://assets/resources/kids/kid_data.gd" id="2_xneum"]
 
 [resource]
 script = ExtResource("2_xneum")
 name = "Maya"
-sweetness = 0.66
+sweetness = 0.135
 perfect_gift = ExtResource("1_hphw4")
-request = "Lorem ipsum dolor sit amet. Verstaat u dit? U bent immers al zo oud..."
+request = "Ik vind memes op mn telefoon zo leuk... Gifjes enzo. Hoe spreekt u gifje uit?"
 hair_style = 8
 hair_color = 1
 skin_color = 4
