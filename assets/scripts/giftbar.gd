@@ -11,8 +11,8 @@ func _ready() -> void:
 	
 	if (debug_data):
 		display_gifts(debug_data)
-#display all gifts at once
 
+#display all gifts at once
 func display_gifts(gifts: Array[Gift_Data]) -> void:
 	#instantiate scene for every gift in array
 	for gift in gifts:

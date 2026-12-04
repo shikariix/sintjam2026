@@ -3,7 +3,7 @@ extends Control
 
 @onready var droptarget_container = $droptargets
 var droptargets: Array[Droppable]
-var kids_with_gifts: int
+var kids_with_gifts: int = 0
 
 func _initialize() -> void:
 	droptargets.assign(droptarget_container.find_children("*", "Droppable", true, false))
