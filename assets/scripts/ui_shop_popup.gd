@@ -19,7 +19,12 @@ func display_gift(gift: Gift_Data):
 	gift_texture.texture = gift.texture
 	
 func update_position(pos: Vector2):
+	if (pos.y < size.y/2):
+		pos.y = size.y/2
+	if (pos.x > (get_window().size.x - (size.x /2))):
+		pos.x = get_window().size.x - (size.x / 2)
 	position = pos
+		
 
 func _buy_button_pressed():
 	if (SinterGlobal.gift_manager.can_add_gift()):
