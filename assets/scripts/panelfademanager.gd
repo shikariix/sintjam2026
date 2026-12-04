@@ -12,7 +12,7 @@ func _ready():
 	if SinterGlobal.scene_manager != null:
 		SinterGlobal.scene_manager._initialize()
 
-func _process(delta : float):
+func _process(_delta : float):
 	if tweens_in_use.size() > 0:
 		if kill_tweens_after < Time.get_unix_time_from_system():
 			_cleanup_tweens()

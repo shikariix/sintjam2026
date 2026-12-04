@@ -67,6 +67,8 @@ text = "Halen!"
 
 [node name="CloseButtonParent" type="Control" parent="." unique_id=1444895419]
 layout_mode = 2
+mouse_filter = 2
+mouse_behavior_recursive = 1
 
 [node name="ui_closebutton" parent="CloseButtonParent" unique_id=855016902 node_paths=PackedStringArray("panel_to_close") instance=ExtResource("2_cqrx0")]
 layout_mode = 1
@@ -74,4 +76,5 @@ offset_left = -34.0
 offset_top = -42.0
 offset_right = 44.0
 offset_bottom = 34.0
+mouse_behavior_recursive = 2
 panel_to_close = NodePath("../..")
