@@ -1,9 +1,9 @@
 
 Assorted Shenanigans If I Wanna:
 	- knopje geluidjes
+	- game restart
 
 Artwork:
-	- optioneel: fade is center-screen ipv layers
 	- optioneel: main menu button ui art
 	- optioneel: game icon voor windows exe
 	- optioneel: sintertoys popup panels (pixel density en line thickness)
@@ -58,3 +58,4 @@ Done:
 	- itch thumbnail
 	- correctly placed giftbar
 	- cadeautjes tuimelen in het mandje
+	- fade is center-screen ipv layers
